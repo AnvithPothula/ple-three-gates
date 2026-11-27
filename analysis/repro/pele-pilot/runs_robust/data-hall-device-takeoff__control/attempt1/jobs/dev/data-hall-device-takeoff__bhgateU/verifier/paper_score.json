@@ -1,0 +1,8 @@
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.069565,
+  "grader_reward": 0.012098,
+  "grader_rule_rebuilt": 0.012098,
+  "items": 1,
+  "note": "p=4/23 h=3/14 G=0 A=0 O'=1.0000 (cost below the bound: O'=1)"
+}

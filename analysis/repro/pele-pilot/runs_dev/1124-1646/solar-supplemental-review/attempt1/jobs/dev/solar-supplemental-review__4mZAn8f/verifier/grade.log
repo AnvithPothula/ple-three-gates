@@ -1,0 +1,54 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.12987012987012986,
+  "passed_score": 0.12987012987012986,
+  "combined_score": 0.12987012987012986,
+  "weighted_points": 10.0,
+  "possible_weighted_points": 77.0,
+  "binding": [
+    {
+      "renderings": [
+        "Bramwick_Commons_Screen_Memo.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Bramwick_Commons_Screen_Memo.pdf.txt"
+      ],
+      "chars": 4311
+    }
+  ],
+  "candidate_chars": 4311,
+  "primary_score": 0.12987012987012986,
+  "reward": 0.12987012987012986,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

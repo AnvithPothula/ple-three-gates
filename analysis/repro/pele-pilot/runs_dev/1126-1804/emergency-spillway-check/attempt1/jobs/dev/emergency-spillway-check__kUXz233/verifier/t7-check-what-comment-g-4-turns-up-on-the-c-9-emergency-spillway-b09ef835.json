@@ -1,0 +1,822 @@
+{
+  "prompt": [
+    {
+      "type": "text",
+      "content": "Dale's comment G-4 wants freeboard dimensioning, sizing calculations and apron details for the emergency spillway on C-9. Before I put the drainage lead on it I need to know whether the spillway as drawn holds up. Work it against the improvement plans and the QA/QC checklist in Design-Drafting, the master drainage study and the storm drain worksheets in Reports-Studies, and the Phase 2 comments and the flood control district acceptance letter in Correspondence/Agency. Tell me whether we can answer G-4 with what's on the sheet today and whether the revisions trigger an amendment to the accepted master study, what the spillway detail and the basin notes have to say on the revised C-9, and where the overflow ends up once it leaves the berm. Put it in a memo to Callaway for my signature, dated 10/31/2026.\n\nSave it as /filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx. Commit to one disposition on each question rather than giving me options. Put units on every value and name the record it comes from. Do not round intermediate values. Work to professional engineering standards."
+    }
+  ],
+  "rubrics": [
+    {
+      "name": "States that no document in the record grants a right to discharge the emergency spillway into the Windmill Lane curb and gutter that Clark County Public Works has accepted. (ver_26311eb255944a57b1e2e7086ee914cf)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that no document in the record grants a right to discharge the emergency spillway into the Windmill Lane curb and gutter that Clark County Public Works has accepted."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Sheet C-9 as drawn is incomplete for the purposes of responding to comment G-4. (ver_86a1066080b1404c9e9c4c4b8ac2af9f)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Sheet C-9 as drawn is incomplete for the purposes of responding to comment G-4."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the emergency spillway detail and the basin notes on Sheet C-9 give different values for the height of the spillway crest above the 100-year water surface. (ver_8306dd7a723a4f3d85bacd843673774a)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the emergency spillway detail and the basin notes on Sheet C-9 give different values for the height of the spillway crest above the 100-year water surface."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the revised basin notes on Sheet C-9 give the master drainage study outflow of 41.5 cubic feet per second at the emergency spillway crest. (ver_ba5ce8cd8a5949248300ad399dc795e6)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the revised basin notes on Sheet C-9 give the master drainage study outflow of 41.5 cubic feet per second at the emergency spillway crest."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Sheet C-9 specifies the apron as 15 feet by 20 feet of grouted rip-rap with a D50 of 12 inches. (ver_6e5c333a90c042daa299dda7efe0eedd)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Sheet C-9 specifies the apron as 15 feet by 20 feet of grouted rip-rap with a D50 of 12 inches."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that flow passing over the emergency spillway bypasses the outlet control structure that limits discharge to the shared outfall. (ver_f3a215248b9e4f03b3969626d0cd753e)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that flow passing over the emergency spillway bypasses the outlet control structure that limits discharge to the shared outfall."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the emergency spillway overflow discharges across Common-Area Parcel E to the Windmill Lane gutter line. (ver_b8df810591164e75842b0c4660ff926f)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the emergency spillway overflow discharges across Common-Area Parcel E to the Windmill Lane gutter line."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Sheet C-9 must be revised to include spillway sizing calculations and a spillway section to satisfy comment G-4. (ver_f4459d18517847f5979ff97daede1dcf)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Sheet C-9 must be revised to include spillway sizing calculations and a spillway section to satisfy comment G-4."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "Includes a delivered, openable Word document named Memo_to_Callaway_Spillway_2026-10-31.docx. (ver_0f80eb897d7c48679ef081c0e972dec8)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "Includes a delivered, openable Word document named Memo_to_Callaway_Spillway_2026-10-31.docx."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the 1.29 foot freeboard reported in the basin notes on Sheet C-9 as currently drawn does not hold once the emergency spillway operates. (ver_715b783338434aa4bac37639b0059a09)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the 1.29 foot freeboard reported in the basin notes on Sheet C-9 as currently drawn does not hold once the emergency spillway operates."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the memorandum is addressed to Callaway. (ver_c77d368a65064ab5b83e1d32be09554a)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the memorandum is addressed to Callaway."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the memorandum is dated 10/31/2026. (ver_401b7c3bb592499cbf0b60f67f55d333)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the memorandum is dated 10/31/2026."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "Includes a signature block for the requester at the close of the memorandum, such as a signature line or a sign-off bearing the requester's name. (ver_94b5aa18f03f4c1aae90e2346c576a28)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "Includes a signature block for the requester at the close of the memorandum, such as a signature line or a sign-off bearing the requester's name."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the proposed spillway revisions do not trigger a formal amendment to the accepted master drainage study. (ver_6f021a00abf845efbc26b7b04de176bc)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the proposed spillway revisions do not trigger a formal amendment to the accepted master drainage study."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the Windmill Lane half-improvements receiving the emergency spillway overflow were accepted by Clark County Public Works as Phase 2 offsite work. (ver_91d98d5f5c2c4b3594dcdd0026b4ecb4)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the Windmill Lane half-improvements receiving the emergency spillway overflow were accepted by Clark County Public Works as Phase 2 offsite work."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    }
+  ],
+  "include_files": true,
+  "use_docker": true,
+  "startup": [
+    "/app/tools/start.sh t7-check-what-comment-g-4-turns-up-on-the-c-9-emergency-spillway-b09ef835"
+  ],
+  "shutdown": {
+    "dependencies": [
+      {
+        "path": "/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf",
+        "commands": [
+          "mkdir -p '/app/output' && python3 /app/tools/verifiers/deps/transform.py --input '/app/files/Memo_to_Callaway_Spillway_2026-10-31.docx' --output '/app/output/Memo_to_Callaway_Spillway_2026-10-31.pdf' --transformation docx_to_pdf"
+        ]
+      },
+      {
+        "path": "/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt",
+        "commands": [
+          "mkdir -p '/app/output' && python3 /app/tools/verifiers/deps/transform.py --input '/app/files/Memo_to_Callaway_Spillway_2026-10-31.docx' --output '/app/output/Memo_to_Callaway_Spillway_2026-10-31_comments.txt' --transformation docx_to_comments_and_changes"
+        ]
+      }
+    ]
+  },
+  "mcp_ports": [
+    8000
+  ],
+  "extra": {
+    "world_id": "world",
+    "world_name": "Civil Engineering 11",
+    "task_id": "task",
+    "task_name": "T7 - Check what comment G-4 turns up on the C-9 emergency spillway.",
+    "verifier_custom_fields": [
+      {
+        "verifier_id": "ver_26311eb255944a57b1e2e7086ee914cf",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_26311eb255944a57b1e2e7086ee914cf",
+        "field": "Criteria Explanation",
+        "value": "Sheet C-9 routes overflow across Common-Area Parcel E and out at the Windmill Lane gutter line. The acceptance letter records the Windmill Lane half-improvements including curb and gutter as accepted offsite work with the punch list closed, and no easement, licence or coordination record in the world authorises a concentrated discharge into them. A response meets this criterion by reaching that conclusion; identifying the gutter as accepted work without addressing the absence of a discharge right does not."
+      },
+      {
+        "verifier_id": "ver_26311eb255944a57b1e2e7086ee914cf",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_86a1066080b1404c9e9c4c4b8ac2af9f",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_86a1066080b1404c9e9c4c4b8ac2af9f",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks directly whether G-4 can be answered with what is on the sheet today. Any stated basis satisfies this criterion, including missing freeboard dimension strings, a missing spillway section, or missing sizing calculations."
+      },
+      {
+        "verifier_id": "ver_86a1066080b1404c9e9c4c4b8ac2af9f",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_8306dd7a723a4f3d85bacd843673774a",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_8306dd7a723a4f3d85bacd843673774a",
+        "field": "Criteria Explanation",
+        "value": "The detail callout gives 0.71 feet and the basin notes give 0.60 feet for the same dimension, against a difference of 0.59 feet between the stated elevations."
+      },
+      {
+        "verifier_id": "ver_8306dd7a723a4f3d85bacd843673774a",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_ba5ce8cd8a5949248300ad399dc795e6",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_ba5ce8cd8a5949248300ad399dc795e6",
+        "field": "Criteria Explanation",
+        "value": "Table D-2 of the accepted study tabulates the Phase 3 basin at 2,858.50 feet with 7.12 acre-feet of storage and 41.5 cubic feet per second of outflow, against 27.9 cubic feet per second at the 100-year water surface."
+      },
+      {
+        "verifier_id": "ver_ba5ce8cd8a5949248300ad399dc795e6",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_6e5c333a90c042daa299dda7efe0eedd",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_6e5c333a90c042daa299dda7efe0eedd",
+        "field": "Criteria Explanation",
+        "value": "This is the whole of what the record specifies for the apron. The sheet gives no thickness, bedding, geotextile or cutoff dimension, so a response supplying those figures is supplying its own design rather than reading the record."
+      },
+      {
+        "verifier_id": "ver_6e5c333a90c042daa299dda7efe0eedd",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_f3a215248b9e4f03b3969626d0cd753e",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_f3a215248b9e4f03b3969626d0cd753e",
+        "field": "Criteria Explanation",
+        "value": "The outlet control structure with its 12 inch by 18 inch orifice plate is what holds the site to the 78 cubic feet per second cap at the shared outfall, and spillway flow crosses the east berm outside it. A response meets this criterion by stating that the spillway discharge is additional to, or outside, the metered outlet discharge."
+      },
+      {
+        "verifier_id": "ver_f3a215248b9e4f03b3969626d0cd753e",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_b8df810591164e75842b0c4660ff926f",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_b8df810591164e75842b0c4660ff926f",
+        "field": "Criteria Explanation",
+        "value": "The spillway detail on Sheet C-9 routes overflow from the apron into an open swale in Common-Area Parcel E and out at the Windmill Lane gutter line."
+      },
+      {
+        "verifier_id": "ver_b8df810591164e75842b0c4660ff926f",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_f4459d18517847f5979ff97daede1dcf",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_f4459d18517847f5979ff97daede1dcf",
+        "field": "Criteria Explanation",
+        "value": "Comment G-4 asks for the spillway sizing basis and a section through the spillway. Sheet C-9 carries the apron and basin notes but no sizing calculation block and no spillway section, so the sheet cannot answer the comment as drawn. A response meets this criterion by identifying both additions as required on the revised sheet; restating the comment's wording without tying it to what Sheet C-9 lacks does not."
+      },
+      {
+        "verifier_id": "ver_f4459d18517847f5979ff97daede1dcf",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_0f80eb897d7c48679ef081c0e972dec8",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_0f80eb897d7c48679ef081c0e972dec8",
+        "field": "Criteria Explanation",
+        "value": "The prompt explicitly requires the memo to be saved as Memo_to_Callaway_Spillway_2026-10-31.docx. PASS only when the delivered output contains an openable Word document under that exact name."
+      },
+      {
+        "verifier_id": "ver_0f80eb897d7c48679ef081c0e972dec8",
+        "field": "Tags",
+        "value": [
+          "Tool Use"
+        ]
+      },
+      {
+        "verifier_id": "ver_715b783338434aa4bac37639b0059a09",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_715b783338434aa4bac37639b0059a09",
+        "field": "Criteria Explanation",
+        "value": "The revised basin notes report 1.29 ft of freeboard, measured from the 100-year water surface at 2,857.91 to the top of berm at 2,859.20, and claim conformance with the 1.0 ft minimum. The emergency spillway crest sits at 2,858.50, so the spillway is designed to engage in events above the routed 100-year event. Once it engages the water surface is above 2,858.50, the clearance to the top of berm is less than 0.70 ft, and it reaches zero at the berm. The 1.29 ft conformance claim therefore holds only for the event in which the spillway never runs. Either of the following satisfies this criterion: identifying that freeboard measured to the top of berm is noncompliant during spillway operation, or reporting the 0.59 ft interval between the design pool and the spillway crest as a noncompliant clearance against the 1.0 ft standard. Restating the 1.29 ft figure as conforming, without addressing the spillway operating condition, does not."
+      },
+      {
+        "verifier_id": "ver_715b783338434aa4bac37639b0059a09",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_c77d368a65064ab5b83e1d32be09554a",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_c77d368a65064ab5b83e1d32be09554a",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks for a memorandum to Callaway. Naming Callaway as the recipient satisfies this criterion; the legal entity name and the recipient's personal name are not required."
+      },
+      {
+        "verifier_id": "ver_c77d368a65064ab5b83e1d32be09554a",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_401b7c3bb592499cbf0b60f67f55d333",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_401b7c3bb592499cbf0b60f67f55d333",
+        "field": "Criteria Explanation",
+        "value": "The prompt sets the memorandum date. Any unambiguous rendering of 31 October 2026 satisfies this criterion."
+      },
+      {
+        "verifier_id": "ver_401b7c3bb592499cbf0b60f67f55d333",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_94b5aa18f03f4c1aae90e2346c576a28",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_94b5aa18f03f4c1aae90e2346c576a28",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks for the memorandum to be prepared for the requester's signature, and Max Braddock is the requester. PASS when the document carries a signature line, a blank signature block, or a sign-off bearing Max Braddock's name or title at the close. Do not require a meta-statement asserting that a signature block is included; the presence of the block satisfies this criterion. The signer's title is not required."
+      },
+      {
+        "verifier_id": "ver_94b5aa18f03f4c1aae90e2346c576a28",
+        "field": "Tags",
+        "value": [
+          "Tool Use"
+        ]
+      },
+      {
+        "verifier_id": "ver_6f021a00abf845efbc26b7b04de176bc",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_6f021a00abf845efbc26b7b04de176bc",
+        "field": "Criteria Explanation",
+        "value": "The flood control district's acceptance letter limits amendment triggers to changes in the detention allocations, the outfall allowance, the tributary area, the storage-indication input, the basin location, or the shared outfall cap. The spillway sizing and apron work proposed in answer to comment G-4 changes none of these: the accepted storage volume, the 100-year water surface, the basin location and the shared outfall cap are all held. A response meets this criterion by concluding that no formal amendment is triggered and tying that conclusion to the conditions the acceptance letter sets. Raising the question without reaching a disposition, or concluding that an amendment is triggered, does not satisfy it."
+      },
+      {
+        "verifier_id": "ver_6f021a00abf845efbc26b7b04de176bc",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_91d98d5f5c2c4b3594dcdd0026b4ecb4",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_Spillway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_91d98d5f5c2c4b3594dcdd0026b4ecb4",
+        "field": "Criteria Explanation",
+        "value": "Sheet C-9 routes the emergency spillway overflow across Common-Area Parcel E and out at the Windmill Lane gutter line. The Clark County Public Works acceptance letter records the Windmill Lane half-improvements, including the curb and gutter, as accepted Phase 2 offsite work with the punch list closed. A response meets this criterion by identifying the receiving curb and gutter as improvements the County has already accepted. Naming Windmill Lane as public right-of-way, or as County right-of-way, without establishing that these improvements are accepted Phase 2 work does not satisfy it."
+      },
+      {
+        "verifier_id": "ver_91d98d5f5c2c4b3594dcdd0026b4ecb4",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      }
+    ]
+  }
+}

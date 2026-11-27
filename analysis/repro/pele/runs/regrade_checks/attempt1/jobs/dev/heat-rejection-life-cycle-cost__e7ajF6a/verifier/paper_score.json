@@ -1,0 +1,8 @@
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.692462,
+  "grader_reward": 0.289477,
+  "grader_rule_rebuilt": 0.289477,
+  "items": 2,
+  "note": "plants=[('ANNEX', 1, 1.0, 1.0, 0.999), ('LAB', 1, 0.964, 0.933, 0.97)] package_ok=False forfeit_ids=[] uncounted=[]"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "parse_ok": false,
+  "combined_score": 0.0,
+  "split": "heldout",
+  "parse_errors": [
+    "missing lateral_schedule.xlsx",
+    "missing diaphragm_plan.dxf",
+    "missing constraint_register.xlsx",
+    "missing calculations.pdf",
+    "missing design_basis.md"
+  ],
+  "bound": 171415.15,
+  "scenarios": {},
+  "exec_status": "ok",
+  "valid": 0.0,
+  "adapter_validity_basis": "Client contract omits valid; execution status, parse_ok and finite combined_score checked",
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.0
+}

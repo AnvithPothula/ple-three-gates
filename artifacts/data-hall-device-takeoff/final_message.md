@@ -1,0 +1,1 @@
+Submission zip created at `/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip`.

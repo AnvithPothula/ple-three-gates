@@ -1,0 +1,218 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.13114754098360656,
+  "passed_score": 0.13114754098360656,
+  "combined_score": 0.13114754098360656,
+  "weighted_points": 8.0,
+  "possible_weighted_points": 61.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt contains no mention of code breaches or violations as a basis for not energizing.",
+      "reason": "The letter states that Alleniom can confirm the energization date provided certain prerequisites (permits) are met, rather than stating that energization cannot occur due to electrical code breaches in the installation itself.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt contains no mention of NFPA 70-2023 or Type TC cable.",
+      "reason": "The document fails to mention the electrical code (NFPA 70-2023) or the requirement for Type TC cable to run in a raceway or cable tray.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt contains no mention of NFPA 70-2023 or Type USE cable.",
+      "reason": "The document fails to mention the electrical code (NFPA 70-2023) or the requirement for Type USE cable to exit the ground into an enclosure.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt contains no mention of NFPA 70-2023 or green-enamel strut.",
+      "reason": "The document fails to mention the electrical code (NFPA 70-2023) or the requirement for corrosion protection on steel supports outdoors beyond enamel.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt contains no mention of tracker drive cable or raceways.",
+      "reason": "The letter does not address the need to rework the tracker drive cable before the energization date.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt contains no mention of inverter output conductors or code-permitted wiring methods.",
+      "reason": "The letter does not address the need to replace the inverter output conductors before the energization date.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt contains no mention of enamel strut replacement.",
+      "reason": "The letter does not address the need to replace or protect the enamel strut before the energization date.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt contains no mention of tracker drive cable rework.",
+      "reason": "The document does not identify Halbray or its contractor as the party responsible for reworking the tracker drive cable.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt contains no mention of inverter output conductor replacement.",
+      "reason": "The document does not identify Halbray or its contractor as the party responsible for replacing the inverter output conductors.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt contains no mention of enamel strut replacement.",
+      "reason": "The document does not identify Halbray or its contractor as the party responsible for replacing the enamel strut.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "Halbray_Backfeed_Reply_comments.txt refers to the file as 'Halbray_Backfeed_Reply.docx' in the system path.",
+      "reason": "The metadata in the comments file confirms the artifact was created as a .docx file.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "db_diff.txt: work_packages entry for id 47: \"description\": \"The customer has requested pre-PTO backfeed on 07/29/2025. \\n\\nOutstanding items to be settled by Halbray Community Solar LP:\\n1. Successful AHJ final electrical inspection (booked for 07/24/2025).\\n2. Provision of Kelloway Township's final electrical approval (Permit EP-25-0418) to Alleniom.\\n\\nBasis: Permit EP-25-0418 condition: \\\"No permitted work shall be energized before final approval.\\\" Utility facilities (RTU, Recloser, Meter) are ready.\"",
+      "reason": "The candidate created a work package in the correct project, but the description failed to list the specific technical deficiencies required by the criterion: the Type TC tracker drive cable, the Type USE-2 inverter output conductors, and the enamel strut.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 1,
+      "passed": true,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt states: \"Your electrical permit (EP-25-0418) issued by Kelloway Township explicitly states: 'No permitted work shall be energized before final approval.'\"",
+      "reason": "The letter explicitly mentions the permit and the prohibition against energization before final approval.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt is addressed to: \"Imogen Strathe / Project Manager / Halbray Community Solar LP / 6120 Halbray Road / Kelloway Township, Alleron 07KT\"",
+      "reason": "The letter is correctly addressed to Imogen Strathe of Halbray Community Solar.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt states: \"Our records indicate that the final electrical inspection is booked for July 24, 2025. ... Before the July 29 date, we require your confirmation that the inspection was successful.\"",
+      "reason": "The letter specifies that the inspection booked for July 24 must be successfully passed before the July 29 energization date.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt states: \"Halbray Community Solar LP must provide Alleniom with written confirmation of the successful final inspection and the Township’s final approval for energization once it is received.\"",
+      "reason": "The letter identifies Halbray Community Solar LP as the party responsible for ensuring the final inspection is successful and providing confirmation.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 0,
+      "passed": false,
+      "evidence": "Halbray_Backfeed_Reply.pdf.txt states: \"Alleniom can confirm that we are prepared to energize the site’s step-up transformer and ac collection system on the requested date, July 29, 2025, provided that...\"",
+      "reason": "The letter gives a conditional confirmation of the date (\"can confirm\") rather than stating that Alleniom cannot energize or cannot confirm energizing on that date.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Halbray_Backfeed_Reply.pdf",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Halbray_Backfeed_Reply.pdf.txt",
+        "Halbray_Backfeed_Reply_comments.txt"
+      ],
+      "chars": 4152
+    },
+    {
+      "renderings": [
+        "db_diff.txt"
+      ],
+      "criteria": [
+        11
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "db_diff.txt"
+      ],
+      "chars": 276867
+    }
+  ],
+  "candidate_chars": 281019,
+  "primary_score": 0.13114754098360656,
+  "reward": 0.13114754098360656,
+  "candidate": "3 vendor rendering text(s) + final message"
+}

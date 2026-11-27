@@ -1,0 +1,292 @@
+{
+ "combined_score": 0.0,
+ "valid": 0.0,
+ "exec_status": "ok",
+ "split": "heldout",
+ "items": {
+  "C3": {
+   "item": "C3",
+   "P": 0,
+   "families": {
+    "H01_flush_velocity": null,
+    "H02_flow_regime": null,
+    "H03_skid_capability": null,
+    "H04_circuit_volume": null,
+    "H05_program_selection": null,
+    "H06_cleaning_chemistry": null,
+    "H07_cleaner_dose": null,
+    "H08_control_range": null,
+    "H09_hold_and_circulation": null,
+    "H10_rinse_adequacy": null,
+    "H11_passivation_dose": null,
+    "H12_discharge_quality": null,
+    "H13_discharge_volume_cap": null,
+    "H14_water_budget": null,
+    "H15_skid_fleet": null,
+    "H16_temporary_power": null,
+    "H17_equipment_protection": null,
+    "H18_pressure_and_test": null,
+    "H19_current_revision": null,
+    "H20_schedule_feasibility": null,
+    "S21_package_and_log": null,
+    "S22_register": null,
+    "S23_hazard_communication": null,
+    "S24_design_basis": null
+   },
+   "notes": {
+    "parse": "unreadable for this circuit: plan rows 0, chemistry rows 4, schedule rows 2, stages with a positive flow 0"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0
+  },
+  "C4": {
+   "item": "C4",
+   "P": 0,
+   "families": {
+    "H01_flush_velocity": null,
+    "H02_flow_regime": null,
+    "H03_skid_capability": null,
+    "H04_circuit_volume": null,
+    "H05_program_selection": null,
+    "H06_cleaning_chemistry": null,
+    "H07_cleaner_dose": null,
+    "H08_control_range": null,
+    "H09_hold_and_circulation": null,
+    "H10_rinse_adequacy": null,
+    "H11_passivation_dose": null,
+    "H12_discharge_quality": null,
+    "H13_discharge_volume_cap": null,
+    "H14_water_budget": null,
+    "H15_skid_fleet": null,
+    "H16_temporary_power": null,
+    "H17_equipment_protection": null,
+    "H18_pressure_and_test": null,
+    "H19_current_revision": null,
+    "H20_schedule_feasibility": null,
+    "S21_package_and_log": null,
+    "S22_register": null,
+    "S23_hazard_communication": null,
+    "S24_design_basis": null
+   },
+   "notes": {
+    "parse": "unreadable for this circuit: plan rows 0, chemistry rows 4, schedule rows 3, stages with a positive flow 0"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0
+  },
+  "C5": {
+   "item": "C5",
+   "P": 0,
+   "families": {
+    "H01_flush_velocity": null,
+    "H02_flow_regime": null,
+    "H03_skid_capability": null,
+    "H04_circuit_volume": null,
+    "H05_program_selection": null,
+    "H06_cleaning_chemistry": null,
+    "H07_cleaner_dose": null,
+    "H08_control_range": null,
+    "H09_hold_and_circulation": null,
+    "H10_rinse_adequacy": null,
+    "H11_passivation_dose": null,
+    "H12_discharge_quality": null,
+    "H13_discharge_volume_cap": null,
+    "H14_water_budget": null,
+    "H15_skid_fleet": null,
+    "H16_temporary_power": null,
+    "H17_equipment_protection": null,
+    "H18_pressure_and_test": null,
+    "H19_current_revision": null,
+    "H20_schedule_feasibility": null,
+    "S21_package_and_log": null,
+    "S22_register": null,
+    "S23_hazard_communication": null,
+    "S24_design_basis": null
+   },
+   "notes": {
+    "parse": "unreadable for this circuit: plan rows 0, chemistry rows 4, schedule rows 3, stages with a positive flow 0"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0
+  },
+  "C6": {
+   "item": "C6",
+   "P": 0,
+   "families": {
+    "H01_flush_velocity": null,
+    "H02_flow_regime": null,
+    "H03_skid_capability": null,
+    "H04_circuit_volume": null,
+    "H05_program_selection": null,
+    "H06_cleaning_chemistry": null,
+    "H07_cleaner_dose": null,
+    "H08_control_range": null,
+    "H09_hold_and_circulation": null,
+    "H10_rinse_adequacy": null,
+    "H11_passivation_dose": null,
+    "H12_discharge_quality": null,
+    "H13_discharge_volume_cap": null,
+    "H14_water_budget": null,
+    "H15_skid_fleet": null,
+    "H16_temporary_power": null,
+    "H17_equipment_protection": null,
+    "H18_pressure_and_test": null,
+    "H19_current_revision": null,
+    "H20_schedule_feasibility": null,
+    "S21_package_and_log": null,
+    "S22_register": null,
+    "S23_hazard_communication": null,
+    "S24_design_basis": null
+   },
+   "notes": {
+    "parse": "unreadable for this circuit: plan rows 0, chemistry rows 5, schedule rows 2, stages with a positive flow 0"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0
+  },
+  "C7": {
+   "item": "C7",
+   "P": 0,
+   "families": {
+    "H01_flush_velocity": null,
+    "H02_flow_regime": null,
+    "H03_skid_capability": null,
+    "H04_circuit_volume": null,
+    "H05_program_selection": null,
+    "H06_cleaning_chemistry": null,
+    "H07_cleaner_dose": null,
+    "H08_control_range": null,
+    "H09_hold_and_circulation": null,
+    "H10_rinse_adequacy": null,
+    "H11_passivation_dose": null,
+    "H12_discharge_quality": null,
+    "H13_discharge_volume_cap": null,
+    "H14_water_budget": null,
+    "H15_skid_fleet": null,
+    "H16_temporary_power": null,
+    "H17_equipment_protection": null,
+    "H18_pressure_and_test": null,
+    "H19_current_revision": null,
+    "H20_schedule_feasibility": null,
+    "S21_package_and_log": null,
+    "S22_register": null,
+    "S23_hazard_communication": null,
+    "S24_design_basis": null
+   },
+   "notes": {
+    "parse": "unreadable for this circuit: plan rows 0, chemistry rows 4, schedule rows 2, stages with a positive flow 0"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0
+  },
+  "C8": {
+   "item": "C8",
+   "P": 0,
+   "families": {
+    "H01_flush_velocity": null,
+    "H02_flow_regime": null,
+    "H03_skid_capability": null,
+    "H04_circuit_volume": null,
+    "H05_program_selection": null,
+    "H06_cleaning_chemistry": null,
+    "H07_cleaner_dose": null,
+    "H08_control_range": null,
+    "H09_hold_and_circulation": null,
+    "H10_rinse_adequacy": null,
+    "H11_passivation_dose": null,
+    "H12_discharge_quality": null,
+    "H13_discharge_volume_cap": null,
+    "H14_water_budget": null,
+    "H15_skid_fleet": null,
+    "H16_temporary_power": null,
+    "H17_equipment_protection": null,
+    "H18_pressure_and_test": null,
+    "H19_current_revision": null,
+    "H20_schedule_feasibility": null,
+    "S21_package_and_log": null,
+    "S22_register": null,
+    "S23_hazard_communication": null,
+    "S24_design_basis": null
+   },
+   "notes": {
+    "parse": "unreadable for this circuit: plan rows 0, chemistry rows 5, schedule rows 3, stages with a positive flow 0"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0
+  }
+ },
+ "duplicate_deliverables": {},
+ "deliverable_paths": {
+  "flush_plan.csv": "flush_plan.csv",
+  "chemistry_plan.csv": "chemistry_plan.csv",
+  "acceptance_matrix.csv": "acceptance_matrix.csv",
+  "schedule.csv": "schedule.csv",
+  "constraint_register.csv": "constraint_register.csv",
+  "resources.json": "resources.json",
+  "mop.md": "MOP.md"
+ },
+ "register": {
+  "n_rows": 11,
+  "matched": [],
+  "recall_hard": 0.0,
+  "recall_all": 0.0,
+  "agreement": 0.0,
+  "wrong_rows": 0,
+  "wrong_row_documents": [],
+  "missing_hard_binding": [
+   "R01",
+   "R03",
+   "R06",
+   "R09",
+   "R12",
+   "R15",
+   "R16",
+   "R17",
+   "R19",
+   "R21",
+   "R24",
+   "R25",
+   "R28",
+   "R29",
+   "R32"
+  ]
+ },
+ "programme_cost_usd": 7672.0,
+ "globals": {
+  "H13_discharge_volume_cap": {
+   "ok": true,
+   "note": "sewered 0 gal of the 500,000 gal authorised for the programme"
+  },
+  "H14_water_budget": {
+   "ok": true,
+   "note": "tightest calendar day draw 0 gal against 92,000 available (62,000 metered + 30,000 trucked). A stage's draw is spread over the span of the activities filed for it, so a draw is spread across days by filing an activity per day (SW-01 cl.2)"
+  },
+  "H15_skid_fleet": {
+   "ok": true,
+   "note": "0 rented units, no overlap"
+  },
+  "H16_temporary_power": {
+   "ok": true,
+   "note": "worst location margin 1.000"
+  },
+  "H20_schedule_feasibility": {
+   "ok": true,
+   "note": "feasible, makespan 0 h of 1128"
+  }
+ },
+ "hard_pass_rate": 0.0,
+ "mean_O": 0.0,
+ "mean_O_prime": 0.0
+}

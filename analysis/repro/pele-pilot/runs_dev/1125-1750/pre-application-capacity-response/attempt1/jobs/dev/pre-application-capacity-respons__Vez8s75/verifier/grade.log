@@ -1,0 +1,60 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.6410256410256411,
+  "passed_score": 0.6410256410256411,
+  "combined_score": 0.6410256410256411,
+  "weighted_points": 25.0,
+  "possible_weighted_points": 39.0,
+  "binding": [
+    {
+      "renderings": [
+        "ALN-108_PreApplication_Response.pdf",
+        "ALN-108_PreApplication_Response_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "ALN-108_PreApplication_Response.pdf.txt",
+        "ALN-108_PreApplication_Response_comments.txt"
+      ],
+      "chars": 2733
+    },
+    {
+      "renderings": [
+        "db_diff.txt"
+      ],
+      "criteria": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "db_diff.txt"
+      ],
+      "chars": 275969
+    }
+  ],
+  "candidate_chars": 278702,
+  "primary_score": 0.6410256410256411,
+  "reward": 0.6410256410256411,
+  "candidate": "3 vendor rendering text(s) + final message"
+}

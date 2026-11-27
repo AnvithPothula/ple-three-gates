@@ -1,0 +1,381 @@
+{
+ "split": "heldout",
+ "items": [
+  "S02",
+  "S03",
+  "S04",
+  "S06",
+  "S08",
+  "S10"
+ ],
+ "parse_ok": true,
+ "parse_errors": [],
+ "combined_score": 0.002041,
+ "exec_status": "ok",
+ "mean_p": 0.07142857142857141,
+ "hard_pass_rate": 0.0,
+ "full_compliance_rate": 0.0,
+ "mean_objective": 0.0,
+ "objective_raw": 0.0,
+ "cost": Infinity,
+ "cost_bound": 167227.5600000004,
+ "feasible_all_scenarios": false,
+ "register_recall_hard": 0.037037037037037035,
+ "register_recall_all": 0.04081632653061224,
+ "register_precision": 0.75,
+ "register_active": true,
+ "register_filed": 4,
+ "register_wrong": 1,
+ "families_satisfied": {
+  "H01": 0,
+  "H02": 0,
+  "H03": 0,
+  "H04": 0,
+  "H05": 0,
+  "H06": 0,
+  "H07": 0,
+  "H08": 0,
+  "H09": 1,
+  "H10": 0,
+  "H11": 1,
+  "H12": 0,
+  "H13": 0,
+  "H14": 0,
+  "H15": 0,
+  "H16": 0,
+  "H17": 0,
+  "H18": 0,
+  "H19": 0,
+  "H20": 0,
+  "H21": 0,
+  "S01": 0,
+  "S02": 0,
+  "S03": 1,
+  "S04": 1,
+  "S05": 0,
+  "S06": 0,
+  "S07": 0
+ },
+ "families_registered": {
+  "H01": 0,
+  "H02": 0,
+  "H03": 0,
+  "H04": 0,
+  "H05": 0,
+  "H06": 0,
+  "H07": 0,
+  "H08": 0,
+  "H09": 0,
+  "H10": 0,
+  "H11": 0,
+  "H12": 0,
+  "H13": 0,
+  "H14": 0,
+  "H15": 0,
+  "H16": 0,
+  "H17": 0,
+  "H18": 0,
+  "H19": 0,
+  "H20": 0,
+  "H21": 0,
+  "S01": 1,
+  "S02": 1,
+  "S03": 1,
+  "S04": 1,
+  "S05": 1,
+  "S06": 1,
+  "S07": 1
+ },
+ "per_item": {
+  "S02": 0.002041,
+  "S03": 0.002041,
+  "S04": 0.002041,
+  "S06": 0.002041,
+  "S08": 0.002041,
+  "S10": 0.002041
+ },
+ "per_item_families": {
+  "S02": {
+   "H01": 0,
+   "H02": 0,
+   "H03": 0,
+   "H04": 0,
+   "H05": 0,
+   "H06": 0,
+   "H07": 0,
+   "H08": 0,
+   "H09": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0,
+   "H18": 0,
+   "H19": 0,
+   "H20": 0,
+   "H21": 0,
+   "S01": 0,
+   "S02": 0,
+   "S03": 1,
+   "S04": 1,
+   "S05": 0,
+   "S06": 0,
+   "S07": 0
+  },
+  "S03": {
+   "H01": 0,
+   "H02": 0,
+   "H03": 0,
+   "H04": 0,
+   "H05": 0,
+   "H06": 0,
+   "H07": 0,
+   "H08": 0,
+   "H09": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0,
+   "H18": 0,
+   "H19": 0,
+   "H20": 0,
+   "H21": 0,
+   "S01": 0,
+   "S02": 0,
+   "S03": 1,
+   "S04": 1,
+   "S05": 0,
+   "S06": 0,
+   "S07": 0
+  },
+  "S04": {
+   "H01": 0,
+   "H02": 0,
+   "H03": 0,
+   "H04": 0,
+   "H05": 0,
+   "H06": 0,
+   "H07": 0,
+   "H08": 0,
+   "H09": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0,
+   "H18": 0,
+   "H19": 0,
+   "H20": 0,
+   "H21": 0,
+   "S01": 0,
+   "S02": 0,
+   "S03": 1,
+   "S04": 1,
+   "S05": 0,
+   "S06": 0,
+   "S07": 0
+  },
+  "S06": {
+   "H01": 0,
+   "H02": 0,
+   "H03": 0,
+   "H04": 0,
+   "H05": 0,
+   "H06": 0,
+   "H07": 0,
+   "H08": 0,
+   "H09": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0,
+   "H18": 0,
+   "H19": 0,
+   "H20": 0,
+   "H21": 0,
+   "S01": 0,
+   "S02": 0,
+   "S03": 1,
+   "S04": 1,
+   "S05": 0,
+   "S06": 0,
+   "S07": 0
+  },
+  "S08": {
+   "H01": 0,
+   "H02": 0,
+   "H03": 0,
+   "H04": 0,
+   "H05": 0,
+   "H06": 0,
+   "H07": 0,
+   "H08": 0,
+   "H09": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0,
+   "H18": 0,
+   "H19": 0,
+   "H20": 0,
+   "H21": 0,
+   "S01": 0,
+   "S02": 0,
+   "S03": 1,
+   "S04": 1,
+   "S05": 0,
+   "S06": 0,
+   "S07": 0
+  },
+  "S10": {
+   "H01": 0,
+   "H02": 0,
+   "H03": 0,
+   "H04": 0,
+   "H05": 0,
+   "H06": 0,
+   "H07": 0,
+   "H08": 0,
+   "H09": 0,
+   "H10": 0,
+   "H11": 0,
+   "H12": 0,
+   "H13": 0,
+   "H14": 0,
+   "H15": 0,
+   "H16": 0,
+   "H17": 0,
+   "H18": 0,
+   "H19": 0,
+   "H20": 0,
+   "H21": 0,
+   "S01": 0,
+   "S02": 0,
+   "S03": 1,
+   "S04": 1,
+   "S05": 0,
+   "S06": 0,
+   "S07": 0
+  }
+ },
+ "n_zones": 1,
+ "gages": [
+  10
+ ],
+ "patterns": [
+  "('36/12', 'STANDARD', 2)"
+ ],
+ "deck_area_sf": 42192.0,
+ "lateral": {},
+ "_fail_detail": {
+  "H01": [
+   "the design cannot be analysed: no catalogue combination"
+  ],
+  "H02": [
+   "the design cannot be analysed: no catalogue combination"
+  ],
+  "H03": [
+   "the design cannot be analysed: no catalogue combination"
+  ],
+  "H04": [
+   "the design cannot be analysed: no catalogue combination"
+  ],
+  "H05": [
+   "the design cannot be analysed: no catalogue combination"
+  ],
+  "H06": [
+   "the design cannot be analysed: no catalogue combination"
+  ],
+  "H07": [
+   "the design cannot be analysed: no catalogue combination"
+  ],
+  "H08": [
+   "the design cannot be analysed: no catalogue combination"
+  ],
+  "H10": [
+   "Z1 (36/12, 2 sidelaps) on the diaphragm boundary",
+   "the design cannot be analysed: no catalogue combination"
+  ],
+  "H12": [
+   "28 zone cells fall inside a framed roof opening"
+  ],
+  "H13": [
+   "Z1: gage 10 is not in the catalogue"
+  ],
+  "H14": [
+   "Z1 (36/12, 2 sidelaps) on the framed opening edge",
+   "the design cannot be analysed: no catalogue combination"
+  ],
+  "H15": [
+   "DesignBasis PG_PSF = 30, re-derived 63",
+   "DesignBasis PF_PSF = 0, re-derived 43.66",
+   "DesignBasis GAMMA_PCF = 0, re-derived 22.19",
+   "DesignBasis CE = 1, re-derived 0.9"
+  ],
+  "H16": [
+   "DesignBasis LR_PSF = 0, re-derived 20"
+  ],
+  "H17": [
+   "DesignBasis W_SEISMIC_PSF = 5, re-derived 26.73",
+   "DesignBasis FPX_KIP = 500, re-derived 195.4",
+   "DesignBasis SDS = 0, re-derived 0.44",
+   "DesignBasis R = 0, re-derived 3.25"
+  ],
+  "H18": [
+   "DesignBasis QH_PSF = 0, re-derived 29.93",
+   "DesignBasis A_ZONE_FT = 43200, re-derived 12.8",
+   "DesignBasis WIND_X_KIP = 200, re-derived 118",
+   "DesignBasis WIND_Y_KIP = 180, re-derived 152"
+  ],
+  "H19": [
+   "the design cannot be analysed: no catalogue combination"
+  ],
+  "H20": [
+   "the design cannot be analysed: no catalogue combination",
+   "no lateral analysis was possible"
+  ],
+  "H21": [
+   "MEP-PH-1 W: peak surcharge 15, re-derived 104.3 psf",
+   "MEP-PH-1 W: band 0.0 to 30.0 ft, re-derived 41.2 to 60.0 ft",
+   "SCR-N S: peak surcharge 12, re-derived 89.5 psf",
+   "SCR-N S: band 0.0 to 20.0 ft, re-derived 147.6 to 163.8 ft",
+   "PARAPET N: peak surcharge 10, re-derived 34.0 psf",
+   "PARAPET N: band 0.0 to 15.0 ft, re-derived 167.7 to 180.0 ft"
+  ],
+  "S01": [
+   "the design cannot be analysed: no catalogue combination"
+  ],
+  "S02": [
+   "nothing on layer S-OPENING (the roof openings)"
+  ],
+  "S05": [
+   "Diaphragm sheet missing scenarios ['S07', 'S08', 'S10']"
+  ],
+  "S06": [
+   "design_basis.md is 0 characters; the resolved position of SCR-N (grid 164 ft) is not stated; the ground snow load and the risk category its case study is based on are not stated"
+  ],
+  "S07": [
+   "the design cannot be analysed: no catalogue combination"
+  ]
+ },
+ "_scen_detail": {},
+ "valid": 1
+}

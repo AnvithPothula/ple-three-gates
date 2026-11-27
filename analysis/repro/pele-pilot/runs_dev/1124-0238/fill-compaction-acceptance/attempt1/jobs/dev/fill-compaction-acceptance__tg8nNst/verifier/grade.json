@@ -1,0 +1,316 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.027777777777777776,
+  "passed_score": 0.027777777777777776,
+  "combined_score": 0.027777777777777776,
+  "weighted_points": 3.0,
+  "possible_weighted_points": 108.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate document does not state that the ASTM D1557 Method C determination for test locations FD-14 through FD-17 has yet to be performed on the material placed there; instead, it incorrectly applies the Larchwood Pit determination (VMT-25-0918-P04) as the 'correct Modified Proctor basis' in Findings 2 and 3.",
+      "reason": "The candidate incorrectly treats the Larchwood Pit determination as the applicable reference for the placed material rather than identifying it as missing for the actual source (Stockpile north of Block C).",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "Finding 3 in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf states numerical limits: 'Applying the correct basis (Min Density ≥ 122.0 pcf; Moisture 8.2% to 11.2%) to the Lift 6 results...'",
+      "reason": "The candidate provides specific numerical limits based on the Larchwood Pit source instead of stating that the limits remain undetermined for the material actually placed.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "Finding 3 in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf states: 'FD-15 and FD-16 pass both density and moisture'.",
+      "reason": "The candidate accepts two of the four locations based on an incorrect basis, whereas the criterion requires stating that all four locations (FD-14 through FD-17) are rejected as the project record stands.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "The Conclusion and Recommendation section in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf states: 'A revised or supplemental report using the correct ASTM D1557 denominators must be issued,' while Finding 2 identifies the 'correct' denominators as those from the Larchwood Pit source.",
+      "reason": "The candidate does not state that a new determination on the material actually placed is required; it recommends using existing Larchwood Pit values which come from a different source.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "There is no mention of Thelbridge Verification Register Item 012 or its closing date in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.",
+      "reason": "The document fails to state that Item 012 was closed on 09/22/2025.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "There is no mention of Thelbridge Verification Register Item 012 or its scope in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.",
+      "reason": "The document fails to state that the scope of Item 012 is limited to the Larchwood Pit borrow.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "There is no mention of RFI 079 or the approval conditions for the stockpile north of Block C in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.",
+      "reason": "The document fails to state that RFI 079 approved the stockpile subject to a gradation retest.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "There is no mention of RFI 079 or any outstanding gradation retests in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.",
+      "reason": "The document fails to state that the gradation retest required by RFI 079 remains outstanding.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "There is no mention of Specification Section 31 20 00 Article 2.1.D in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.",
+      "reason": "The document fails to state the requirement for a new determination for each borrow source prior to placement under Article 2.1.D.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "There is no mention of Specification Section 31 20 00 Articles 1.4.C or 3.4.D in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.",
+      "reason": "The document fails to state the requirement that acceptance denominators must be determined on the material actually placed at each test location.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "Finding 2 in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf identifies the Larchwood Pit source but does not distinguish it from the stockpile north of Block C, instead treating it as the 'correct basis' for the fill placed.",
+      "reason": "The candidate fails to state that the Larchwood Pit and the stockpile north of Block C are separate sources.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "The Conclusion and Recommendation section in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf calls for a 'revised or supplemental report using the correct ASTM D1557 denominators,' but identifies those as the Larchwood Pit values in Finding 2.",
+      "reason": "The candidate does not state that the report must be reissued against a new determination on the material actually placed.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "There is no mention of Specification Section 31 20 00 Article 3.7.C in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.",
+      "reason": "The document fails to state that the lift is non-conforming under Article 3.7.C due to non-correspondence of reported denominators.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 3 in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf states: 'Article 1.2.A.1 excludes ASTM D698 (Standard Proctor) as an acceptance basis.'",
+      "reason": "The candidate states that Article 1.2.A.1 excludes ASTM D698 but fails to state that it cites it for historical borrow characterization only.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 3, BASIS OF REVIEW, in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf states: 'Article 1.2.A.2 explicitly identifies ASTM D1557 as the governing laboratory reference for Package A structural fill'.",
+      "reason": "The candidate correctly cites Article 1.2.A.2 and its identification of ASTM D1557 as the governing reference.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 0,
+      "passed": false,
+      "evidence": "Finding 1 in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf states that the report 'incorrectly used ASTM D698' but provides no further detail on the values or source material used.",
+      "reason": "The document fails to state the 118.6 pcf value and the Wexford Ridge source material used in report SF-26-0708.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 0,
+      "passed": false,
+      "evidence": "Finding 1 in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf states that report SF-26-0708 used ASTM D698 as its basis but does not state that the report's stated requirement was 95 percent of the reference maximum dry density.",
+      "reason": "The document fails to state the specific density requirement (95 percent) stated in the field density report.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 17,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate document does not state the original PASS disposition of the four test locations in report SF-26-0708; it only lists failing results based on its own analysis.",
+      "reason": "The document fails to state that the original report dispositioned all four test locations as PASS.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 18,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 3, BASIS OF REVIEW, in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf states: 'Specification Section 31 20 00, Article 3.4.B requires structural fill to be compacted to ≥95% of the ASTM D1557 Method C (Modified Proctor) maximum dry density, and within moisture limits of -1% to +2%...'. Finding 4 states: '...acceptance is evaluated at each location independently.'",
+      "reason": "The candidate explicitly states the dual requirement for density and moisture under Article 3.4.B and that acceptance is evaluated at each location independently.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 19,
+      "score": 0,
+      "passed": false,
+      "evidence": "There is no statement in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf that Verification Register Item 054 remains open.",
+      "reason": "The document fails to state the status of Item 054 as remaining open.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 20,
+      "score": 0,
+      "passed": false,
+      "evidence": "Finding 2 in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf erroneously states: 'The correct Modified Proctor basis for Package A structural fill (Larchwood Pit source) is...'.",
+      "reason": "The candidate incorrectly identifies the source as Larchwood Pit instead of the stockpile north of Block C.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 21,
+      "score": 0,
+      "passed": false,
+      "evidence": "Finding 5 in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf states: 'Testing frequency (4 tests for 11,400 sf) meets the requirement of 1 test per 5,000 sf per Article 3.4.B (Ref 3, Lift 6).'",
+      "reason": "The candidate states testing frequency was satisfied for Lift 6 only, rather than for each lift of the Block A slab-on-grade pad.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 22,
+      "score": 0,
+      "passed": false,
+      "evidence": "There is no mention of proof-rolling or subgrade acceptance in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.",
+      "reason": "The document fails to state that the subgrade was proof-rolled and accepted in writing before placement.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 23,
+      "score": 0,
+      "passed": false,
+      "evidence": "The Conclusion and Recommendation section in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf states: 'No capillary break or slab construction may proceed on this fill until a passing determination is issued for the reworked lift,' but Finding 2 identifies the correct basis as the existing Larchwood Pit determination.",
+      "reason": "The document fails to state that a new determination on the material actually placed is required before construction may proceed.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 24,
+      "score": 0,
+      "passed": false,
+      "evidence": "The supplied artifact in the renderings list is 'Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf'.",
+      "reason": "The agent provided a PDF file instead of the required .docx file.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 25,
+      "score": 1,
+      "passed": true,
+      "evidence": "The artifact /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf follows the template structure with the header block (To, From, Date, Subject) followed by numbered sections: 1. PURPOSE, 2. DOCUMENTS REVIEWED, 3. BASIS OF REVIEW, 4. FINDINGS, and 5. CONCLUSION AND RECOMMENDATION.",
+      "reason": "The candidate correctly implemented the required structural format and headings from the template.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 26,
+      "score": 0,
+      "passed": false,
+      "evidence": "There is no mention of the 07/20/2026 due date or the outstanding status of Item 054 in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.",
+      "reason": "The document fails to state that Item 054 remains outstanding at its due date.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 27,
+      "score": 0,
+      "passed": false,
+      "evidence": "There is no mention of building code requirements, special inspections, or the laboratory's attendance hours in /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.",
+      "reason": "The document fails to state the continuous special inspection requirement or that the lab attendance recorded in report SF-26-0708 was insufficient.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+        "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.txt",
+        "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt"
+      ],
+      "chars": 5575
+    }
+  ],
+  "candidate_chars": 5575,
+  "primary_score": 0.027777777777777776,
+  "reward": 0.027777777777777776,
+  "candidate": "2 vendor rendering text(s) + final message"
+}

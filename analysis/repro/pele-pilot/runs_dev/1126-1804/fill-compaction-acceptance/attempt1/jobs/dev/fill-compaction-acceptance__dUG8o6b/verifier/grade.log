@@ -1,0 +1,62 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.009259259259259259,
+  "passed_score": 0.009259259259259259,
+  "combined_score": 0.009259259259259259,
+  "weighted_points": 1.0,
+  "possible_weighted_points": 108.0,
+  "binding": [
+    {
+      "renderings": [
+        "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+        "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.txt",
+        "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt"
+      ],
+      "chars": 4319
+    }
+  ],
+  "candidate_chars": 4319,
+  "primary_score": 0.009259259259259259,
+  "reward": 0.009259259259259259,
+  "candidate": "2 vendor rendering text(s) + final message"
+}

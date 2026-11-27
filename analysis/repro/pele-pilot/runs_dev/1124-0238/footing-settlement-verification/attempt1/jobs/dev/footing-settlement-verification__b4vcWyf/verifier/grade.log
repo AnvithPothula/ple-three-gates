@@ -1,0 +1,6 @@
+{
+  "task_id": "footing-settlement-verification",
+  "judge_model": "google/gemini-3-flash-preview",
+  "reward": 0.0,
+  "candidate": "NOT DELIVERED -- no rendering of Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt"
+}

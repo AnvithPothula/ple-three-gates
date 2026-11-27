@@ -1,0 +1,8 @@
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.097222,
+  "grader_reward": 0.019416,
+  "grader_rule_rebuilt": 0.019416,
+  "items": 6,
+  "note": "register forfeit ['R03', 'R09', 'R15', 'R16', 'R17', 'R21', 'R28', 'R29', 'R32']: families not counted ['H02_flow_regime', 'H06_cleaning_chemistry', 'H09_hold_and_circulation', 'H10_rinse_adequacy', 'H11_passivation_dose', 'H12_discharge_quality', 'H17_equipment_protection', 'H18_pressure_and_test', 'H20_schedule_feasibility']"
+}

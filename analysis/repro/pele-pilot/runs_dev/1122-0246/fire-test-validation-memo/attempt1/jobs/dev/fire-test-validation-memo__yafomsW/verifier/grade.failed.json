@@ -1,0 +1,6 @@
+{
+  "task_id": "fire-test-validation-memo",
+  "judge_model": "claude-opus-5-5-judge",
+  "candidate": "output/ contract collection (3 file(s), world diffed in the container)",
+  "grader_failed": "judge failed: , JUDGE_MAX_TOKENS, timeout=CALL_TIMEOUT_SEC)[0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tests/grader/grade.py\", line 433, in chat_completion\n    raise APIStatusError(exc.code, said) from None\nAPIStatusError: HTTP 405: Method Not Allowed"
+}

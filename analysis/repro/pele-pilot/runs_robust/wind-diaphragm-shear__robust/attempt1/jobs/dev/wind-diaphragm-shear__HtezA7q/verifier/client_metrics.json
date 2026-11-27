@@ -1,0 +1,15 @@
+{
+ "status": "ok",
+ "parse_ok": false,
+ "combined_score": 0.0,
+ "split": "heldout",
+ "parse_errors": [
+  "missing lateral_schedule.xlsx",
+  "missing diaphragm_plan.dxf",
+  "missing constraint_register.xlsx",
+  "missing calculations.pdf",
+  "missing design_basis.md"
+ ],
+ "bound": 171415.15,
+ "scenarios": {}
+}

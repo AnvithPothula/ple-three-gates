@@ -1,0 +1,6 @@
+{
+  "task_id": "permission-to-operate-memo",
+  "judge_model": "google/gemini-3-flash-preview",
+  "candidate": "1 vendor rendering text(s) + final message",
+  "grader_failed": "judge failed: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tests/grader/grade.py\", line 433, in chat_completion\n    raise APIStatusError(exc.code, said) from None\nAPIStatusError: HTTP 401: {\n  \"code\": \"\",\n  \"message\": \"Authorization failed: expired token\",\n  \"param\": \"\",\n  \"type\": \"authentication_error\"\n}"
+}

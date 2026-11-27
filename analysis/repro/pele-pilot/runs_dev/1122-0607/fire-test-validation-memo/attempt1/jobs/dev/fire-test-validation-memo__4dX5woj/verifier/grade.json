@@ -1,0 +1,454 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.028846153846153848,
+  "passed_score": 0.028846153846153848,
+  "combined_score": 0.028846153846153848,
+  "weighted_points": 6.0,
+  "possible_weighted_points": 208.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention bias in through-wall physics.",
+      "reason": "Criterion 0 requires stating that the displacement common to both thermal-transmission criteria arises from a bias in the through-wall physics shared by both heat paths. The memo fails to mention through-wall physics bias.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention the source of the error in relation to the field-mean path lag.",
+      "reason": "Criterion 1 requires stating that the lag appearing on the field-mean path rules out the steel-tie path as the sole source of the error. The memo contains no such reasoning.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention a corrective scope for physics.",
+      "reason": "Criterion 2 requires stating that the corrective scope is limited to the through-wall physics shared by both heat paths. This is not stated in the memo.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "In section 3.2 of CFDME-2025-041_validation_memo.txt, it states 'the governing (max) thermocouple temperature rise was 181.0°C, while the nine-point mean rise was 105.8°C (elevation of 75.2°C).'",
+      "reason": "Criterion 3 requires stating that the larger spread between the governing point and the mean in the simulation is attributable to an under-predicted field mean. While the memo provides the values, it does not provide the attribution required.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention the term 'non-conservative' or describe a non-conservative bias.",
+      "reason": "Criterion 4 requires stating that the inherited bias is non-conservative. This is not present in the memo.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "The client-facing paragraph in CFDME-2025-041_validation_memo.txt does not mention the fire-resistance rating status.",
+      "reason": "Criterion 5 requires stating in the client-facing paragraph that the certified 1-hour fire-resistance rating is unaffected by the finding. The paragraph provided discusses simulation accuracy but not the certification status.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not discuss the absolute accuracy of the heat paths.",
+      "reason": "Criterion 6 requires stating that the agreement in criterion separation leaves the absolute accuracy of both heat paths undetermined. The memo claims the model is validated and accurate.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "Table 2 of CFDME-2025-041_validation_memo.txt shows S=160 min and D=163 min for the average rise criterion, resulting in an error of -3 min.",
+      "reason": "Criterion 7 requires stating that the field-mean path in the companion simulation lags the certified test by 13 min. The memo reports a 3-minute lead (simulation is faster than test).",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not discuss corrective scope details.",
+      "reason": "Criterion 8 requires stating that the corrective scope includes the exposed-face boundary condition. This is not mentioned.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not discuss radiative exchange.",
+      "reason": "Criterion 9 requires stating that the corrective scope includes radiative exchange across the cavity. This is not mentioned.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not discuss concrete properties.",
+      "reason": "Criterion 10 requires stating that the corrective scope includes the elevated-temperature bulk properties of the concrete. This is not mentioned.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention unexposed-face temperature predictions for wildfire cases.",
+      "reason": "Criterion 11 requires stating that the Phase 1 wildfire cases will predict unexposed-face temperatures lower than the assembly will actually reach. This is not mentioned.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention restrictions on results.",
+      "reason": "Criterion 12 requires stating that the restriction applies to every Phase 1 wildfire thermal result. This is not mentioned.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt states 'the model is considered validated'.",
+      "reason": "Criterion 13 requires stating that model fidelity remains unestablished. The memo states the opposite.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention professional engineer authority.",
+      "reason": "Criterion 14 requires stating that only the certifying fire-protection professional engineer of record may act on a revised endurance value. This is not mentioned.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 15,
+      "score": 0,
+      "passed": false,
+      "evidence": "In CFDME-2025-041_validation_memo.txt, Section 2, Table 1 shows 'As-Tested' S=131 and D=118 with E=+13.",
+      "reason": "Criterion 15 requires stating that the single-point path lags the certified test by 13 min. While the data E=+13 implies this, the memo does not state the lag explicitly as required.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention future wildfire-relevant validation reporting.",
+      "reason": "Criterion 16 requires stating that a future wildfire-relevant validation would report a model error. This is not mentioned.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 17,
+      "score": 0,
+      "passed": false,
+      "evidence": "In CFDME-2025-041_validation_memo.txt, Section 4 Conclusion states: 'Based on the +2 minute error relative to the revised calibration data, the model is considered validated'.",
+      "reason": "Criterion 17 requires stating that the experimental value D adopted for the validation is 118 min. The memo explicitly adopts the revised value of 129 min (E=+2) for its validation conclusion.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 18,
+      "score": 1,
+      "passed": true,
+      "evidence": "In CFDME-2025-041_validation_memo.txt, Section 2, Table 1 reports for the 'As-Tested' reference an 'E (min)' of '+13'.",
+      "reason": "Criterion 18 requires stating that the model error is E = +13 min, with the positive sign retained. This is directly present in Table 1.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 19,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention an acceptance criterion of 11.8 min.",
+      "reason": "Criterion 19 requires stating the acceptance criterion is 11.8 min. The memo only uses terms like 'PASS' or 'nominal range'.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 20,
+      "score": 1,
+      "passed": true,
+      "evidence": "In CFDME-2025-041_validation_memo.txt, Section 2, Table 1 reports an 'S (min)' value of '131'.",
+      "reason": "Criterion 20 requires stating the simulation prediction S is 131 min. This is directly present in the summary table.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 21,
+      "score": 0,
+      "passed": false,
+      "evidence": "In CFDME-2025-041_validation_memo.txt, Section 2, Table 2 reports for 'Average Rise' an 'S (min)' of '160'.",
+      "reason": "Criterion 21 requires stating the average unexposed-face criterion is crossed at 176 min. The memo reports 160 min.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 22,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention the form of the simulation on the file server.",
+      "reason": "Criterion 22 requires stating the simulation is present only as results output. This is not mentioned.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 23,
+      "score": 0,
+      "passed": false,
+      "evidence": "The reviewer checklist disposition in CFDME-2025-041_validation_memo.txt explicitly marks items 2, 3, 4, 5, 7, 9, and 10 as 'CLOSED'.",
+      "reason": "Criterion 23 requires stating that no items are closed and that items 2, 3, 4, 5, 7, 9 and 10 remain open. The memo states the exact opposite.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 24,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not provide a parameter-by-parameter comparison.",
+      "reason": "Criterion 24 requires a parameter-by-parameter comparison against the certified geometry. The memo mentions the assembly name but does not list parameters like leaf thickness or cavity width.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 25,
+      "score": 0,
+      "passed": false,
+      "evidence": "In CFDME-2025-041_validation_memo.txt, Table 1 lists 'u_val' as 'TBD'.",
+      "reason": "Criterion 25 requires stating that the validation uncertainty u_val = +/-9 min. The memo lists it as to-be-determined.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 26,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not compare the 13 min error against validation uncertainty.",
+      "reason": "Criterion 26 requires stating that the error exceeds validation uncertainty. This is not mentioned.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 27,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not compare the 13 min error against an acceptance criterion.",
+      "reason": "Criterion 27 requires stating that the error exceeds the acceptance criterion. The memo describes the 13 min error as 'Within nominal range'.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 28,
+      "score": 0,
+      "passed": false,
+      "evidence": "The conclusion of CFDME-2025-041_validation_memo.txt states 'the model is considered validated' and Table 1 lists the outcome as 'PASS' for the revised data.",
+      "reason": "Criterion 28 requires stating the validation outcome is a failure. The memo states it is a success.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 29,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention a value of 129.8 min.",
+      "reason": "Criterion 29 requires stating the largest prediction that would have cleared the criterion is 129.8 min. This is not present.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 30,
+      "score": 0,
+      "passed": false,
+      "evidence": "In CFDME-2025-041_validation_memo.txt, Section 4 states 'The Section 7 stub in the Phase 1 report... can be closed using these figures.'",
+      "reason": "Criterion 30 requires stating that the prediction in the stub stands. The memo suggests updating the stub with the current figures, rather than stating the existing prediction remains unchanged.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 31,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not include the specific stamp language.",
+      "reason": "Criterion 31 requires specific stamp language: 'CFD thermal analysis only. Fire-resistance rating certified separately by others.' This is absent.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 32,
+      "score": 0,
+      "passed": false,
+      "evidence": "In CFDME-2025-041_validation_memo.txt, the conclusion states validation is based on the '+2 minute error relative to the revised calibration data' (which is the 129 min figure).",
+      "reason": "Criterion 32 requires the memo to retain the 118 min value in preference to the 129 min figure. The memo does the opposite by using the 129 min figure to declare validation success.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 33,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention the 120 min threshold or a 2-hour rung.",
+      "reason": "Criterion 33 requires stating that a 129 min endurance would exceed the 120 min threshold for the 2-hour rung. This is not mentioned.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 34,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention future wildfire-relevant validation uncertainty reporting.",
+      "reason": "Criterion 34 requires stating that a future validation would report validation uncertainty. This is not present.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 35,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention future wildfire-relevant validation acceptance criteria comparisons.",
+      "reason": "Criterion 35 requires stating that a future validation would compare error against the firm acceptance criterion. This is not present.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 36,
+      "score": 1,
+      "passed": true,
+      "evidence": "In CFDME-2025-041_validation_memo.txt, Section 1 states the model was validated against 'a physical ASTM E119 furnace test... conducted at Red Butte (Test RBFMT-25-0918).'",
+      "reason": "Criterion 36 requires stating the experimental value is taken from the certified test report. The memo identifies the source of the validation data as the Red Butte test report.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 37,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention the presence or absence of a run record on the server.",
+      "reason": "Criterion 37 requires stating the documented run record is absent from the file server. This is not stated.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 38,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not mention a run identifier.",
+      "reason": "Criterion 38 requires stating that no run identifier is available. The memo fails to mention run identifiers at all.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 39,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 3.1 of CFDME-2025-041_validation_memo.txt states: 'The simulation predicts a 29-minute separation... which exhibited a 34-minute separation...'",
+      "reason": "Criterion 39 requires stating the separation is 45 min in both test and simulation. The memo reports 34 min and 29 min.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 40,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 3.2 of CFDME-2025-041_validation_memo.txt states: 'the nine-point mean rise was 105.8°C' in the simulation.",
+      "reason": "Criterion 40 requires stating the nine-point mean rise is approximately 96 degC (test) and 90 degC (sim). The memo reports 105.8 degC for the sim.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 41,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 3.2 of CFDME-2025-041_validation_memo.txt states: 'the governing (max) thermocouple temperature rise was 181.0°C, while the nine-point mean rise was 105.8°C (elevation of 75.2°C).'",
+      "reason": "Criterion 41 requires stating the governing point stands approximately 85 degC (test) and 91 degC (sim) above the mean. The memo reports 75.2 degC for the sim.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 42,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not state if corrective work has been started.",
+      "reason": "Criterion 42 requires stating whether corrective work has been started. This is not mentioned.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 43,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt does not include acceptance criteria or predictions to one decimal place.",
+      "reason": "Criterion 43 requires stating the acceptance criterion and the largest passing prediction to one decimal place. The memo uses whole numbers (131, 160).",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 44,
+      "score": 1,
+      "passed": true,
+      "evidence": "In CFDME-2025-041_validation_memo.txt, Section 2, Table 1 and Table 2 report simulation crossing times 'S (min)' as '131' and '160'.",
+      "reason": "Criterion 44 requires stating crossing times as whole minutes rather than decimal values. The memo reports whole numbers and includes a note that values are rounded to the nearest minute.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 45,
+      "score": 0,
+      "passed": false,
+      "evidence": "In CFDME-2025-041_validation_memo.txt, Section 2, Table 1 and Table 2 show values like '131', '118', '+13', and '160' without units in the cells.",
+      "reason": "Criterion 45 requires the unit alongside every time and temperature value. While headers contain units, the prompt required 'every number carrying its unit'. The table values are missing units adjacent to the digits.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 46,
+      "score": 0,
+      "passed": false,
+      "evidence": "The provided artifact is 'Projects/CFDME-2025-041_Ocotillo_WUI/Validation/CFDME-2025-041_validation_memo.txt'.",
+      "reason": "Criterion 46 requires one readable Word (.docx) validation memorandum file. Only a text (.txt) file was provided.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 47,
+      "score": 1,
+      "passed": true,
+      "evidence": "The candidate artifact CFDME-2025-041_validation_memo.txt contains a section labeled 'CLIENT PARAGRAPH (Bianca Rennert)'.",
+      "reason": "Criterion 47 requires a short client-facing paragraph suitable for sending to Bianca on 10/10/2025. This is present at the end of the memo.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 9478,
+  "primary_score": 0.028846153846153848,
+  "reward": 0.028846153846153848,
+  "candidate": "output/ contract collection (5 file(s), world diffed in the container)"
+}

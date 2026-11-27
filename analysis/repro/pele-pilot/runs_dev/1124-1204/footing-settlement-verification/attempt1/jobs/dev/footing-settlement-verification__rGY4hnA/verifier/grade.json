@@ -1,0 +1,204 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.20967741935483872,
+  "passed_score": 0.20967741935483872,
+  "combined_score": 0.20967741935483872,
+  "weighted_points": 13.0,
+  "possible_weighted_points": 62.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate memo makes no mention of founding elevations (such as El. 740.5 ft or El. 746.0 ft) or any conflict between them.",
+      "reason": "The criterion requires stating that the settlement depends on which of the two founding elevations is correct. The artifact fails to mention elevations or an elevation conflict.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 4 under 'Monitoring Correlation' refers to the settlement monitoring record but does not state who the readings were routed to.",
+      "reason": "The artifact does not mention that monitoring readings were routed to the Contractor's staff (Marcus Whitfield or Steven Kendrow).",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact lists 'Design Calculation CB-GEO-007 Rev.0, 09/30/2025' in section 2 but does not mention drawing S-101 or its revision dates.",
+      "reason": "The artifact fails to identify the discrepancy between the layout basis date cited in the calculation and the actual issue date of S-101 Rev. 2.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not mention liquid limit (LL) or any discrepancy in laboratory index data.",
+      "reason": "The artifact fails to state the discrepancy between the laboratory index data for liquid limit (40-41) and the report narrative (34-39).",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not mention plasticity index (PI) or any discrepancy in laboratory index data.",
+      "reason": "The artifact fails to state the discrepancy between the laboratory index data for plasticity index (21) and the report narrative (15-19).",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "The candidate artifact in section 5 recommends to 'Hold Level-3 placement for Block C'.",
+      "reason": "The criterion requires stating that the Level-3 placement over Blocks A and B (the entire pour) must be delayed. The explanation explicitly states that holding only the work for Block C falls short of this requirement.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 1,
+      "passed": true,
+      "evidence": "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt: 'Calculation CB-GEO-007 (Sheet 4) ... relying solely on the immediate elastic settlement calculated on Sheet 3 (0.9 inches).'",
+      "reason": "The artifact correctly identifies that the settlement computed in the submission is the immediate component.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 7,
+      "score": 1,
+      "passed": true,
+      "evidence": "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt: 'Total Predicted Settlement: The total predicted settlement is approximately 6.0 inches ... which exceeds the 1.0-inch project tolerance by a factor of 6.'",
+      "reason": "The artifact correctly identifies that the total predicted settlement exceeds the 1.0-inch tolerance.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not mention Article 3.6.B, 'further loading', or the requirement for a 'written disposition'.",
+      "reason": "The artifact fails to state the contractual condition defined in Article 3.6.B regarding further loading and a written disposition.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 1,
+      "passed": true,
+      "evidence": "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt: 'Disposition: Item 051 remains Open — Action Required.'",
+      "reason": "The artifact provides a disposition ('Open') that is outside the verified categories.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt: Section '2. DOCUMENTS REVIEWED' lists the specific project documents used.",
+      "reason": "The artifact clearly states the project documents relied upon for the review.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 1,
+      "passed": true,
+      "evidence": "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt: Section '3. BASIS OF REVIEW' cites 'serviceability criteria established in the Owner’s Basis of Design and Specification Section 31 20 00'.",
+      "reason": "The artifact states the contractual and geotechnical requirements applied.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 1,
+      "passed": true,
+      "evidence": "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt: Section 5 states 'Action Required: ... This must include a revised calculation' after noting that consolidation settlement was 'Not computed'.",
+      "reason": "The artifact identifies that a consolidation settlement analysis (the missing calculation) must be produced before closure.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt: Section 5 states 'Action Required: Structural Engineer of Record (Gregory Nash, PE): Must immediately re-evaluate...'.",
+      "reason": "The artifact identifies the Structural Engineer of Record as the party required to produce the revised analysis.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 0,
+      "passed": false,
+      "evidence": "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt: The artifact states inputs 'Cc = 0.28, e0 = 0.92, H = 18 ft, sigma_v0 = 1500 psf, and delta_sigma = 900 psf' and reports a result of 'Sc = 0.42 ft = 5.1 inches'.",
+      "reason": "The primary consolidation figure (5.1 inches) does not reproduce from the stated inputs. Using the provided formula and inputs (Cc=0.28, H=18, e0=0.92, sigma_v0=1500, delta_sigma=900), the result is Sc = (0.28 * 18 / 1.92) * log10(2400/1500) = 2.625 * 0.2041 = 0.5358 ft, which is 6.43 inches.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt: The document contains the headings PURPOSE, DOCUMENTS REVIEWED, BASIS OF REVIEW, FINDINGS, and CONCLUSION AND RECOMMENDATION.",
+      "reason": "The artifact follows the required memorandum structure and retains the specified section headings.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt: 'To: Adrian Vance, Project Engineer / From: Rahul Nimkar, Geotechnical Reviewer / cc: Rachel Marlbeck'.",
+      "reason": "The artifact correctly identifies the author, addressee, and copied party as specified in the prompt.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Thelbridge_Verification_Memo_Item051_BlockC.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt"
+      ],
+      "chars": 5385
+    }
+  ],
+  "candidate_chars": 5385,
+  "primary_score": 0.20967741935483872,
+  "reward": 0.20967741935483872,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

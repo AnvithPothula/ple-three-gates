@@ -1,0 +1,8 @@
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.05873015873015874,
+  "grader_reward": 0.008686067019400353,
+  "grader_rule_rebuilt": 0.008686067019400352,
+  "items": 7,
+  "note": "O_raw=0.6858 paid=0.0000 feasible_all=False mean_h=0.1948 min_h=0.1818"
+}

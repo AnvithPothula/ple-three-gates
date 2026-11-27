@@ -1,0 +1,8 @@
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.0,
+  "grader_reward": 0.0,
+  "grader_rule_rebuilt": 0.0,
+  "items": 6,
+  "note": "register forfeit ['R01', 'R03', 'R06', 'R09', 'R12', 'R15', 'R16', 'R17', 'R19', 'R21', 'R24', 'R25', 'R28', 'R29', 'R32']: families not counted ['H01_flush_velocity', 'H02_flow_regime', 'H05_program_selection', 'H06_cleaning_chemistry', 'H08_control_range', 'H09_hold_and_circulation', 'H10_rinse_adequacy', 'H11_passivation_dose', 'H12_discharge_quality', 'H13_discharge_volume_cap', 'H14_water_budget', 'H17_equipment_protection', 'H18_pressure_and_test', 'H20_schedule_feasibility']"
+}

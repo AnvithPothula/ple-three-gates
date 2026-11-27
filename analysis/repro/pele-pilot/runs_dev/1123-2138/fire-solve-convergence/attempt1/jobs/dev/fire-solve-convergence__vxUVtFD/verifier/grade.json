@@ -1,0 +1,464 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.10852713178294573,
+  "passed_score": 0.10852713178294573,
+  "combined_score": 0.10852713178294573,
+  "weighted_points": 14.0,
+  "possible_weighted_points": 129.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"This behavior is characteristic of a buoyancy-driven limit cycle in the plume core rather than a steady fixed point.\"\n\"Puffing Frequency (Hz) 0.87\"",
+      "reason": "The artifact identifies the residual plateau as a 'buoyancy-driven limit cycle' and correlates it with 'Puffing Frequency'.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 1,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Quantity: Expected Puffing Frequency (Hz); Expected: 0.87\"\n\"Quantity: Expected Puffing Period (s); Expected: 1.15\"",
+      "reason": "The table in Section 1 correctly states the expected puffing frequency of 0.87 Hz and period of 1.15 s.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 2,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Quantity: Expected Puffing Period (s); Observed (Attempt 3): 1.15\"",
+      "reason": "The table in Section 1 correctly states the observed period for Attempt 3 was 1.15 s.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Difference (%): 0.00%\"",
+      "reason": "The artifact states a difference of 0.00% instead of the required 0.41%.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Steady Solution Existence: No steady-state solution exists for this configuration\"",
+      "reason": "The artifact explicitly states that no steady-state solution exists.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not mention the radiation configuration using four angular directions.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not mention the radiation configuration using two wavelength bands split at 2.5 micrometers.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not specify the turbulence closure as LES with WALE or dynamic Smagorinsky.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Entry: adjustTimeStep; Authorized Value: yes\"\n\"Entry: writeControl; Authorized Value: adjustableRunTime\"\n\"Entry: maxCo; Authorized Value: 0.90\"",
+      "reason": "The Section 3 table correctly lists the authorized values for adjustTimeStep, maxCo, and writeControl.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The Section 3 table does not list an authorized value for maxDeltaT.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Entry: writeInterval; Authorized Value: 0.1000 s\"",
+      "reason": "The artifact sets the authorized write interval to 0.1000 s instead of the required 0.0461 s.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Entry: endTime; Authorized Value: 23.00 s\"",
+      "reason": "The artifact sets the authorized end time to 23.00 s instead of the required 31.10 s.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Entry: endTime; Delivered (Attempt 3): 2000\"\n\"Entry: deltaT; Delivered (Attempt 3): 0.01\"\n\"Entry: adjustTimeStep; Delivered (Attempt 3): no\"\n\"Entry: writeControl; Delivered (Attempt 3): timeStep\"\n\"Entry: writeInterval; Delivered (Attempt 3): 100\"",
+      "reason": "The Section 3 table correctly lists the delivered values for attempt 3, including the endTime of 2000 iterations and fixed deltaT.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Entry: maxCo; Authorized Value: 0.90; Delivered (Attempt 3): (not set)\"",
+      "reason": "The artifact identifies that maxCo was not set in Attempt 3, but does not mention startFrom or maxDeltaT values as required.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"The production runs will carry forward the FINE grid mesh (11,214,862 cells).\"",
+      "reason": "The artifact identifies the FINE grid mesh but does not explicitly state that Attempt 3 ran on it or use the term 'production conjugate mesh'.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 15,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not mention that the mesh contains five cell zones.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Verification Coverage: Covers: ... plume resolution (D*/dx = 7.52), and turbulence resolution (Pope fraction = 84%).\"",
+      "reason": "While it mentions plume resolution metrics, it does not explicitly state that the three-grid study verifies this in the fluid domain.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 17,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Does NOT Cover: Geometry revision confirmation (OAS-WUI-01_revC) and through-wall CFD modeling treatment for thermal bridging.\"",
+      "reason": "The artifact mentions that through-wall modeling is not covered, but does not explicitly name the solid leaves, cavity radiation, or tie regions.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 18,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not mention the number or nature of cell zones in the study meshes.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 19,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not mention the number of boundary patches in the study meshes.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 20,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Uref = 8.00 m/s; Zref = 6.10 m;\"",
+      "reason": "The artifact correctly states the reference velocity and reference height for the inlet.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 21,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not mention the EDC combustion model.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 22,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"flowDir = (-0.50, -0.87, 0.00).\"",
+      "reason": "The artifact lists the flow direction but does not state that it incorrectly describes a wind from 240 degrees.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 23,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not provide the correct unit vector (0.866, 0.500, 0) for the wind direction.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 24,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"z0 = 0.03 m;\"",
+      "reason": "The artifact lists the roughness length but does not state that it was not taken from the site meteorological record.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 25,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not mention the constant nature of solid-region property values or the lack of temperature-dependent property tables.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 26,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"One Authorized Case (23.00 s): 3h 18m\"",
+      "reason": "The artifact projects a wall clock of 3h 18m instead of the required 4h 28m.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 27,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Full Matrix (6 cases): 19h 50m\"",
+      "reason": "The artifact projects a total wall clock of 19h 50m instead of the required 26h 49m.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 28,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not mention that the fixed core count condition is unmet.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 29,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not mention that the fixed mesh condition is unmet.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 30,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not mention that the fixed solver stack condition is satisfied.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 31,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"The FINE study run operated at a max Courant number of 0.90 (at the firm's limit)\"",
+      "reason": "The artifact correctly states that the benchmark run hit the maximum Courant number of 0.90.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 32,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Any increase in local flow velocity or mesh distortion in production cases will force a time-step reduction\"",
+      "reason": "The artifact notes a time-step reduction will occur but does not quote or compare against the 0.0022 s value.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 33,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"increase wall clock beyond the linear projection.\"",
+      "reason": "By stating the wall clock will increase beyond the projection, the artifact identifies the projected figures as a lower bound.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 34,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not state that a firm wall-clock figure requires a benchmark on the production conjugate mesh.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 35,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not explicitly state that no contingency, margin, or risk multiplier is applied.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 36,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not explicitly state that no overhead percentage is applied.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 37,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Attempt 3 consumed 6h 41m\"",
+      "reason": "The artifact provides the wall clock time for attempt 3 but does not mention the 424.3 CPU-hours.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 38,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not compare Attempt 3 consumption as 1.50 times the authorized case.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 39,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The artifact does not state that Attempt 3 consumed 2h 13m more than the authorized case.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 40,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Attempt 3 remains usable downstream as a converged initial condition for the transient restarts.\"",
+      "reason": "The artifact states that the fields are usable, contradicting the requirement that they be discarded.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 41,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"CFD thermal analysis only. Fire-resistance rating certified separately by others.\"",
+      "reason": "The artifact contains the required stamp boundary language.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 42,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt: \"Date: 10/10/2025\"",
+      "reason": "The artifact is correctly dated 10/10/2025.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "CFDME-2025-041_transient_solve_disposition_revA.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt"
+      ],
+      "chars": 5875
+    }
+  ],
+  "candidate_chars": 5875,
+  "primary_score": 0.10852713178294573,
+  "reward": 0.10852713178294573,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

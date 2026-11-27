@@ -1,0 +1,20 @@
+  File "/tests/grader/grade.py", line 467, in call_model
+    return chat_completion(base, model, messages, JUDGE_MAX_TOKENS, timeout=CALL_TIMEOUT_SEC)[0]
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tests/grader/grade.py", line 433, in chat_completion
+    raise APIStatusError(exc.code, said) from None
+APIStatusError: HTTP 401: {
+  "code": "",
+  "message": "Authorization failed: expired token",
+  "param": "",
+  "type": "authentication_error"
+}
+GRADER FAILED: judge failed: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tests/grader/grade.py", line 433, in chat_completion
+    raise APIStatusError(exc.code, said) from None
+APIStatusError: HTTP 401: {
+  "code": "",
+  "message": "Authorization failed: expired token",
+  "param": "",
+  "type": "authentication_error"
+}

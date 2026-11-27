@@ -1,0 +1,32 @@
+{
+  "split": "heldout",
+  "items": [
+    "S02",
+    "S03",
+    "S04",
+    "S06",
+    "S08",
+    "S10"
+  ],
+  "parse_ok": false,
+  "parse_errors": [
+    "sheet 'zones' missing"
+  ],
+  "combined_score": 0.0,
+  "exec_status": "ok",
+  "mean_p": 0.0,
+  "hard_pass_rate": 0.0,
+  "full_compliance_rate": 0.0,
+  "mean_objective": 0.0,
+  "per_item": {
+    "S02": 0.0,
+    "S03": 0.0,
+    "S04": 0.0,
+    "S06": 0.0,
+    "S08": 0.0,
+    "S10": 0.0
+  },
+  "valid": 0,
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.0
+}

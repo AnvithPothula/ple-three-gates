@@ -1,0 +1,20 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.03896103896103896,
+  "passed_score": 0.03896103896103896,
+  "combined_score": 0.03896103896103896,
+  "weighted_points": 3.0,
+  "possible_weighted_points": 77.0,
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 3357,
+  "primary_score": 0.03896103896103896,
+  "reward": 0.03896103896103896,
+  "candidate": "output/ contract collection (2 file(s), world diffed in the container)"
+}

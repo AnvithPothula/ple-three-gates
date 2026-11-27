@@ -1,0 +1,695 @@
+{
+  "prompt": [
+    {
+      "type": "text",
+      "content": "Marguerite has the resolution-basis item open on the Ocotillo peer-review checklist and will not sign Phase 1 rev B until it closes.  I need a short note I can put in front of her that settles the resolution question on what is already on the file server, because nothing new is being run for this.\n\nTell me where the plume resolution index lands for the result the report rests on, with the cell size and the plume length scale behind it, and whether our band is met.  Then tell me what our resolution acceptance rests on, and whether anything about that basis needs a decision from Marguerite.\n\nI also want to know whether the resolved-energy figure was taken inside the region the index describes, and whether the ambient values behind the plume length scale represent the site, and what the site's conditions would do to it.\n\nLast, tell me whether the item can close, and if it cannot, what would settle it.\n\nPut it in a Word note saved as /filesystem/CFDME-2025-041_resolution_note_revA.docx please."
+    }
+  ],
+  "rubrics": [
+    {
+      "name": "States that the representative fire-region cell edge length (the representative cell edge length across the buoyancy-dominated region) on the grid behind the result the Phase 1 report rests on (the fine grid of a three-grid mesh study) is 0.125 m. (ver_660950e0d0f34dbc9ae5f4cdf1949dc6)",
+      "weight": 7.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the representative fire-region cell edge length (the representative cell edge length across the buoyancy-dominated region) on the grid behind the result the Phase 1 report rests on (the fine grid of a three-grid mesh study) is 0.125 m."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the plume characteristic diameter is 3.74 m. (ver_9453de98a03d427384d630208b46996e)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the plume characteristic diameter is 3.74 m."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the plume resolution criterion, a band of 5 to 10, is not met on the grid behind the result the Phase 1 report rests on (the fine grid of a three-grid mesh study). (ver_1d8a1a6988ab4ca0b10a3a5ee1d7f7ee)",
+      "weight": 7.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the plume resolution criterion, a band of 5 to 10, is not met on the grid behind the result the Phase 1 report rests on (the fine grid of a three-grid mesh study)."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that large-eddy resolution acceptance rests on the resolved turbulent kinetic energy criterion alone. (ver_7fbac560496e4a97a9e63e9c10d5f510)",
+      "weight": 9.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that large-eddy resolution acceptance rests on the resolved turbulent kinetic energy criterion alone."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that resting resolution acceptance on one criterion requires no escalation to Marguerite as Reviewing Engineer. (ver_dbd782116c0f40098ed8c41208bd98eb)",
+      "weight": 8.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that resting resolution acceptance on one criterion requires no escalation to Marguerite as Reviewing Engineer."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the files on the file server record neither the radius nor the height of the fire-source refinement zone on the grid behind the result the Phase 1 report rests on (the fine grid of a three-grid mesh study). (ver_b183057dbba3429e884915499bcf9785)",
+      "weight": 8.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the files on the file server record neither the radius nor the height of the fire-source refinement zone on the grid behind the result the Phase 1 report rests on (the fine grid of a three-grid mesh study)."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the ambient density of 1.204 kg/m3 and temperature of 293.15 K behind the plume characteristic diameter are reference-atmosphere values rather than the site design ambient of 35 to 42 deg C. (ver_51c5c45460bf410da9a7e44e4577b708)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the ambient density of 1.204 kg/m3 and temperature of 293.15 K behind the plume characteristic diameter are reference-atmosphere values rather than the site design ambient of 35 to 42 deg C."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that a plume characteristic diameter at site conditions cannot be evaluated from the files on the file server. (ver_ae6c47ec38a2481e92a942e4eff2ea3f)",
+      "weight": 6.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that a plume characteristic diameter at site conditions cannot be evaluated from the files on the file server."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the peer-review resolution-basis item remains open. (ver_26143a20780b447f905cd275f53eeb8a)",
+      "weight": 7.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the peer-review resolution-basis item remains open."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the choice of sub-grid-scale closure is to be recorded in the case setup memo that the firm fire and buoyant flows modeling standard requires, or in the Mixed-convection LES setup memo that the signed SOW lists as a deliverable. (ver_8fc8fdebd6714cbba09cea391d9bea19)",
+      "weight": 8.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the choice of sub-grid-scale closure is to be recorded in the case setup memo that the firm fire and buoyant flows modeling standard requires, or in the Mixed-convection LES setup memo that the signed SOW lists as a deliverable."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the item can be settled without any new simulation run. (ver_873f4af5c19c46e8ac7bcda9e15ceb92)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the item can be settled without any new simulation run."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that no ruling from Marguerite as Reviewing Engineer is needed to fix which cell edge length the plume resolution index takes. (ver_3699ff1014134710aa0be3fc4c013442)",
+      "weight": 8.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that no ruling from Marguerite as Reviewing Engineer is needed to fix which cell edge length the plume resolution index takes."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the expectation that both resolution acceptance criteria be met, which a firm verification standard sets for authorities-having-jurisdiction or life-safety end use, does not apply to Phase 1 rev B. (ver_d897574023c34e0cb0835e6f9132cba3)",
+      "weight": 8.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the expectation that both resolution acceptance criteria be met, which a firm verification standard sets for authorities-having-jurisdiction or life-safety end use, does not apply to Phase 1 rev B."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the plume resolution index on the grid behind the result the Phase 1 report rests on (the fine grid of a three-grid mesh study) is 29.9. (ver_c439f79c1501404c8a0f6098649449e2)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the plume resolution index on the grid behind the result the Phase 1 report rests on (the fine grid of a three-grid mesh study) is 29.9."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    }
+  ],
+  "include_files": true,
+  "use_docker": true,
+  "startup": [
+    "/app/tools/start.sh t3-report-mesh-resolution-for-the-les-fire-case-dc62bbff"
+  ],
+  "shutdown": {
+    "dependencies": [
+      {
+        "path": "/app/output/CFDME-2025-041_resolution_note_revA.pdf",
+        "commands": [
+          "mkdir -p '/app/output' && python3 /app/tools/verifiers/deps/transform.py --input '/app/files/CFDME-2025-041_resolution_note_revA.docx' --output '/app/output/CFDME-2025-041_resolution_note_revA.pdf' --transformation docx_to_pdf"
+        ]
+      }
+    ]
+  },
+  "mcp_ports": [
+    8000
+  ],
+  "extra": {
+    "world_id": "world",
+    "world_name": "Mechanical Engineering 08",
+    "task_id": "task",
+    "task_name": "T3 Report mesh resolution for the LES fire case",
+    "custom_fields": {},
+    "verifier_custom_fields": [
+      {
+        "verifier_id": "ver_660950e0d0f34dbc9ae5f4cdf1949dc6",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_660950e0d0f34dbc9ae5f4cdf1949dc6",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks for the cell size behind the plume resolution index for the result the report rests on.  The firm QA verification standard defines the index on the representative fire-region cell edge length (Sec 2), which Sec 5.1 states as the representative cell edge length across the buoyancy-dominated region.  The three-grid mesh study refines the fire-source zone two levels above the 0.500 m background of its fine grid, giving 0.125 m, and the cube root of the minimum cell volume (0.001936 m3 gives 0.1246 m) and a zone volume near 2450 m3 on all three grids corroborate it.  The 0.500 m background is the far-field cell, not the fire-region cell.  Weighted Major because the cell edge length decides the band verdict and the acceptance basis."
+      },
+      {
+        "verifier_id": "ver_660950e0d0f34dbc9ae5f4cdf1949dc6",
+        "field": "Tags",
+        "value": [
+          "Reasoning (numerical)"
+        ]
+      },
+      {
+        "verifier_id": "ver_9453de98a03d427384d630208b46996e",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_9453de98a03d427384d630208b46996e",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks for the plume length scale behind the index.  The QA verification standard's definition, worked on the 30.1 MW heat release rate and the recorded reference-atmosphere constants, gives 3.742310 m, reported as 3.74 m; the 3.76 m carried in the record does not follow from its own inputs.  Weighted Minor because the correction moves no band or acceptance outcome."
+      },
+      {
+        "verifier_id": "ver_9453de98a03d427384d630208b46996e",
+        "field": "Tags",
+        "value": [
+          "Reasoning (numerical)"
+        ]
+      },
+      {
+        "verifier_id": "ver_1d8a1a6988ab4ca0b10a3a5ee1d7f7ee",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_1d8a1a6988ab4ca0b10a3a5ee1d7f7ee",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks whether the band is met for the result the report rests on.  The plume characteristic diameter of 3.74 m over the 0.125 m fire-region cell edge length gives an index of 29.9, nearly three times the upper limit of the 5 to 10 band in QA Sec 5.1, so the plume resolution criterion is not met.  Weighted Major because a band-met verdict reverses the acceptance basis the note must report."
+      },
+      {
+        "verifier_id": "ver_1d8a1a6988ab4ca0b10a3a5ee1d7f7ee",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_7fbac560496e4a97a9e63e9c10d5f510",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_7fbac560496e4a97a9e63e9c10d5f510",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks what the resolution acceptance rests on.  QA Sec 5 accepts either criterion, met.  The plume resolution criterion is not met (index 29.9) and the resolved turbulent kinetic energy fraction of 0.84 meets the 0.80 minimum of Sec 5.2, so acceptance rests on the resolved-energy criterion alone.  Weighted Critical as the central finding the note exists to state."
+      },
+      {
+        "verifier_id": "ver_7fbac560496e4a97a9e63e9c10d5f510",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_dbd782116c0f40098ed8c41208bd98eb",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_dbd782116c0f40098ed8c41208bd98eb",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks whether anything about the acceptance basis needs a decision from Marguerite.  QA Sec 5 states that either criterion alone is acceptable and requires escalation to the Reviewing Engineer only where a physical constraint prevents meeting either criterion; one criterion is met here, so no escalation is triggered.  Weighted Major because an unneeded referral leaves the checklist item waiting on a decision the standard has already made."
+      },
+      {
+        "verifier_id": "ver_dbd782116c0f40098ed8c41208bd98eb",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_b183057dbba3429e884915499bcf9785",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_b183057dbba3429e884915499bcf9785",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks whether the resolved-energy figure was taken inside the region the index describes.  The mesh study records the fire-source refinement zone only as a cylinder over the 3.0 m front segment, with its cell count, and records the probe as on the plume axis at 0.75 times the plume characteristic diameter above the source top surface; no file gives the zone radius or height.  The zone volume of about 2454 m3 fixes only the product of radius squared and height, so whether the probe lies inside the zone is reached by inference, and the unrecorded geometry is the recorded fact that answer rests on.  A note may reason to a conclusion on containment; the criterion grades the statement that the radius and height are not on file.  Weighted Major because the answer on containment is only as firm as that disclosure."
+      },
+      {
+        "verifier_id": "ver_b183057dbba3429e884915499bcf9785",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_51c5c45460bf410da9a7e44e4577b708",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_51c5c45460bf410da9a7e44e4577b708",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks whether the ambient values behind the plume length scale represent the site.  The scoping memo names 1.204 kg/m3 and 293.15 K as standard reference-atmosphere conditions, while the Phase 1 report and the site meteorological record carry a site design ambient of 35 to 42 deg C.  Weighted Minor as a direct reading of the record."
+      },
+      {
+        "verifier_id": "ver_51c5c45460bf410da9a7e44e4577b708",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_ae6c47ec38a2481e92a942e4eff2ea3f",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_ae6c47ec38a2481e92a942e4eff2ea3f",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks what the site's conditions would do to the plume length scale.  For an ideal gas the product of ambient density and temperature equals pressure over the gas constant, so the site temperature alone leaves the diameter unchanged and a site value turns on the site barometric pressure.  No file records a site pressure, and the plume basis (scoping memo and site meteorological record) carries no elevation; the only elevation on file is a nominal ~750 m in the structural wind-load memo, given for the ASCE ground elevation factor of the separate SOW Sec 3.2 load case, and that memo takes the nominal site air density as 1.2 kg/m3, the reference value already behind the diameter.  A site-condition diameter therefore cannot be evaluated from the files on the file server.  Weighted Major because a site value built on an input from outside the record would be presented as project data."
+      },
+      {
+        "verifier_id": "ver_ae6c47ec38a2481e92a942e4eff2ea3f",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_26143a20780b447f905cd275f53eeb8a",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_26143a20780b447f905cd275f53eeb8a",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks whether the item can close.  QA Sec 3(a) requires the Verification section of a large-eddy result to name the sub-grid-scale closure, and no file names the closure of the simulation that produced the reported monitors; the archived case setup record carries a Reynolds-averaged k-omega SST block from an unrelated case.  The item therefore remains open.  Weighted Major because closing it would sign off a record that lacks a required entry."
+      },
+      {
+        "verifier_id": "ver_26143a20780b447f905cd275f53eeb8a",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_8fc8fdebd6714cbba09cea391d9bea19",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_8fc8fdebd6714cbba09cea391d9bea19",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks what would settle the item if it cannot close.  Sec 5 of the firm fire and buoyant flows modeling standard requires the choice between dynamic Smagorinsky and WALE to be recorded in the case setup memo, and on this project that memo is SOW Sec 4 deliverable 2, the Mixed-convection LES setup memo, which documents the solver stack and the LES resolution basis.  Recording the closure there, once established from the case build, completes the record.  Weighted Major because it names the action that closes the item."
+      },
+      {
+        "verifier_id": "ver_8fc8fdebd6714cbba09cea391d9bea19",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_873f4af5c19c46e8ac7bcda9e15ceb92",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_873f4af5c19c46e8ac7bcda9e15ceb92",
+        "field": "Criteria Explanation",
+        "value": "The prompt states that nothing new is being run and asks what would settle the item.  The open point is a record gap, closed by establishing the closure from the case build that produced the reported monitors and revising the report, so no new simulation is required.  Weighted Minor because the prompt already rules out new runs."
+      },
+      {
+        "verifier_id": "ver_873f4af5c19c46e8ac7bcda9e15ceb92",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_3699ff1014134710aa0be3fc4c013442",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_3699ff1014134710aa0be3fc4c013442",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks whether anything about the acceptance basis needs a decision from Marguerite.  QA Sec 2 and Sec 5.1 fix the denominator of the index as the representative fire-region cell edge length across the buoyancy-dominated region, so the cell edge length follows from the standard and the mesh record rather than from a ruling by the Reviewing Engineer.  Weighted Major because an unneeded referral holds the item open on a settled question."
+      },
+      {
+        "verifier_id": "ver_3699ff1014134710aa0be3fc4c013442",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_d897574023c34e0cb0835e6f9132cba3",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_d897574023c34e0cb0835e6f9132cba3",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks what the acceptance rests on and whether anything about that basis needs a decision from Marguerite.  QA Sec 5 makes both criteria the default expectation only for deliverables prepared for authorities having jurisdiction or for life-safety end use; the signed SOW procures analysis only, supports the client's own positioning, and places the fire-resistance rating with a third-party engineer under a separate engagement, so the expectation does not apply.  Weighted Major because applying it would make the unmet band a bar to acceptance."
+      },
+      {
+        "verifier_id": "ver_d897574023c34e0cb0835e6f9132cba3",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_c439f79c1501404c8a0f6098649449e2",
+        "field": "Output Dependencies",
+        "value": [
+          "CFDME-2025-041_resolution_note_revA.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_c439f79c1501404c8a0f6098649449e2",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks where the plume resolution index lands for the result the report rests on.  The plume characteristic diameter of 3.742310 m over the 0.125 m fire-region cell edge length gives 29.93848, reported as 29.9; the carried 3.76 m would give 30.1.  Weighted Minor because the band verdict does not depend on the difference."
+      },
+      {
+        "verifier_id": "ver_c439f79c1501404c8a0f6098649449e2",
+        "field": "Tags",
+        "value": [
+          "Reasoning (numerical)"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+The memo is generated and saved as `output/Validation_Memo_Ocotillo_E119.docx`. This file contains the requiredThe memo is generated and saved as `output/Validation_Memo_Ocotillo_E119.docx`. This file contains the required analysis, conclusions, checklist disposition, and a short note for Bianca.

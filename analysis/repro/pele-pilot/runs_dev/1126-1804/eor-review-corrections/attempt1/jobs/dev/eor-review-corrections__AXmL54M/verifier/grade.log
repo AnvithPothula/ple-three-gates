@@ -1,0 +1,9 @@
+{
+  "task_id": "eor-review-corrections",
+  "judge_model": "google/gemini-3-flash-preview",
+  "score_key": "combined_score",
+  "reward": 0.0,
+  "exec_status": "ERR_NO_SUBMISSION",
+  "note": "no submission.zip was collected"
+}
+paper score 0.0 -> /logs/verifier/grade.json

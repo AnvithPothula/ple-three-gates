@@ -1,0 +1,254 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.12987012987012986,
+  "passed_score": 0.12987012987012986,
+  "combined_score": 0.12987012987012986,
+  "weighted_points": 10.0,
+  "possible_weighted_points": 77.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Section 6: \"Notify the applicant of the screen result and advance the record to ISA drafting.\"",
+      "reason": "The disposition section incorrectly advances the application to ISA drafting after a 'passed' result, rather than advancing to a study agreement due to inconclusive results for screens A, B, C, and E.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt",
+      "reason": "The document does not state that under SRP-3 §2 an inconclusive supplemental-review screen result is advanced to a study agreement.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt",
+      "reason": "The document does not state that DIS-01 sets no aggregate DER penetration threshold for the feeder.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Section 4: \"Screen A: Penetration ... Result: PASSED\"",
+      "reason": "Screen A is incorrectly marked as passed instead of inconclusive, and the document fails to state the basis that no record carries the penetration against a valid threshold.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt",
+      "reason": "The document contains no Screen B section and does not state that no feeder planning study for ALN-214 is on file.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt",
+      "reason": "The document contains no Screen B section and does not state that Screen B is inconclusive.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt",
+      "reason": "The document contains no Screen C section and does not state that protection data for ALN-214 is missing.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt",
+      "reason": "The document contains no Screen C section and does not state that Screen C is inconclusive.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt",
+      "reason": "The document contains no Screen E section and does not state that no certified reverse-power capability for the substation transformer is on file.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt",
+      "reason": "The document contains no Screen E section and does not state that Screen E is inconclusive.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Section 4: \"Screen A: Penetration ... 2.35 MW Agg. / 4.9 MW Cap.\"",
+      "reason": "The document uses the 4.9 MW figure from the hosting-capacity map as a penetration threshold in Screen A, rather than stating it is used in no screen.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 1,
+      "passed": true,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Section 3: \"Feeder minimum load (daytime) 2.4 MW\"",
+      "reason": "The memo correctly identifies the daytime-window minimum load for ALN-214 as 2.4 MW (2,400 kW).",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Section 3",
+      "reason": "The document fails to state the count of fifteen-minute intervals evaluated (e.g., 8,760 or 9,125).",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Section 3: \"Data window 07/01/2024 – 06/30/2025 (12 months)\"",
+      "reason": "The memo correctly identifies the 12-month data window used for the analysis.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Section 5: \"The technical conditions that led to the earlier failed determination were resolved by applying the correct daytime-window minimum load convention required by SRP-3 §4.\"",
+      "reason": "While the memo mentions applying the correct daytime convention, it fails to explicitly state that the earlier memo's 1,100 kW minimum was the absolute overnight minimum excluded by SRP-3 §4.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 15,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Section 3",
+      "reason": "The memo identifies the data window and cadence but fails to state any interval exclusions or lack thereof with a reason as required by SRP-3 §6(c).",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Section 6: \"This memo supersedes IS-BRAM-2025-06-25.\"",
+      "reason": "The memo states that it supersedes the earlier memo, meeting the requirement of SRP-3 §6(f).",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 17,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt",
+      "reason": "The document does not state that the earlier memo lacked per-screen determinations beyond Screen D and an interval count.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 18,
+      "score": 1,
+      "passed": true,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Section 1: \"Project Bramwick Commons Solar ... Applicant Bramwick Commons Solar LLC ... Requested capacity 1.8 MW ... Point of interconnection Feeder ALN-214\"",
+      "reason": "The header section correctly includes the application identifier (project name), applicant, feeder, and requested capacity (1.8 MW is equivalent to 1,800 kW).",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 19,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Section 6: \"This memo supersedes IS-BRAM-2025-06-25.\"",
+      "reason": "The memo cites the superseded document by an internal identifier rather than its exact filename, 'Bramwick_Commons_Screening_Memo_v1.docx'.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 20,
+      "score": 0,
+      "passed": false,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Section 4",
+      "reason": "The memo only includes determinations for Screens A and D, omitting Screens B, C, and E.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 21,
+      "score": 1,
+      "passed": true,
+      "evidence": "Bramwick_Commons_Screen_Memo.pdf.txt, Footer: \"File: /Bramwick_Commons_Screen_Memo.docx\"",
+      "reason": "The artifact contains the correct filename as required by the prompt.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Bramwick_Commons_Screen_Memo.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Bramwick_Commons_Screen_Memo.pdf.txt"
+      ],
+      "chars": 4311
+    }
+  ],
+  "candidate_chars": 4311,
+  "primary_score": 0.12987012987012986,
+  "reward": 0.12987012987012986,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

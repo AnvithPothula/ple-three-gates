@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "combined_score": 0.2496292634700939,
+ "parse_ok": true,
+ "mean_p": 0.7899159663865546,
+ "hard_rate": 0.0,
+ "objective_raw": 0.7576260765763172,
+ "installed_cost": 334675.36,
+ "feasible_all_scenarios": true
+}

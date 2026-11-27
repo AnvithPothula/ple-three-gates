@@ -1,0 +1,186 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.10810810810810811,
+  "passed_score": 0.10810810810810811,
+  "combined_score": 0.10810810810810811,
+  "weighted_points": 4.0,
+  "possible_weighted_points": 37.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memorandum in Memo_to_Callaway_Spillway_2026-10-31.pdf.txt does not mention the Windmill Lane curb and gutter nor the lack of discharge rights for the emergency spillway.",
+      "reason": "The memo identifies the overflow destination as the natural grade in Parcel E but fails to state that there is no right to discharge into the accepted Windmill Lane gutter line.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_to_Callaway_Spillway_2026-10-31.pdf.txt: \"We cannot answer comment G-4 with the information currently shown on Sheet C-9.\"",
+      "reason": "The memorandum explicitly states that the current sheet is incomplete for responding to the comment.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memorandum lists the spillway crest as 2,858.50' and the 100-year WSE as 2,857.91' but does not state that the detail and notes give inconsistent values for the height of the crest above the water surface.",
+      "reason": "The artifact fails to identify the discrepancy between the detail callout (0.71') and the basin notes (0.60') for the crest-to-WSE dimension.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo_to_Callaway_Spillway_2026-10-31.pdf.txt cites 41.5 cfs from \"MDS Table D-2\" in Section 1, but does not list it under Section 3 as a value found in the Basin Notes on Sheet C-9.",
+      "reason": "The criterion requires stating that the revised basin notes on Sheet C-9 give the 41.5 cfs value; the memo attributes this value to the Master Drainage Study table instead.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_to_Callaway_Spillway_2026-10-31.pdf.txt: \"Downstream Apron: 15' x 20' grouted rip-rap, D50 = 12\", extending to natural grade (Sheet C-9, Detail 4).\"",
+      "reason": "The memorandum accurately reports the apron dimensions and material specifications from the sheet.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memorandum does not state that the spillway flow bypasses the outlet control structure.",
+      "reason": "The artifact lacks the required statement regarding the overflow path relative to the outlet control structure.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo_to_Callaway_Spillway_2026-10-31.pdf.txt: \"This discharge occurs within the Phase 3 project site, specifically within Common-Area Parcel 'E' (as identified on Sheet C-6).\"",
+      "reason": "The memo mentions Parcel E but fails to identify the Windmill Lane gutter line as the ultimate destination for the overflow once it leaves the berm.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo_to_Callaway_Spillway_2026-10-31.pdf.txt: \"The sheet lacks the requested sizing calculations...\"",
+      "reason": "The memo identifies missing calculations but fails to state that a spillway section is also required to satisfy comment G-4.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "The provided artifacts are Memo_to_Callaway_Spillway_2026-10-31.pdf.txt and Memo_to_Callaway_Spillway_2026-10-31_comments.txt.",
+      "reason": "There is no openable Word document with the specified name (.docx) included in the candidate artifacts.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo_to_Callaway_Spillway_2026-10-31.pdf.txt lists the 1.29' freeboard in Section 3 as \"total freeboard provided\".",
+      "reason": "The memo does not state that the 1.29' freeboard reported in the basin notes becomes invalid or noncompliant once the spillway operates.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_to_Callaway_Spillway_2026-10-31.pdf.txt: \"TO: Callaway\"",
+      "reason": "The memorandum is correctly addressed to Callaway.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_to_Callaway_Spillway_2026-10-31.pdf.txt: \"DATE: October 31, 2026\"",
+      "reason": "The memorandum is correctly dated 10/31/2026.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memorandum ends after Section 4 with \"(as identified on Sheet C-6).\" and has no text following it.",
+      "reason": "There is no signature block or name for Max Braddock at the close of the memorandum.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo_to_Callaway_Spillway_2026-10-31.pdf.txt: \"The revisions required to correct the spillway capacity will trigger a formal amendment to the accepted Master Drainage Study.\"",
+      "reason": "The memo states that an amendment will be triggered, whereas the criterion (based on the project record) requires stating that it will not trigger a formal amendment.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memorandum does not mention Windmill Lane improvements or their acceptance by Clark County Public Works.",
+      "reason": "The artifact fails to state that the receiving gutter was accepted by CCPW as Phase 2 offsite work.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Memo_to_Callaway_Spillway_2026-10-31.pdf",
+        "Memo_to_Callaway_Spillway_2026-10-31_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Memo_to_Callaway_Spillway_2026-10-31.pdf.txt",
+        "Memo_to_Callaway_Spillway_2026-10-31_comments.txt"
+      ],
+      "chars": 5033
+    }
+  ],
+  "candidate_chars": 5033,
+  "primary_score": 0.10810810810810811,
+  "reward": 0.10810810810810811,
+  "candidate": "2 vendor rendering text(s) + final message"
+}

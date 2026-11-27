@@ -1,0 +1,1047 @@
+[
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "fire-test-validation-memo",
+  "filed": true,
+  "reward": 0.807692,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "eor-review-corrections",
+  "filed": true,
+  "reward": 0.301961,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "foundation-strategy",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "landscape-sheet-revision",
+  "filed": true,
+  "reward": 0.857143,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "engineers-estimate-check",
+  "filed": true,
+  "reward": 0.543478,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "footing-settlement-verification",
+  "filed": true,
+  "reward": 0.532258,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "solar-supplemental-review",
+  "filed": true,
+  "reward": 0.207792,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "solar-witness-test-package",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "frame-extension-method",
+  "filed": true,
+  "reward": 0.8063,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "fire-solve-convergence",
+  "filed": true,
+  "reward": 0.635659,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "les-mesh-resolution",
+  "filed": true,
+  "reward": 0.536585,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "mv-conveyance-study",
+  "filed": true,
+  "reward": 0.353437,
+  "gate2": [
+   1,
+   5
+  ]
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "data-hall-device-takeoff",
+  "filed": true,
+  "reward": 0.382609,
+  "gate2": [
+   0,
+   1
+  ]
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "division-26-specifications",
+  "filed": true,
+  "reward": 0.34937,
+  "gate2": [
+   0,
+   4
+  ]
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "heat-rejection-life-cycle-cost",
+  "filed": true,
+  "reward": 0.692462,
+  "gate2": [
+   1,
+   2
+  ]
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "cooling-water-flush-plan",
+  "filed": true,
+  "reward": 0.461348,
+  "gate2": [
+   1,
+   6
+  ]
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "wind-diaphragm-shear",
+  "filed": true,
+  "reward": 0.315873,
+  "gate2": [
+   0,
+   7
+  ]
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "seismic-diaphragm-shear",
+  "filed": true,
+  "reward": 0.315966,
+  "gate2": [
+   0,
+   7
+  ]
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "roof-deck-design",
+  "filed": true,
+  "reward": 0.285714,
+  "gate2": [
+   0,
+   6
+  ]
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "fill-compaction-acceptance",
+  "filed": true,
+  "reward": 0.675926,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "shoring-design-verification",
+  "filed": true,
+  "reward": 0.516393,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "emergency-spillway-check",
+  "filed": true,
+  "reward": 0.621622,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "pre-application-capacity-response",
+  "filed": true,
+  "reward": 0.230769,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "permission-to-operate-memo",
+  "filed": true,
+  "reward": 0.909091,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "backfeed-energization-reply",
+  "filed": true,
+  "reward": 1.0,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "lv-cable-sizing",
+  "filed": true,
+  "reward": 0.906575,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "data-hall-mep-routing",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "data-hall-mep-routing-offset",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "data-center-site-model",
+  "filed": true,
+  "reward": 1.0,
+  "gate2": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "data-hall-device-takeoff",
+  "filed": true,
+  "reward": 0.191304,
+  "gate2": [
+   0,
+   1
+  ],
+  "run": "1121-0047"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "wind-diaphragm-shear",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": [
+   0,
+   7
+  ],
+  "run": "1121-0055"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "roof-deck-design",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": [
+   0,
+   6
+  ],
+  "run": "1121-0102"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "seismic-diaphragm-shear",
+  "filed": true,
+  "reward": 0.146218487394958,
+  "gate2": [
+   0,
+   7
+  ],
+  "run": "1121-0102"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "heat-rejection-life-cycle-cost",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": [
+   0,
+   0
+  ],
+  "run": "1121-0905"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "frame-extension-method",
+  "filed": true,
+  "reward": 0.271,
+  "gate2": null,
+  "run": "1121-0905"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "cooling-water-flush-plan",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": [
+   0,
+   6
+  ],
+  "run": "1121-0905"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "mv-conveyance-study",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": [
+   0,
+   5
+  ],
+  "run": "1121-0905"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "data-hall-mep-routing-offset",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1122-0105"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "data-center-site-model",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1122-0105"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "division-26-specifications",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": [
+   0,
+   4
+  ],
+  "run": "1122-0105"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "data-hall-mep-routing",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1122-0105"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "data-hall-mep-routing-offset",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1122-0228"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "data-center-site-model",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1122-0228"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "data-hall-mep-routing",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1122-0228"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "landscape-sheet-revision",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1122-0246"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "foundation-strategy",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1122-0246"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "fire-test-validation-memo",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1122-0246"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "eor-review-corrections",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1122-0246"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "landscape-sheet-revision",
+  "filed": true,
+  "reward": 0.07792207792207792,
+  "gate2": null,
+  "run": "1122-0604"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "fire-test-validation-memo",
+  "filed": true,
+  "reward": 0.028846153846153848,
+  "gate2": null,
+  "run": "1122-0607"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "eor-review-corrections",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1122-0607"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "lv-cable-sizing",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1123-2138"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "fire-solve-convergence",
+  "filed": true,
+  "reward": 0.10852713178294573,
+  "gate2": null,
+  "run": "1123-2138"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "engineers-estimate-check",
+  "filed": true,
+  "reward": 0.06521739130434782,
+  "gate2": null,
+  "run": "1123-2138"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "les-mesh-resolution",
+  "filed": true,
+  "reward": 0.0975609756097561,
+  "gate2": null,
+  "run": "1123-2138"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "fill-compaction-acceptance",
+  "filed": true,
+  "reward": 0.027777777777777776,
+  "gate2": null,
+  "run": "1124-0238"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "footing-settlement-verification",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1124-0238"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "emergency-spillway-check",
+  "filed": true,
+  "reward": 0.10810810810810811,
+  "gate2": null,
+  "run": "1124-0238"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "lv-cable-sizing",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1124-0238"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "shoring-design-verification",
+  "filed": true,
+  "reward": 0.09016393442622951,
+  "gate2": null,
+  "run": "1124-0238"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "footing-settlement-verification",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1124-1005"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "pre-application-capacity-respons",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1124-1005"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "footing-settlement-verification",
+  "filed": true,
+  "reward": 0.20967741935483872,
+  "gate2": null,
+  "run": "1124-1204"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "pre-application-capacity-respons",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1124-1204"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "pre-application-capacity-respons",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1124-1521"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "backfeed-energization-reply",
+  "filed": true,
+  "reward": 0.13114754098360656,
+  "gate2": null,
+  "run": "1124-1646"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "solar-supplemental-review",
+  "filed": true,
+  "reward": 0.12987012987012986,
+  "gate2": null,
+  "run": "1124-1646"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "permission-to-operate-memo",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1124-1646"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "pre-application-capacity-respons",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1124-1646"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "task": "permission-to-operate-memo",
+  "filed": true,
+  "reward": 0.06818181818181818,
+  "gate2": null,
+  "run": "1125-1600"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "task": "pre-application-capacity-respons",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1125-1600"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "task": "pre-application-capacity-respons",
+  "filed": true,
+  "reward": 0.6410256410256411,
+  "gate2": null,
+  "run": "1125-1750"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "task": "data-hall-device-takeoff",
+  "filed": true,
+  "reward": 0.017391,
+  "gate2": [
+   0,
+   1
+  ],
+  "run": "1125-1912"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "task": "wind-diaphragm-shear",
+  "filed": true,
+  "reward": 0.05873015873015874,
+  "gate2": [
+   0,
+   7
+  ],
+  "run": "1125-1912"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "task": "cooling-water-flush-plan",
+  "filed": true,
+  "reward": 0.097222,
+  "gate2": [
+   0,
+   6
+  ],
+  "run": "1125-1912"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "data-hall-device-takeoff",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1800"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "landscape-sheet-revision",
+  "filed": true,
+  "reward": 0.03896103896103896,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "foundation-strategy",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "data-hall-mep-routing-offset",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "fill-compaction-acceptance",
+  "filed": true,
+  "reward": 0.009259259259259259,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "data-center-site-model",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "footing-settlement-verification",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "emergency-spillway-check",
+  "filed": true,
+  "reward": 0.10810810810810811,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "backfeed-energization-reply",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "fire-solve-convergence",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "engineers-estimate-check",
+  "filed": true,
+  "reward": 0.043478260869565216,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "wind-diaphragm-shear",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "solar-supplemental-review",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "fire-test-validation-memo",
+  "filed": true,
+  "reward": 0.057692307692307696,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "heat-rejection-life-cycle-cost",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "permission-to-operate-memo",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "roof-deck-design",
+  "filed": true,
+  "reward": 0.028571,
+  "gate2": [
+   0,
+   6
+  ],
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "seismic-diaphragm-shear",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "frame-extension-method",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "eor-review-corrections",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "cooling-water-flush-plan",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "division-26-specifications",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "data-hall-mep-routing",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "mv-conveyance-study",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "shoring-design-verification",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "pre-application-capacity-respons",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "les-mesh-resolution",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1126-1804"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "backfeed-energization-reply",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1127-0515"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "lv-cable-sizing",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "1127-0515"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "solar-supplemental-review",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1127-0515"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "permission-to-operate-memo",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1127-0515"
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "task": "pre-application-capacity-respons",
+  "filed": null,
+  "reward": null,
+  "gate2": null,
+  "run": "1127-0515"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "wind-diaphragm-shear",
+  "filed": true,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "runs_robust"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-control",
+  "task": "heat-rejection-life-cycle-cost",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "runs_robust"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "task": "data-hall-device-takeoff",
+  "filed": true,
+  "reward": 0.13913,
+  "gate2": [
+   0,
+   1
+  ],
+  "run": "runs_robust"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-control",
+  "task": "data-hall-device-takeoff",
+  "filed": true,
+  "reward": 0.069565,
+  "gate2": [
+   0,
+   1
+  ],
+  "run": "runs_robust"
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-control",
+  "task": "wind-diaphragm-shear",
+  "filed": false,
+  "reward": 0.0,
+  "gate2": null,
+  "run": "runs_robust"
+ }
+]

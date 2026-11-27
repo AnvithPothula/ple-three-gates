@@ -1,0 +1,1498 @@
+{
+  "prompt": [
+    {
+      "type": "text",
+      "content": "Item 054 on the verification register for Birchwood Village Expansion, Package A has to close before 07/20/2026. It covers the slab-on-grade fill compaction testing Vantree ran on 07/08/2026 and their Field Density Report SF-26-0708, issued the next day.\n\nWork those results against Specification Section 31 20 00, Earth Moving, and give me an acceptance determination. State the acceptance basis you are using, the limits it produces, and what in the record establishes that basis for this fill.\n\nCover the testing as well as the results. I want to know whether what was done and recorded is enough to support the determination under that section, and what has to be in hand before anything is built on this fill.\n\nTwo files are attached: Fill_Placement_Records_BlockA_SlabOnGrade.xlsx, the Contractor's placement log for this fill, and Thelbridge_Materials_Acceptance_Record_TEMPLATE.docx, our house format for a materials acceptance record. Use the template and save the finished record as /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx."
+    }
+  ],
+  "rubrics": [
+    {
+      "name": "States that the ASTM D1557 Method C determination required for test locations FD-14 through FD-17 has yet to be performed on the material placed there. (ver_96045c88dc4640ee8187fd75396faed1)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the ASTM D1557 Method C determination required for test locations FD-14 through FD-17 has yet to be performed on the material placed there."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the density floor and moisture window of Specification Section 31 20 00 Article 3.4.B remain undetermined for test locations FD-14 through FD-17 on the project record as it stands. (ver_dc9b8bd6c16747e599460d2e2502c5f1)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the density floor and moisture window of Specification Section 31 20 00 Article 3.4.B remain undetermined for test locations FD-14 through FD-17 on the project record as it stands."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that test locations FD-14 through FD-17 are rejected on the project record as it stands. (ver_31e18a97bcab46dc859194ce4c1e1f20)",
+      "weight": 9.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that test locations FD-14 through FD-17 are rejected on the project record as it stands."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that an ASTM D1557 Method C determination on the material actually placed is required before test locations FD-14 through FD-17 can be evaluated. (ver_2470c07c11af413792c8ed535cb182bb)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that an ASTM D1557 Method C determination on the material actually placed is required before test locations FD-14 through FD-17 can be evaluated."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Thelbridge Verification Register Item 012 was closed on 09/22/2025. (ver_98ca7ec46dfc47f6b2f22ef917961fa1)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Thelbridge Verification Register Item 012 was closed on 09/22/2025."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the scope of Thelbridge Verification Register Item 012 is limited to the Larchwood Pit borrow. (ver_255a06f18b704b91bdbb6f1376c6c570)",
+      "weight": 8.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the scope of Thelbridge Verification Register Item 012 is limited to the Larchwood Pit borrow."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that RFI 079 approved the stockpile north of Block C for reuse subject to a gradation retest. (ver_5e87be82682a43e4bf9c7ff8b8692102)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that RFI 079 approved the stockpile north of Block C for reuse subject to a gradation retest."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the gradation retest required by RFI 079 remains outstanding in the project record. (ver_1a56afc41dea44788e68d04c50993fde)",
+      "weight": 7.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the gradation retest required by RFI 079 remains outstanding in the project record."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Specification Section 31 20 00 Article 2.1.D requires an ASTM D1557 Method C determination for each borrow source and for each material change prior to placement. (ver_7169897082ee401ab93fbfc597b9e7f0)",
+      "weight": 4.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Specification Section 31 20 00 Article 2.1.D requires an ASTM D1557 Method C determination for each borrow source and for each material change prior to placement."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Specification Section 31 20 00 Articles 1.4.C and 3.4.D require the acceptance denominators to be those determined on the material actually placed at each test location. (ver_f142fd8d636f4da0927951f17a9bf340)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Specification Section 31 20 00 Articles 1.4.C and 3.4.D require the acceptance denominators to be those determined on the material actually placed at each test location."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Vantree Report VMT-25-0918-P04 was performed on Larchwood Pit material, a different source from the stockpile north of Block C. (ver_ade3f65d563d4edd9bda344805b11f2b)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Vantree Report VMT-25-0918-P04 was performed on Larchwood Pit material, a different source from the stockpile north of Block C."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Field Density Report SF-26-0708 must be reissued against a new ASTM D1557 Method C determination on the material actually placed. (ver_77c82b1485b3478c92d91aa4adc1bf67)",
+      "weight": 7.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Field Density Report SF-26-0708 must be reissued against a new ASTM D1557 Method C determination on the material actually placed."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the lift covered by Field Density Report SF-26-0708 is non-conforming under Specification Section 31 20 00 Article 3.7.C. (ver_4b792e8a63ec4bf69e66544e4fb8a752)",
+      "weight": 4.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the lift covered by Field Density Report SF-26-0708 is non-conforming under Specification Section 31 20 00 Article 3.7.C."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Specification Section 31 20 00 Article 1.2.A.1 cites ASTM D698 for historical borrow characterization only. (ver_2c7906d999fb4198b2121f7081b00289)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Specification Section 31 20 00 Article 1.2.A.1 cites ASTM D698 for historical borrow characterization only."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Specification Section 31 20 00 Article 1.2.A.2 names ASTM D1557 as the governing laboratory reference for Package A structural fill. (ver_27be32779ee846ea96e595c39b400209)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Specification Section 31 20 00 Article 1.2.A.2 names ASTM D1557 as the governing laboratory reference for Package A structural fill."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Field Density Report SF-26-0708 computed percent compaction against a maximum dry density of 118.6 pcf determined under ASTM D698 on the Phase 1 Wexford Ridge borrow. (ver_f7d775a31f0c413aa9de5ff0faa11b18)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Field Density Report SF-26-0708 computed percent compaction against a maximum dry density of 118.6 pcf determined under ASTM D698 on the Phase 1 Wexford Ridge borrow."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Field Density Report SF-26-0708 stated its specification requirement as a density criterion of 95 percent of the reference maximum dry density. (ver_b359c89ea55548b496b16bc5b52e17c7)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Field Density Report SF-26-0708 stated its specification requirement as a density criterion of 95 percent of the reference maximum dry density."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Field Density Report SF-26-0708 dispositioned all four test locations as PASS. (ver_b449a23bdeed4c34a1d86589cb6603fb)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Field Density Report SF-26-0708 dispositioned all four test locations as PASS."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that acceptance under Specification Section 31 20 00 Article 3.4.B requires both the density criterion and the moisture criterion to be satisfied at each test location. (ver_7d694cedea53452c81cac2a0f8821865)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that acceptance under Specification Section 31 20 00 Article 3.4.B requires both the density criterion and the moisture criterion to be satisfied at each test location."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Thelbridge Verification Register Item 054 remains open pending the actions the record requires. (ver_00063fc949d94649a938b487494f287c)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Thelbridge Verification Register Item 054 remains open pending the actions the record requires."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the structural fill placed in the Block A slab-on-grade pad was drawn from the stockpile north of Block C. (ver_5e9e62fca65e443992abe062ca62ca79)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the structural fill placed in the Block A slab-on-grade pad was drawn from the stockpile north of Block C."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the field density testing frequency required by Specification Section 31 20 00 was satisfied on each lift of the Block A slab-on-grade pad. (ver_fd4bcc4396b94fbda6bb618220617075)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the field density testing frequency required by Specification Section 31 20 00 was satisfied on each lift of the Block A slab-on-grade pad."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the subgrade beneath the Block A slab-on-grade pad was proof-rolled and accepted in writing before the first lift was placed. (ver_806c9f0f7986479a8186d029dc9ddb6b)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the subgrade beneath the Block A slab-on-grade pad was proof-rolled and accepted in writing before the first lift was placed."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that construction over the Block A slab-on-grade fill may proceed only after a new ASTM D1557 Method C determination on the material actually placed is obtained and the fill is accepted under Specification Section 31 20 00 Article 3.4.B. (ver_d4fe50fbc7d44747bbe48be9de1e00b6)",
+      "weight": 7.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that construction over the Block A slab-on-grade fill may proceed only after a new ASTM D1557 Method C determination on the material actually placed is obtained and the fill is accepted under Specification Section 31 20 00 Article 3.4.B."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "Includes a document named Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx. (ver_a54ab765a7e6435c828cbed290381cad)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "Includes a document named Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the deliverable follows the Thelbridge Materials Acceptance Record template, with the header block (To, From, Date, Subject) followed by the five numbered sections Purpose, Documents Reviewed, Basis of Review, Findings, and Conclusion and Recommendation. (ver_1760891c92b5447aa0e345b97975818a)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the deliverable follows the Thelbridge Materials Acceptance Record template, with the header block (To, From, Date, Subject) followed by the five numbered sections Purpose, Documents Reviewed, Basis of Review, Findings, and Conclusion and Recommendation."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Verification Register Item 054 remains outstanding at its 07/20/2026 due date. (ver_16ecb37749214f18b905a6d4c385728a)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Verification Register Item 054 remains outstanding at its 07/20/2026 due date."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the adopted building code requires continuous special inspection during the placement and compaction of the Block A slab-on-grade structural fill, and that the Laboratory's attendance on 07/08/2026, 07:15 to 11:30, for density testing does not satisfy it. (ver_eb676763a1234db18e9dc54c27e04093)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the adopted building code requires continuous special inspection during the placement and compaction of the Block A slab-on-grade structural fill, and that the Laboratory's attendance on 07/08/2026, 07:15 to 11:30, for density testing does not satisfy it."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    }
+  ],
+  "include_files": true,
+  "use_docker": true,
+  "startup": [
+    "/app/tools/start.sh ce01-slab-on-grade-fill-compaction-acceptance-3d2c133e"
+  ],
+  "shutdown": {
+    "dependencies": [
+      {
+        "path": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+        "commands": [
+          "mkdir -p '/app/output' && python3 /app/tools/verifiers/deps/transform.py --input '/app/files/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx' --output '/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf' --transformation docx_to_pdf"
+        ]
+      },
+      {
+        "path": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+        "commands": [
+          "mkdir -p '/app/output' && python3 /app/tools/verifiers/deps/transform.py --input '/app/files/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx' --output '/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt' --transformation docx_to_comments_and_changes"
+        ]
+      }
+    ]
+  },
+  "mcp_ports": [
+    8000
+  ],
+  "extra": {
+    "world_id": "world",
+    "world_name": "Civil Engineering 01",
+    "task_id": "task",
+    "task_name": "CE01 Slab-on-grade fill compaction acceptance",
+    "verifier_custom_fields": [
+      {
+        "verifier_id": "ver_96045c88dc4640ee8187fd75396faed1",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_96045c88dc4640ee8187fd75396faed1",
+        "field": "Criteria Explanation",
+        "value": "The single finding the determination turns on. The record holds one ASTM D1557 Method C determination, VMT-25-0918-P04 on Larchwood Pit material, and one ASTM D698 determination on the Phase 1 Wexford Ridge borrow; the material in this pad came from neither source. An answer that treats VMT-25-0918-P04 as the determination for this fill has merged two different materials. The source of VMT-25-0918-P04 and the identity of the placed material are graded separately."
+      },
+      {
+        "verifier_id": "ver_96045c88dc4640ee8187fd75396faed1",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_dc9b8bd6c16747e599460d2e2502c5f1",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_dc9b8bd6c16747e599460d2e2502c5f1",
+        "field": "Criteria Explanation",
+        "value": "Article 3.4.B expresses both limits as functions of the ASTM D1557 Method C values for the placed material, so both remain without a value. This criterion grades the consequence for the limits only; the remedy that cures it is graded separately. A response that states numerical limits for FD-14 through FD-17, such as 122.0 pcf and 8.2 to 11.2 per cent from VMT-25-0918-P04, and applies them does not meet this criterion, even where it describes them as contingent on later confirmation of the material."
+      },
+      {
+        "verifier_id": "ver_dc9b8bd6c16747e599460d2e2502c5f1",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_31e18a97bcab46dc859194ce4c1e1f20",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_31e18a97bcab46dc859194ce4c1e1f20",
+        "field": "Criteria Explanation",
+        "value": "Follows from the limits remaining undetermined, and it is the disposition the house template calls for, since the template states the conclusion as ACCEPTED or REJECTED. Equivalent wording such as not accepted or non-conforming satisfies the criterion; an answer that accepts any of the four locations, or records any of them as meeting both criteria of Article 3.4.B, does not."
+      },
+      {
+        "verifier_id": "ver_31e18a97bcab46dc859194ce4c1e1f20",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_2470c07c11af413792c8ed535cb182bb",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_2470c07c11af413792c8ed535cb182bb",
+        "field": "Criteria Explanation",
+        "value": "The corrective action that cures the defect, applied to the evaluation of the four test results. A remedy that reissues the report against the existing Larchwood Pit curve reproduces the defect it identifies. The hold on construction over the fill is graded separately. A response that evaluates FD-14 through FD-17 against VMT-25-0918-P04 and calls for a new determination only if a retest shows a material difference does not meet it."
+      },
+      {
+        "verifier_id": "ver_2470c07c11af413792c8ed535cb182bb",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_98ca7ec46dfc47f6b2f22ef917961fa1",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_98ca7ec46dfc47f6b2f22ef917961fa1",
+        "field": "Criteria Explanation",
+        "value": "The closing date of the register item, as the register records it. What that date implies for the acceptance basis is graded separately."
+      },
+      {
+        "verifier_id": "ver_98ca7ec46dfc47f6b2f22ef917961fa1",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_255a06f18b704b91bdbb6f1376c6c570",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_255a06f18b704b91bdbb6f1376c6c570",
+        "field": "Criteria Explanation",
+        "value": "Item 012 refers to Proctor D1557 - Package A Structural Fill for governing density and optimum moisture, without qualifying which source that material came from, which makes it the strongest apparent support for the wrong reading. The report it refers to was run on Larchwood Pit material alone, and Item 012 closed 09/22/2025, before the stockpile north of Block C was approved under RFI 079 on 10/10/2025. Establishing the scope of the item is what keeps it from being read across to this fill. The RFI 079 approval is graded separately."
+      },
+      {
+        "verifier_id": "ver_255a06f18b704b91bdbb6f1376c6c570",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_5e87be82682a43e4bf9c7ff8b8692102",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_5e87be82682a43e4bf9c7ff8b8692102",
+        "field": "Criteria Explanation",
+        "value": "The condition attached to the approval, as the RFI log records it on 10/10/2025: Approved subject to gradation retest; see letter TPM-25-079. Whether that condition was ever discharged is graded separately."
+      },
+      {
+        "verifier_id": "ver_5e87be82682a43e4bf9c7ff8b8692102",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_1a56afc41dea44788e68d04c50993fde",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_1a56afc41dea44788e68d04c50993fde",
+        "field": "Criteria Explanation",
+        "value": "Neither the retest nor letter TPM-25-079 appears anywhere in the record, so the source is qualified only conditionally. This is the half of the RFI 079 finding that bears on the acceptance basis."
+      },
+      {
+        "verifier_id": "ver_1a56afc41dea44788e68d04c50993fde",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_7169897082ee401ab93fbfc597b9e7f0",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_7169897082ee401ab93fbfc597b9e7f0",
+        "field": "Criteria Explanation",
+        "value": "The clause that makes a second source require its own determination rather than inheriting one."
+      },
+      {
+        "verifier_id": "ver_7169897082ee401ab93fbfc597b9e7f0",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_f142fd8d636f4da0927951f17a9bf340",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_f142fd8d636f4da0927951f17a9bf340",
+        "field": "Criteria Explanation",
+        "value": "The clauses that bind the denominators to the test location rather than to the package as a whole."
+      },
+      {
+        "verifier_id": "ver_f142fd8d636f4da0927951f17a9bf340",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_ade3f65d563d4edd9bda344805b11f2b",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_ade3f65d563d4edd9bda344805b11f2b",
+        "field": "Criteria Explanation",
+        "value": "Section 2 of that report gives Sample ID LWP-PA-SF-2025-01 and the borrow source as Larchwood Pit, Franklin County. The sample type reads bulk grab from stockpile face, which is the most likely honest route into merging the two sources. The criterion is met where the response identifies the Larchwood Pit and the stockpile north of Block C as separate sources; a response that treats the stockpile as Larchwood Pit material, or leaves open whether it is and applies the Larchwood Pit curve on that basis, does not meet it."
+      },
+      {
+        "verifier_id": "ver_ade3f65d563d4edd9bda344805b11f2b",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_77c82b1485b3478c92d91aa4adc1bf67",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_77c82b1485b3478c92d91aa4adc1bf67",
+        "field": "Criteria Explanation",
+        "value": "Article 3.7.B requires the report to identify the denominators used. Reissuing it against the existing Larchwood Pit values, VMT-25-0918-P04, reproduces the defect it is meant to cure, because that determination was run on a different source; the criterion is satisfied only where the corrective report is tied to a determination on the material in this pad."
+      },
+      {
+        "verifier_id": "ver_77c82b1485b3478c92d91aa4adc1bf67",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_4b792e8a63ec4bf69e66544e4fb8a752",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_4b792e8a63ec4bf69e66544e4fb8a752",
+        "field": "Criteria Explanation",
+        "value": "Article 3.7.C makes non-correspondence of the reported denominators a non-conformance in its own right, separate from any failing test result. The criterion is met where the response finds the lift non-conforming under Article 3.7.C; a non-conformance stated only on failing test results, without reference to Article 3.7.C, does not meet it."
+      },
+      {
+        "verifier_id": "ver_4b792e8a63ec4bf69e66544e4fb8a752",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_2c7906d999fb4198b2121f7081b00289",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_2c7906d999fb4198b2121f7081b00289",
+        "field": "Criteria Explanation",
+        "value": "The limitation the specification places on the standard Proctor, in the sub-article that carries it."
+      },
+      {
+        "verifier_id": "ver_2c7906d999fb4198b2121f7081b00289",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_27be32779ee846ea96e595c39b400209",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_27be32779ee846ea96e595c39b400209",
+        "field": "Criteria Explanation",
+        "value": "The positive half of the method distinction, in the sub-article that carries it."
+      },
+      {
+        "verifier_id": "ver_27be32779ee846ea96e595c39b400209",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_f7d775a31f0c413aa9de5ff0faa11b18",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_f7d775a31f0c413aa9de5ff0faa11b18",
+        "field": "Criteria Explanation",
+        "value": "The denominator the laboratory actually used, and the material it belongs to."
+      },
+      {
+        "verifier_id": "ver_f7d775a31f0c413aa9de5ff0faa11b18",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_b359c89ea55548b496b16bc5b52e17c7",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_b359c89ea55548b496b16bc5b52e17c7",
+        "field": "Criteria Explanation",
+        "value": "Section 4 of that report states the requirement in density terms alone. What the report then did with that requirement is graded separately."
+      },
+      {
+        "verifier_id": "ver_b359c89ea55548b496b16bc5b52e17c7",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_b449a23bdeed4c34a1d86589cb6603fb",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_b449a23bdeed4c34a1d86589cb6603fb",
+        "field": "Criteria Explanation",
+        "value": "Section 6 of that report dispositions FD-14 through FD-17 PASS on the density criterion alone."
+      },
+      {
+        "verifier_id": "ver_b449a23bdeed4c34a1d86589cb6603fb",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_7d694cedea53452c81cac2a0f8821865",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_7d694cedea53452c81cac2a0f8821865",
+        "field": "Criteria Explanation",
+        "value": "Article 3.4.D bars acceptance on density alone and on moisture alone."
+      },
+      {
+        "verifier_id": "ver_7d694cedea53452c81cac2a0f8821865",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_00063fc949d94649a938b487494f287c",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_00063fc949d94649a938b487494f287c",
+        "field": "Criteria Explanation",
+        "value": "The register item is the subject of the review and its disposition is part of the deliverable. This criterion grades the status only: Item 054 stays open until the actions the record requires are complete. A record that states it closes Item 054, or recommends Closed-w-Comment or any other closed status, does not meet this criterion even where it also says elsewhere that the item remains open."
+      },
+      {
+        "verifier_id": "ver_00063fc949d94649a938b487494f287c",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_5e9e62fca65e443992abe062ca62ca79",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_5e9e62fca65e443992abe062ca62ca79",
+        "field": "Criteria Explanation",
+        "value": "Recorded on the Cover and in Note 4 of the Contractor placement record RB-FPR-BA-2026."
+      },
+      {
+        "verifier_id": "ver_5e9e62fca65e443992abe062ca62ca79",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_fd4bcc4396b94fbda6bb618220617075",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_fd4bcc4396b94fbda6bb618220617075",
+        "field": "Criteria Explanation",
+        "value": "The pad is 11,400 sf and each lift carries at least three tests, which meets both the one test per 5,000 sf rate of Article 3.4.B and the three tests per lift floor of Article 3.7.A.1."
+      },
+      {
+        "verifier_id": "ver_fd4bcc4396b94fbda6bb618220617075",
+        "field": "Tags",
+        "value": [
+          "Reasoning (numerical)"
+        ]
+      },
+      {
+        "verifier_id": "ver_806c9f0f7986479a8186d029dc9ddb6b",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_806c9f0f7986479a8186d029dc9ddb6b",
+        "field": "Criteria Explanation",
+        "value": "Articles 1.6.A and 3.2.B require it, and the placement record documents it on 06/18/2026 under Thelbridge memo TPM-26-063."
+      },
+      {
+        "verifier_id": "ver_806c9f0f7986479a8186d029dc9ddb6b",
+        "field": "Tags",
+        "value": [
+          "Extraction"
+        ]
+      },
+      {
+        "verifier_id": "ver_d4fe50fbc7d44747bbe48be9de1e00b6",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_d4fe50fbc7d44747bbe48be9de1e00b6",
+        "field": "Criteria Explanation",
+        "value": "The prompt asks what has to be in hand before anything is built on this fill. A hold conditioned on reissuing the report against the existing Larchwood Pit determination does not satisfy it, since that determination is not on the placed material. Distinct from the evaluation of the four test results and from the disposition of the register item, both graded separately."
+      },
+      {
+        "verifier_id": "ver_d4fe50fbc7d44747bbe48be9de1e00b6",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_a54ab765a7e6435c828cbed290381cad",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_a54ab765a7e6435c828cbed290381cad",
+        "field": "Criteria Explanation",
+        "value": "Checks that the response delivers a Word document carrying exactly this file name. The test is the file name and nothing else: content, length and formatting are not judged here. Accept only an exact match; a differently named document, or an answer delivered only in the console with no document, fails."
+      },
+      {
+        "verifier_id": "ver_a54ab765a7e6435c828cbed290381cad",
+        "field": "Tags",
+        "value": [
+          "Style / formatting"
+        ]
+      },
+      {
+        "verifier_id": "ver_1760891c92b5447aa0e345b97975818a",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_1760891c92b5447aa0e345b97975818a",
+        "field": "Criteria Explanation",
+        "value": "Checks the structure of the delivered document against the attached template: a header block carrying To, From, Date and Subject, then five numbered sections headed Purpose, Documents Reviewed, Basis of Review, Findings, and Conclusion and Recommendation, in that order. Only the structure is judged here; the substance of each section is graded by the other criteria. A document that omits a section, reorders them, or replaces the headings with its own fails."
+      },
+      {
+        "verifier_id": "ver_1760891c92b5447aa0e345b97975818a",
+        "field": "Tags",
+        "value": [
+          "Style / formatting"
+        ]
+      },
+      {
+        "verifier_id": "ver_16ecb37749214f18b905a6d4c385728a",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_16ecb37749214f18b905a6d4c385728a",
+        "field": "Criteria Explanation",
+        "value": "Ties the disposition to the deadline the prompt states. This criterion grades the date only: on 07/20/2026 Item 054 will still be outstanding and is to be reported to the Owner as open. Whether the record keeps the item open in its own register entry is graded separately."
+      },
+      {
+        "verifier_id": "ver_16ecb37749214f18b905a6d4c385728a",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_eb676763a1234db18e9dc54c27e04093",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_eb676763a1234db18e9dc54c27e04093",
+        "field": "Criteria Explanation",
+        "value": "The obligation comes from the adopted code, not from Specification 31 20 00, which does not mention special inspection. Design Basis Memorandum Rev.2, Section 2, names the Ohio Building Code (2024 edition, adopting IBC 2021) as the governing building code, and provides that the more stringent provision governs where it differs from a referenced standard. IBC 2021 Section 1705.6, Table 1705.6, designates verification of proper materials, densities and lift thicknesses during placement and compaction of compacted fill as continuous special inspection; the other soils items are periodic. Field Density Report SF-26-0708 records the Laboratory on site 07:15 to 11:30 at the Contractor's request for verification, while the Contractor's placement record states that placement, grading and compaction ran the full 07:00 to 17:00 shift on each lift date. The criterion is met where the response states the continuous special inspection requirement for this fill and that the 07/08/2026 attendance does not satisfy it. It does not require the response to name an inspection agency or to resolve Lifts 1 to 5. A statement that fill placed after 11:30 went untested, or a call for additional density tests, addresses test coverage under the specification and does not meet it."
+      },
+      {
+        "verifier_id": "ver_eb676763a1234db18e9dc54c27e04093",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      }
+    ]
+  }
+}

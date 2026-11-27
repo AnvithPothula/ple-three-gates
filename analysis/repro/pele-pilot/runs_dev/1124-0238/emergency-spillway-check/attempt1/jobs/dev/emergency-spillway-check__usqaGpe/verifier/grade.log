@@ -1,0 +1,49 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.10810810810810811,
+  "passed_score": 0.10810810810810811,
+  "combined_score": 0.10810810810810811,
+  "weighted_points": 4.0,
+  "possible_weighted_points": 37.0,
+  "binding": [
+    {
+      "renderings": [
+        "Memo_to_Callaway_Spillway_2026-10-31.pdf",
+        "Memo_to_Callaway_Spillway_2026-10-31_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Memo_to_Callaway_Spillway_2026-10-31.pdf.txt",
+        "Memo_to_Callaway_Spillway_2026-10-31_comments.txt"
+      ],
+      "chars": 5033
+    }
+  ],
+  "candidate_chars": 5033,
+  "primary_score": 0.10810810810810811,
+  "reward": 0.10810810810810811,
+  "candidate": "2 vendor rendering text(s) + final message"
+}

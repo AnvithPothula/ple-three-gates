@@ -1,0 +1,8 @@
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.34937,
+  "grader_reward": 0.153642,
+  "grader_rule_rebuilt": 0.153642,
+  "items": 4,
+  "note": "4 sections; register forfeit on 1; 4 O' from the re-graded submission"
+}

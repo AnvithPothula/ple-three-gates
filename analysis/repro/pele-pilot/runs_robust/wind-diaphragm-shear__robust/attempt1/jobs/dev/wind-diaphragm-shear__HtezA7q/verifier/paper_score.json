@@ -1,0 +1,8 @@
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.0,
+  "grader_reward": 0.0,
+  "grader_rule_rebuilt": 0.0,
+  "items": 0,
+  "note": "nothing gradable (exec_status=ok, valid=0.0, parse_ok=False)"
+}

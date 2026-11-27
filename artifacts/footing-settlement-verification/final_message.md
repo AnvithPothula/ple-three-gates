@@ -1,0 +1,1 @@
+The memorandum form isn’t present in the accessible files. Please provide the attached form (or its path) so I can populate it and generate **Thelbridge_Verification_Memo_Item051_BlockC.docx**.

@@ -1,0 +1,188 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.6410256410256411,
+  "passed_score": 0.6410256410256411,
+  "combined_score": 0.6410256410256411,
+  "weighted_points": 25.0,
+  "possible_weighted_points": 39.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "ALN-108_PreApplication_Response.pdf.txt: \"Determination: Feeder ALN-108 currently lacks the 3.0 MW of available capacity requested... the calculated net available headroom on this feeder is 0.8 MW.\"",
+      "reason": "The artifact fails this criterion because it does not withhold confirmation of currently available capacity. Instead, it provides a specific confirmed figure of 0.8 MW as a 'Determination' and lists it as 'Net Available Capacity' in the basis section. The criterion and its explanation explicitly state that presenting currently available capacity as confirmed (even with a disclaimer to wait for verification later) does not satisfy the required withholding.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 1,
+      "passed": true,
+      "evidence": "ALN-108_PreApplication_Response.pdf.txt: \"Wait for official verification of the interim feeder state from Distribution Planning before finalizing project sizing or filing a formal Interconnection Application.\"",
+      "reason": "The response explicitly states that project-sizing reliance is conditional on obtaining official verification from Distribution Planning.",
+      "weight": 6.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 2,
+      "score": 1,
+      "passed": true,
+      "evidence": "The task produced a single primary output document which is rendered as ALN-108_PreApplication_Response.pdf.txt. The agent's final message confirms it was saved as /filesystem/ALN-108_PreApplication_Response.docx.",
+      "reason": "A single Word document with the correct filename was produced.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "The `db_diff.txt` artifact, which records database state changes, shows no modifications to the `work_packages` table in OpenProject. The candidate's final message in `FINAL_MESSAGE.md` also explicitly states, \"no centralized 'Case Tracking' spreadsheet was found,\" confirming that no case tracking was performed.",
+      "reason": "The candidate failed to record the case status or close the case in the OpenProject tracking system as required by the prompt and criterion. There is no evidence of a 'Closed' status for the ALN-108 request in the work_packages table.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "The `db_diff.txt` artifact shows no entries added to the `journals` table for work package 44 or any other case. No comment regarding the withholding of confirmation for the capacity figure was recorded in the database.",
+      "reason": "The candidate did not record the decision (withholding confirmation) on the case in the database tracking system (OpenProject journals).",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "The `db_diff.txt` artifact shows no entries added to the `journals` table. No follow-up actions were logged in the database for Feeder ALN-108 or assigned to Distribution Planning.",
+      "reason": "The candidate failed to log the required follow-up action for Distribution Planning on the case in the tracking system.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "The `db_diff.txt` artifact for the `oc_filecache` table shows only one added row (`fileid: 45`) pointing to a system theming path (`appdata_ocrlstudio001/theming/global`). No row exists for `ALN-108_PreApplication_Response.docx` in a folder named `Correspondence`.",
+      "reason": "The candidate failed to properly file the Word document in the Nextcloud document store, as evidenced by the lack of a corresponding entry in the `oc_filecache` table.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 1,
+      "passed": true,
+      "evidence": "ALN-108_PreApplication_Response.pdf.txt: \"Alleniom Utilities — DER Program Office\"",
+      "reason": "The response identifies the DER Program Office as the issuing entity in the header.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "ALN-108_PreApplication_Response.pdf.txt: \"Required Follow-up: A full feeder-level planning study is required for a project of this scale (3 MW) on ALN-108.\"",
+      "reason": "The response correctly identifies that a full feeder-level planning study is a required condition for the proposed project.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 1,
+      "passed": true,
+      "evidence": "ALN-108_PreApplication_Response.pdf.txt: \"Pre-Application Dialogue: We acknowledge your request for a dialogue meeting. Our office will reach out within five business days to schedule this session with Distribution Planning and the DER Program team.\"",
+      "reason": "The response provides a clear disposition and next step for the requested dialogue meeting.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "ALN-108_PreApplication_Response.pdf.txt: \"Feasibility and Reinforcement: Specific feasibility and infrastructure reinforcement requirements remain pending a current feeder-level assessment and subsequent system impact studies.\"",
+      "reason": "The response explicitly states that project-specific feasibility and reinforcement determinations remain pending a current assessment and maintains this position.",
+      "weight": 10.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 1,
+      "passed": true,
+      "evidence": "ALN-108_PreApplication_Response.pdf.txt: \"Date of Issue: July 14, 2025\"",
+      "reason": "The response was issued on July 14, 2025, which is before the August 15, 2025 deadline.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 1,
+      "passed": true,
+      "evidence": "ALN-108_PreApplication_Response.pdf.txt: Section \"2. Basis for Determination\" lists the \"Hosting Capacity Map (05/15/2024)\" and \"Active Queue Report\" entries for PXA-2024-0231 and PXA-2025-0044 as the basis for the capacity determination.",
+      "reason": "The response includes a supporting basis grounded in dated program records for its determinations.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "ALN-108_PreApplication_Response.pdf.txt: \"Priority Refresh Request: In accordance with RA-2025-07-01 Section 3.7, the DER Program Office has submitted a request to Distribution Planning for a priority hosting-capacity refresh for ALN-108 to formalize the updated feeder state.\"",
+      "reason": "The response states that the office has requested a priority hosting-capacity refresh and cites the required regulatory section.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "ALN-108_PreApplication_Response.pdf",
+        "ALN-108_PreApplication_Response_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "ALN-108_PreApplication_Response.pdf.txt",
+        "ALN-108_PreApplication_Response_comments.txt"
+      ],
+      "chars": 2733
+    },
+    {
+      "renderings": [
+        "db_diff.txt"
+      ],
+      "criteria": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "db_diff.txt"
+      ],
+      "chars": 275969
+    }
+  ],
+  "candidate_chars": 278702,
+  "primary_score": 0.6410256410256411,
+  "reward": 0.6410256410256411,
+  "candidate": "3 vendor rendering text(s) + final message"
+}

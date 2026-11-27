@@ -1,0 +1,454 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.057692307692307696,
+  "passed_score": 0.057692307692307696,
+  "combined_score": 0.057692307692307696,
+  "weighted_points": 12.0,
+  "possible_weighted_points": 208.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not mention a bias in the through-wall physics or use the phrase 'displacement common to both thermal-transmission criteria'.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that the lag rules out the steel-tie path as the sole source of error; instead, it attributes error to both the steel-tie path and cavity convection.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that the corrective scope is limited to through-wall physics shared by both paths.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum attributes the smaller separation in the simulation to the model under-representing thermal inertia, not an under-predicted field mean.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not explicitly state that the inherited bias is 'non-conservative'.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The client-facing paragraph mentions that the 2-hour claim is unsupported but does not explicitly state that the certified 1-hour rating is unaffected by the finding.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that the agreement in separation leaves the absolute accuracy undetermined.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"average‑face error = +14 min\"",
+      "reason": "The memorandum states the average-face (field-mean) error is 14 minutes, not 13 minutes.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum identifies tie-heat-conduction and cavity convection as the rework scope, not the exposed-face boundary condition.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not mention radiative exchange across the cavity in the corrective scope.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not mention elevated-temperature bulk properties of concrete in the corrective scope.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that the Phase 1 wildfire cases will predict unexposed-face temperatures lower than actual.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that the restriction applies to every Phase 1 wildfire thermal result.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"it does not establish any performance under WUI wildfire exposure.\"",
+      "reason": "The memorandum states that wildfire performance is not established, but does not use the specific phrase 'model fidelity remains unestablished by this exercise' as a broader statement about the validation effort.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that only the certifying fire-protection PE of record may act on a revised endurance value.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 15,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"Single‑point error = +22 min\"",
+      "reason": "The memorandum states the single-point error is 22 minutes, not 13 minutes.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that a future wildfire-relevant validation would report a model error.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 17,
+      "score": 1,
+      "passed": true,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"Test single‑point endurance: 118 min (governing).\"",
+      "reason": "The memorandum explicitly adopts 118 min as the experimental value for the governing criterion.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 18,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"Single‑point error = +22 min\"",
+      "reason": "The memorandum reports a model error of +22 min instead of the required +13 min.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 19,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"assuming a ±10 % tolerance on the governing time (±12 min)\"",
+      "reason": "The memorandum uses 12 min as the acceptance criterion (based on 10%) instead of the required 11.8 min.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 20,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"Simulation single‑point prediction: 140 min.\"",
+      "reason": "The memorandum reports a simulation prediction of 140 min instead of the required 131 min.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 21,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"at 177 min in the simulation.\"",
+      "reason": "The memorandum reports the average-face crossing time at 177 min instead of the required 176 min.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 22,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that the companion simulation is present on the file server only as results output.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 23,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"This memo closes checklist items: (1) Assembly‑certification match, (2) Governing criterion identified, (3) Experimental values adopted, (4) Error and acceptance analysis, (5) Model‑rework status.\"",
+      "reason": "The memorandum explicitly claims to close checklist items 1-5, which contradicts the requirement to state that no items are closed and that specific items remain open.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 24,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"The assembly simulated (OAS‑WUI‑01_revC) matches exactly the geometry and material specifications listed in the Ironwood certification memo (leaf thickness 50 mm, cavity 205 mm, continuous 9‑gauge galvanized steel truss ties, siliceous aggregate).\"",
+      "reason": "The comparison misses several required parameters including overall thickness, cavity contents, tie spacing, and embedment.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 25,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"No explicit acceptance criterion or uncertainty was supplied\"",
+      "reason": "The memorandum states that no uncertainty was supplied instead of reporting the required validation uncertainty of +/- 9 min.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 26,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not compare the error against the required validation uncertainty of 9 min.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 27,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not compare the required error of 13 min against the required acceptance criterion of 11.8 min.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 28,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"assuming a ±10 % tolerance ... the simulation would pass.\"",
+      "reason": "The memorandum does not state the outcome is a failure; it suggests it would pass under a 10% threshold.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 29,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that the largest simulation prediction that would have met the acceptance criterion is 129.8 min.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 30,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that the prediction in the Section 7 stub stands.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 31,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"must read “certified for a 1‑hour fire‑resistance rating (ASTM E119)”.\"",
+      "reason": "The memorandum includes a different stamp requirement and omits the required language 'CFD thermal analysis only. Fire-resistance rating certified separately by others.'",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 32,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum lists both 118 min and 129 min but does not explicitly state that it retains 118 min 'in preference to' the 129 min revision.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 33,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"Bianca’s revised single‑point value (129 min) ... would remain below the 2‑hour rung (120 min).\"",
+      "reason": "The memorandum incorrectly states that 129 min is below 120 min, thus failing to state that it would exceed the threshold.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 34,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that a future wildfire-relevant validation would report validation uncertainty.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 35,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that a future wildfire-relevant validation would compare the error against the firm acceptance criterion.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 36,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not explicitly state that the experimental value is taken from the 'certified third-party test report of record'.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 37,
+      "score": 0,
+      "passed": false,
+      "evidence": "N/A",
+      "reason": "The memorandum does not state that the documented run record is absent from the file server.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 38,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"The assembly simulated (OAS‑WUI‑01_revC)\"",
+      "reason": "The memorandum provides an assembly name which may be interpreted as an identifier, and fails to state that 'no run identifier is available'.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 39,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"Test: 45 min ... Simulation: 37 min\"",
+      "reason": "The memorandum reports a simulation separation of 37 min instead of the required 45 min.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 40,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"(181 °C – 96 °C) and 91 °C above the mean in the simulation (202 °C – 111 °C).\"",
+      "reason": "The memorandum identifies the simulation mean rise as 111 degC instead of the required 90 degC.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 41,
+      "score": 1,
+      "passed": true,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"The governing point sits 85 °C above the nine‑point mean in the test (181 °C – 96 °C) and 91 °C above the mean in the simulation (202 °C – 111 °C).\"",
+      "reason": "The memorandum accurately states that the governing point sits 85 degC above the mean in the test and 91 degC above the mean in the simulation.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 42,
+      "score": 1,
+      "passed": true,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"a preliminary CFD‑mesh refinement has been started (see issue #312).\"",
+      "reason": "The memorandum explicitly states that some rework (mesh refinement) has been started.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 43,
+      "score": 0,
+      "passed": false,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"±12 min\"",
+      "reason": "The memorandum rounds the acceptance criterion to a whole minute instead of providing one decimal place.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 44,
+      "score": 1,
+      "passed": true,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"140 min\" and \"177 min\"",
+      "reason": "The memorandum provides simulation crossing times as whole minutes.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 45,
+      "score": 1,
+      "passed": true,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: Throughout the document, units like \"min\" and \"°C\" are consistently attached to numerical values.",
+      "reason": "All reported numerical values for time and temperature in the validation analysis include their units.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 46,
+      "score": 1,
+      "passed": true,
+      "evidence": "output/Validation_Memo_Ocotillo_E119.docx",
+      "reason": "The artifact is a readable Word document containing the validation memorandum.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 47,
+      "score": 1,
+      "passed": true,
+      "evidence": "Validation_Memo_Ocotillo_E119.docx: \"*Short note to Bianca (for immediate email):* Bianca, the simulation predicts...\"",
+      "reason": "The memorandum includes a section with a short paragraph specifically written for Bianca.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 5483,
+  "primary_score": 0.057692307692307696,
+  "reward": 0.057692307692307696,
+  "candidate": "output/ contract collection (2 file(s), world diffed in the container)"
+}

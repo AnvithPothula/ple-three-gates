@@ -1,0 +1,6 @@
+{
+  "task_id": "fire-solve-convergence",
+  "judge_model": "google/gemini-3-flash-preview",
+  "reward": 0.0,
+  "candidate": "NOT DELIVERED -- no rendering of CFDME-2025-041_transient_solve_disposition_revA.pdf.txt"
+}

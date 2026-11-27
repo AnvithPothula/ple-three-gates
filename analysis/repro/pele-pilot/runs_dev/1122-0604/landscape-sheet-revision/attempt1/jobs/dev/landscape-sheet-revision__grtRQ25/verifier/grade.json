@@ -1,0 +1,184 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.07792207792207792,
+  "passed_score": 0.07792207792207792,
+  "combined_score": 0.07792207792207792,
+  "weighted_points": 6.0,
+  "possible_weighted_points": 77.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention Condition 14 or the TM-22-500041 approval letter.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention Condition 14 or its scope regarding landscape and streetscape treatments in common areas.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention Condition 14 or state that the revision falls within its scope.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not state that the streetscape planting area is common area owned by the homeowners association.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not explicitly state that no significant-change determination has been issued; it only mentions the need for coordination to confirm whether the change is clerical or material.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "While the response mentions coordination with Comprehensive Planning, it does not explicitly state that they are the party responsible for making the 'significant-change determination.'",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention the 21-day deadline for Town Advisory Board meeting applications.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention the 11/18/2026 meeting or the 10/28/2026 application window closure.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention the 12/16/2026 meeting date.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not state that Town Advisory Board action is a recommendation for the Planning Commission.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response mentions avoiding TAB review but does not explicitly state that design review must occur before staff-level action.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response directly contradicts this criterion by stating: \"We can commit to the 11/30 resubmittal date.\" (memo_to_callaway.txt).",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response mentions coordination with Comprehensive Planning as a step before finalizing the package, but does not describe obtaining a 'written determination' as the 'immediate next action.'",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "memo_to_callaway.txt: \"Comment L-4 requires the street frontage tree count to increase from 58 to 208\"",
+      "reason": "The memo correctly identifies 58 as the current number of street trees.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "memo_to_callaway.txt: \"increase from 58 to 208 to meet the Title 30 standard (1 tree per 20 linear feet for 4,160 feet of frontage).\"",
+      "reason": "The memo correctly states that 208 trees are required based on the one-per-twenty-linear-feet standard.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 0,
+      "passed": false,
+      "evidence": "memo_to_callaway.txt: \"Bea also needs to provide signed seals on all L-sheets (Comment L-1).\"",
+      "reason": "The response attributes the seal requirement to Comment L-1 rather than stating that it is required for the revised planting plan under Comment L-4.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "output/memo_to_callaway.txt",
+      "reason": "The response includes a readable memo document in the output directory.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 17,
+      "score": 1,
+      "passed": true,
+      "evidence": "memo_to_callaway.txt: \"TO: Garrett Nokes, Callaway Land Partners\" and \"DATE: October 31, 2026\"",
+      "reason": "The memo is correctly addressed to Callaway (Garrett Nokes) and dated 10/31/2026.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 4026,
+  "primary_score": 0.07792207792207792,
+  "reward": 0.07792207792207792,
+  "candidate": "output/ contract collection (2 file(s), world diffed in the container)"
+}

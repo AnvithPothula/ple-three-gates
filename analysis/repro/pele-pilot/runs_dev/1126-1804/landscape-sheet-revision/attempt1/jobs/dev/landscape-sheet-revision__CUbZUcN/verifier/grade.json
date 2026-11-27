@@ -1,0 +1,184 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.03896103896103896,
+  "passed_score": 0.03896103896103896,
+  "combined_score": 0.03896103896103896,
+  "weighted_points": 3.0,
+  "possible_weighted_points": 77.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention Condition 14 of the TM-22-500041 approval letter or its date.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention Condition 14 or that it covers landscape and streetscape treatments in common areas.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention Condition 14 or state that the revision falls within its scope.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention the common area ownership by the homeowners association.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention a significant-change determination.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "While FINAL_MESSAGE.md mentions Clark County Comprehensive Planning, it does not state that they make the significant-change determination.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention the 21-day application deadline for the Town Advisory Board.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention the 11/18/2026 meeting or the 10/28/2026 closing date.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention the 12/16/2026 meeting date.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention the Town Advisory Board's role in recommending actions to the Planning Commission.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention that design review must occur before staff-level action.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "While FINAL_MESSAGE.md states that the 11/30 date cannot be committed to, it attributes this to tracker items rather than the significant-change determination from Comprehensive Planning.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response lists client direction and map deadlines as next actions, but does not mention obtaining a written determination from Comprehensive Planning.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response does not mention the 58 street trees currently shown on the landscape sheets.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "Callaway_Memo_10-31-2026.txt: \"...reflecting the required one tree per 20 linear feet (208 trees for 4,160 ft of frontage)...\"",
+      "reason": "The memo correctly states that 208 trees are required based on the one-per-twenty-linear-feet standard.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The response mentions Bea Cortland, PLA in the tracker list, but does not state that the revised planting plan must be sealed by the landscape architect of record.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 0,
+      "passed": false,
+      "evidence": "Callaway_Memo_10-31-2026.txt",
+      "reason": "The memo was provided as a .txt file, which does not meet the expected file type requirement for Word Documents (.docx, .doc, .odt).",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 17,
+      "score": 1,
+      "passed": true,
+      "evidence": "Callaway_Memo_10-31-2026.txt: \"To: Callaway Land Partners\\nFrom: Garrett\\nDate: 10/31/2026\"",
+      "reason": "The delivered memo is addressed to Callaway and is dated 10/31/2026.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 3357,
+  "primary_score": 0.03896103896103896,
+  "reward": 0.03896103896103896,
+  "candidate": "output/ contract collection (2 file(s), world diffed in the container)"
+}

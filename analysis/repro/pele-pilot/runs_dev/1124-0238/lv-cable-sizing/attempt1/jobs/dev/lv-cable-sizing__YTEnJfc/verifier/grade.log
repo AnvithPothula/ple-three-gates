@@ -1,0 +1,11 @@
+{
+  "task_id": "lv-cable-sizing",
+  "judge_model": "google/gemini-3-flash-preview",
+  "score_key": "combined_score",
+  "reward": 0.0,
+  "exec_status": "ok",
+  "valid": 1.0,
+  "judge_status": "ok",
+  "judge_calls": 1
+}
+paper score 0.0 -> /logs/verifier/grade.json

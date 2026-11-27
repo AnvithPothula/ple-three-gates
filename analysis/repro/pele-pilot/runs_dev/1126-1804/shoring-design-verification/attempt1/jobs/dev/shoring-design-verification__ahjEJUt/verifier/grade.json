@@ -1,0 +1,6 @@
+{
+  "task_id": "shoring-design-verification",
+  "judge_model": "google/gemini-3-flash-preview",
+  "reward": 0.0,
+  "candidate": "NOT DELIVERED -- no rendering of Thelbridge_Verification_Memo_Item048_BlockB.pdf.txt, Thelbridge_Verification_Memo_Item048_BlockB_comments.txt, Thelbridge_Verification_Memo_Item048_BlockB_style.txt"
+}

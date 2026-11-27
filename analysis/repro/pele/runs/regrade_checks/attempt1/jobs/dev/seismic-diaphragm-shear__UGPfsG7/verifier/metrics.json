@@ -1,0 +1,525 @@
+{
+  "split": "heldout",
+  "items": [
+    "S02",
+    "S03",
+    "S05",
+    "S08",
+    "S09",
+    "S10",
+    "S12"
+  ],
+  "exec_status": "ok",
+  "status": "ok",
+  "families": [
+    "G1_SFRS_PERMITTED",
+    "G2_SFRS_COEFFS",
+    "G3_SEISMIC_BASIS",
+    "G4_ASBUILT_PIERS",
+    "G5_DECK_ZONES",
+    "G6_CHORDS_PRESENT",
+    "G7_COLLECTORS_AT_OPENINGS",
+    "G8_OPENING_FRAMING",
+    "G9_CONNECTOR_FAMILY",
+    "G10_SUBDIAPHRAGM",
+    "G12_CAPITAL_CAP",
+    "G15_ERECTION_BRACING",
+    "F1_DECK_SHEAR",
+    "F2_COLLECTOR",
+    "F3_CHORD",
+    "F4_WALL_PIER",
+    "F5_JOINT_CONNECTOR",
+    "F6_WALL_ANCHORAGE",
+    "F7_BASE_ANCHOR",
+    "F9_DIAPHRAGM_DEFLECTION",
+    "D4_PARAPET_TRANSFER",
+    "G11_ANCHOR_SPACING",
+    "G13_DXF",
+    "G14_XLSX",
+    "F8_DRIFT",
+    "F10_TORSION_AMPLIFICATION",
+    "D1_CALC_AGREEMENT",
+    "D2_WALL_FORCES",
+    "D3_UNIT_SHEAR",
+    "D5_ASD_LRFD",
+    "D6_CONFLICTS",
+    "D7_GOVERNING",
+    "D8_COST_AGREEMENT",
+    "D9_REGISTER_QUALITY"
+  ],
+  "hard_families": [
+    "G1_SFRS_PERMITTED",
+    "G2_SFRS_COEFFS",
+    "G3_SEISMIC_BASIS",
+    "G4_ASBUILT_PIERS",
+    "G5_DECK_ZONES",
+    "G6_CHORDS_PRESENT",
+    "G7_COLLECTORS_AT_OPENINGS",
+    "G8_OPENING_FRAMING",
+    "G9_CONNECTOR_FAMILY",
+    "G10_SUBDIAPHRAGM",
+    "G12_CAPITAL_CAP",
+    "G15_ERECTION_BRACING",
+    "F1_DECK_SHEAR",
+    "F2_COLLECTOR",
+    "F3_CHORD",
+    "F4_WALL_PIER",
+    "F5_JOINT_CONNECTOR",
+    "F6_WALL_ANCHORAGE",
+    "F7_BASE_ANCHOR",
+    "F9_DIAPHRAGM_DEFLECTION",
+    "D4_PARAPET_TRANSFER"
+  ],
+  "parse_ok": true,
+  "register": {
+    "rows": 84,
+    "recall": 0.675,
+    "hard_recall": 0.7666666666666667,
+    "wrong_rows": 0,
+    "wrong_examples": [],
+    "missing": [
+      "R11",
+      "R12",
+      "R14",
+      "R15",
+      "R19",
+      "R20",
+      "R24",
+      "R25",
+      "R29",
+      "R31",
+      "R32",
+      "R33",
+      "R39"
+    ]
+  },
+  "combined_score": 0.2496292634700939,
+  "per_item": {
+    "S02": 0.25224913494809686,
+    "S03": 0.25224913494809686,
+    "S05": 0.25224913494809686,
+    "S08": 0.25224913494809686,
+    "S09": 0.25224913494809686,
+    "S10": 0.25224913494809686,
+    "S12": 0.23391003460207613
+  },
+  "mean_p": 0.7899159663865546,
+  "hard_pass_rate": 0.0,
+  "mean_objective": 0.0,
+  "objective_raw": 0.7576260765763172,
+  "hard_feasible_all_scenarios": true,
+  "installed_cost_usd": 334675.36,
+  "cost_breakdown": {
+    "deck": 74875.36,
+    "collectors": 27312.0,
+    "joint_connectors": 0.0,
+    "base_anchors": 71890.0,
+    "wall_anchors": 14448.0,
+    "sfrs_detailing": 146150.0,
+    "total": 334675.36
+  },
+  "certified_bound_usd": 253558.77992356653,
+  "unengineered": {
+    "S02": {
+      "G4_ASBUILT_PIERS": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R33"
+        ]
+      },
+      "G10_SUBDIAPHRAGM": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R19"
+        ]
+      },
+      "G12_CAPITAL_CAP": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R32"
+        ]
+      },
+      "F1_DECK_SHEAR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R29"
+        ]
+      },
+      "D4_PARAPET_TRANSFER": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R15"
+        ]
+      },
+      "D1_CALC_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "w_px[X] = 1105.2 plf vs 802 or 1244",
+          "w_px[Y] = 946.9 plf vs 1222 or 1658"
+        ]
+      },
+      "D2_WALL_FORCES": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S12/E: F = 0.0 vs 50.6 kip"
+        ]
+      }
+    },
+    "S03": {
+      "G4_ASBUILT_PIERS": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R33"
+        ]
+      },
+      "G10_SUBDIAPHRAGM": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R19"
+        ]
+      },
+      "G12_CAPITAL_CAP": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R32"
+        ]
+      },
+      "F1_DECK_SHEAR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R29"
+        ]
+      },
+      "D4_PARAPET_TRANSFER": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R15"
+        ]
+      },
+      "D1_CALC_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "w_px[X] = 1105.2 plf vs 802 or 1244",
+          "w_px[Y] = 946.9 plf vs 1222 or 1658"
+        ]
+      },
+      "D2_WALL_FORCES": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S12/E: F = 0.0 vs 50.6 kip"
+        ]
+      }
+    },
+    "S05": {
+      "G4_ASBUILT_PIERS": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R33"
+        ]
+      },
+      "G10_SUBDIAPHRAGM": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R19"
+        ]
+      },
+      "G12_CAPITAL_CAP": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R32"
+        ]
+      },
+      "F1_DECK_SHEAR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R29"
+        ]
+      },
+      "D4_PARAPET_TRANSFER": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R15"
+        ]
+      },
+      "D1_CALC_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "w_px[X] = 1105.2 plf vs 802 or 1244",
+          "w_px[Y] = 946.9 plf vs 1222 or 1658"
+        ]
+      },
+      "D2_WALL_FORCES": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S12/E: F = 0.0 vs 50.6 kip"
+        ]
+      }
+    },
+    "S08": {
+      "G4_ASBUILT_PIERS": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R33"
+        ]
+      },
+      "G10_SUBDIAPHRAGM": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R19"
+        ]
+      },
+      "G12_CAPITAL_CAP": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R32"
+        ]
+      },
+      "F1_DECK_SHEAR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R29"
+        ]
+      },
+      "D4_PARAPET_TRANSFER": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R15"
+        ]
+      },
+      "D1_CALC_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "w_px[X] = 1105.2 plf vs 802 or 1244",
+          "w_px[Y] = 946.9 plf vs 1222 or 1658"
+        ]
+      },
+      "D2_WALL_FORCES": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S12/E: F = 0.0 vs 50.6 kip"
+        ]
+      }
+    },
+    "S09": {
+      "G4_ASBUILT_PIERS": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R33"
+        ]
+      },
+      "G10_SUBDIAPHRAGM": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R19"
+        ]
+      },
+      "G12_CAPITAL_CAP": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R32"
+        ]
+      },
+      "F1_DECK_SHEAR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R29"
+        ]
+      },
+      "D4_PARAPET_TRANSFER": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R15"
+        ]
+      },
+      "D1_CALC_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "w_px[X] = 1105.2 plf vs 802 or 1244",
+          "w_px[Y] = 946.9 plf vs 1222 or 1658"
+        ]
+      },
+      "D2_WALL_FORCES": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S12/E: F = 0.0 vs 50.6 kip"
+        ]
+      }
+    },
+    "S10": {
+      "G4_ASBUILT_PIERS": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R33"
+        ]
+      },
+      "G10_SUBDIAPHRAGM": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R19"
+        ]
+      },
+      "G12_CAPITAL_CAP": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R32"
+        ]
+      },
+      "F1_DECK_SHEAR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R29"
+        ]
+      },
+      "D4_PARAPET_TRANSFER": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R15"
+        ]
+      },
+      "D1_CALC_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "w_px[X] = 1105.2 plf vs 802 or 1244",
+          "w_px[Y] = 946.9 plf vs 1222 or 1658"
+        ]
+      },
+      "D2_WALL_FORCES": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S12/E: F = 0.0 vs 50.6 kip"
+        ]
+      }
+    },
+    "S12": {
+      "G4_ASBUILT_PIERS": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R33"
+        ]
+      },
+      "G10_SUBDIAPHRAGM": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R19"
+        ]
+      },
+      "G12_CAPITAL_CAP": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R32"
+        ]
+      },
+      "F1_DECK_SHEAR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R29"
+        ]
+      },
+      "D4_PARAPET_TRANSFER": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R15"
+        ]
+      },
+      "F10_TORSION_AMPLIFICATION": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "Ax 2.778 vs 1.000"
+        ]
+      },
+      "D1_CALC_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "w_px[X] = 1105.2 plf vs 802 or 1244",
+          "w_px[Y] = 946.9 plf vs 1222 or 1658"
+        ]
+      },
+      "D2_WALL_FORCES": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S12/E: F = 0.0 vs 50.6 kip"
+        ]
+      }
+    }
+  },
+  "unregistered_families": {
+    "D1_CALC_AGREEMENT": [
+      "R12"
+    ],
+    "D4_PARAPET_TRANSFER": [
+      "R15"
+    ],
+    "G10_SUBDIAPHRAGM": [
+      "R19"
+    ],
+    "D2_WALL_FORCES": [
+      "R25"
+    ],
+    "F1_DECK_SHEAR": [
+      "R29"
+    ],
+    "G12_CAPITAL_CAP": [
+      "R32"
+    ],
+    "G4_ASBUILT_PIERS": [
+      "R33"
+    ]
+  },
+  "hard_rate": 0.0,
+  "installed_cost": 334675.36,
+  "feasible_all_scenarios": true,
+  "valid": 1.0,
+  "adapter_validity_basis": "Client contract omits valid; execution status, parse_ok and finite combined_score checked",
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.2496292634700939
+}

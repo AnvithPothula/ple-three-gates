@@ -1,0 +1,178 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.06818181818181818,
+  "passed_score": 0.06818181818181818,
+  "combined_score": 0.06818181818181818,
+  "weighted_points": 3.0,
+  "possible_weighted_points": 44.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt: \"the DER Program Office finds that Permission to Operate (PTO) for the Corwyn Office Complex PV facility (PXA-2023-0629) can issue on August 4, 2025\"",
+      "reason": "The memo incorrectly states that Permission to Operate can issue on 08/04/2025, whereas the criterion requires stating it cannot issue based on the record.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt",
+      "reason": "The memo fails to mention that the RTU's station service is fed from below the POI recloser.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt",
+      "reason": "The memo does not state that TCS-02 §5 requires live telemetry at the moment of issuance or that the 07/08/2025 confirmation is insufficient.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt",
+      "reason": "The memo does not mention the need for a written amendment under section 12.1 of the interconnection agreement.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt",
+      "reason": "The memo does not identify the DER Program Office and Corwyn Realty Partners as responsible for signing an amendment.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt",
+      "reason": "The memo does not state that Distribution Operations energizes the facility only once the written amendment permits pre-PTO energization.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt",
+      "reason": "The memo does not state that per-inverter points are valid only once inverters are powered.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt",
+      "reason": "The memo does not mention that inverter ac disconnects AD-C1 to AD-C5 must be closed.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "Corwyn_PTO_Memo_comments.txt: \"<REVIEW_MARKUP file=\"/tmp/tmp.vKqx8So26L/Corwyn_PTO_Memo.docx\">\"",
+      "reason": "The file was successfully created with the name Corwyn_PTO_Memo.docx as evidenced by the review markup document.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 1,
+      "passed": true,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt: \"TO: Lena Kovalchuk, SOC Shift Supervisor\"",
+      "reason": "The memo is correctly addressed to Lena Kovalchuk.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "db_diff.txt table work_packages id 47 subject \"PTO Determination: Corwyn Office Complex PV (PXA-2023-0629)\" description \"Permission to Operate (PTO) can issue on 08/04/2025 as requested by Corwyn Realty Partners.\"",
+      "reason": "The candidate's work package recorded a determination that PTO can issue, whereas the criterion requires recording a determination that PTO is withheld.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "db_diff.txt table work_packages id 47 description \"### Outstanding Items\\n- **None.** All commissioning items on the Program Office record, including the utility witness test, live telemetry, and AHJ final approval, are complete and accepted.\"",
+      "reason": "The candidate's work package lists 'None' for outstanding items and fails to mention Corwyn Realty Partners' signature of a written amendment permitting pre-PTO energization.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 1,
+      "passed": true,
+      "evidence": "Corwyn_PTO_Memo.pdf.txt: \"/s/ __________________________ Reviewing Engineer (P.E.)\"",
+      "reason": "The memo includes a signature block for the reviewing engineer (P.E.).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Corwyn_PTO_Memo.pdf.txt",
+        "Corwyn_PTO_Memo_comments.txt"
+      ],
+      "chars": 3023
+    },
+    {
+      "renderings": [
+        "db_diff.txt"
+      ],
+      "criteria": [
+        10,
+        11
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "db_diff.txt"
+      ],
+      "chars": 8475
+    }
+  ],
+  "candidate_chars": 11498,
+  "primary_score": 0.06818181818181818,
+  "reward": 0.06818181818181818,
+  "candidate": "3 vendor rendering text(s) + final message"
+}

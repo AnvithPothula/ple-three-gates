@@ -1,0 +1,134 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.06521739130434782,
+  "passed_score": 0.06521739130434782,
+  "combined_score": 0.06521739130434782,
+  "weighted_points": 3.0,
+  "possible_weighted_points": 46.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo_to_Callaway_2026-10-31.pdf.txt: Revised Rounded Bond Figure: $5,387,000",
+      "reason": "The memorandum states the revised rounded bond figure is $5,387,000, which does not match the required figure of $5,384,000.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo_to_Callaway_2026-10-31.pdf.txt: Corrected Section 2 Subtotal: $1,306,388",
+      "reason": "The memorandum states the corrected Section 2 subtotal is $1,306,388, which does not match the required figure of $1,303,717.70 or $1,303,718.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo_to_Callaway_2026-10-31.pdf.txt",
+      "reason": "The memorandum does not mention schedule item 2.36 or its quantity of 10 EA.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo_to_Callaway_2026-10-31.pdf.txt: 2.38 | MH Addl. Depth | C-8 | Add 36.97 VF | +$25,324",
+      "reason": "The memorandum states the amount for schedule item 2.38 is an addition of $25,324, which does not match the required amount of $15,083.70.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo_to_Callaway_2026-10-31.pdf.txt: 2.03 | 30-inch RCP | C-9 | Add 45 LF | +$6,210",
+      "reason": "The memorandum states the amount for schedule item 2.03 is an addition of $6,210, which does not match the required amount of $13,800 (100 LF at $138/LF).",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo_to_Callaway_2026-10-31.pdf.txt: Item 2.30 (Catch Basin): Plan specifies Type G inlets (SD-305); schedule contains no matching Type G item. Type A pricing was maintained.",
+      "reason": "While the memorandum flags item 2.30 as unmatched, it does not state that the amount of $58,200 remains in the subtotal as required.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_to_Callaway_2026-10-31.pdf.txt: TO: Callaway Land Partners",
+      "reason": "The memorandum correctly lists Callaway as the recipient.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 7,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_to_Callaway_2026-10-31.pdf.txt: Quantity and Unit-Price Changes:\nItem | Description | Sheet | Change | Impact\n2.03 | 30-inch RCP | C-9 | Add 45 LF | +$6,210\n...",
+      "reason": "The memorandum includes a line-by-line table listing changed Section 2 items along with the corresponding plan sheet.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_to_Callaway_2026-10-31.pdf.txt: DATE: October 31, 2026",
+      "reason": "The memorandum includes the required date of 10/31/2026.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo_to_Callaway_2026-10-31.pdf.txt",
+      "reason": "The memorandum does not mention the basin maintenance access ramp shown on Sheets C-6 and C-9 or flag it as having no matching item in the schedule.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Memo_to_Callaway_2026-10-31.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Memo_to_Callaway_2026-10-31.pdf.txt"
+      ],
+      "chars": 2843
+    }
+  ],
+  "candidate_chars": 2843,
+  "primary_score": 0.06521739130434782,
+  "reward": 0.06521739130434782,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

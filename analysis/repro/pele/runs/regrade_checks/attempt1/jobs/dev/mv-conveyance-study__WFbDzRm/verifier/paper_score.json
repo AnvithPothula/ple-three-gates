@@ -1,0 +1,8 @@
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.3534369079196666,
+  "grader_reward": 0.16680749855827104,
+  "grader_rule_rebuilt": 0.16680749855827104,
+  "items": 5,
+  "note": "mean h=0.819 (incl. register_hard); register forfeit on 4/5 circuits; 5 costs re-priced from the submission"
+}

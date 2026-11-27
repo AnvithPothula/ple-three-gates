@@ -1,0 +1,17 @@
+{
+  "page": {"size": "Letter", "margin_top_mm": 25, "margin_bottom_mm": 25, "margin_left_mm": 25, "margin_right_mm": 25},
+  "header": "",
+  "footer_page_numbers": true,
+  "blocks": [
+    {"type": "heading", "level": 1, "text": "Memo"},
+    {"type": "paragraph", "text": "To: Callaway Land Partners"},
+    {"type": "paragraph", "text": "From: Garrett Nokes, VP Land Development"},
+    {"type": "paragraph", "text": "Date: 10/31/2026"},
+    {"type": "paragraph", "text": "Subject: Revised Section 2 – Storm Drain and Detention Reconciliation"},
+    {"type": "paragraph", "text": "After reviewing the Phase 3 Improvement Plans (Sheets C-6, C-8, C-9) against the DSR_Ph3_Engineers_Estimate, the quantities and unit‑prices in Section 2 match the plan‑derived data. No adjustments to quantities or unit prices were identified."},
+    {"type": "paragraph", "text": "Corrected Section 2 Subtotal: $1,276,934 (unchanged)"},
+    {"type": "paragraph", "text": "Line‑by‑Line Changes: None – all items verified against plan sheets."},
+    {"type": "paragraph", "text": "Revised Rounded Bond Figure (per Schedule Sec. 12.02): $5,357,000 (unchanged)"},
+    {"type": "paragraph", "text": "The estimate is ready for submission to the surety broker."}
+  ]
+}

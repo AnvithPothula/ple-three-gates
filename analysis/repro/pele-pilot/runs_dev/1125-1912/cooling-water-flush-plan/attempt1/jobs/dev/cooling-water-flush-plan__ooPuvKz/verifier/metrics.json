@@ -1,0 +1,12 @@
+{
+  "combined_score": 0.019416,
+  "valid": 1.0,
+  "exec_status": "ok",
+  "split": "heldout",
+  "hard_pass_rate": 0.0,
+  "mean_O": 0.0,
+  "mean_O_prime": 0.0,
+  "programme_cost_usd": 99227.14,
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.019416
+}

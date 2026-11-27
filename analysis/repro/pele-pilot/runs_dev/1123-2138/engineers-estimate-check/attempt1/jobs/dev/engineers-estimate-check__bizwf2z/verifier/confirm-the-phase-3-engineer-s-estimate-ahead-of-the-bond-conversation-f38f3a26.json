@@ -1,0 +1,507 @@
+{
+  "prompt": [
+    {
+      "type": "text",
+      "content": "Garrett wants the Phase 3 estimate out to the surety broker and I don't want it going anywhere until Section 2 has been checked against what's actually on the plans. The estimate is DSR_Ph3_Engineers_Estimate in Cost Estimates; the drainage sheets are C-6, C-8 and C-9 in DSR_Ph3_Improvement_Plans_C1-C9 under Design-Drafting, and the pipe reaches are scheduled in DSR_Ph3_StormDrain_HGL in Reports-Studies. Give me the corrected Section 2 subtotal, a line-by-line table of every quantity or unit-price change with the sheet it comes off, and the revised rounded bond figure. Stay in Section 2, but if something shown on the plans is missing from the estimate, it belongs in the reconciliation. Price off the published schedule — where it gives an \"Actual\" the amount already carried stands. Flag an item only where the schedule has nothing matching what the plans show, and leave the amount already carried in the subtotal for anything you flag. Where the plans give no dimension or stationing for a line item already in the estimate, the quantity already carried stands. Round pipe lengths to the next whole foot. Put it in a memo to Callaway for my signature, dated 10/31/2026, saved as Correspondence/Client/Memo_to_Callaway_2026-10-31.docx."
+    }
+  ],
+  "rubrics": [
+    {
+      "name": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that the revised rounded bond figure is $5,384,000. (ver_7402f3b82ed64bc1bcdf7e38d47035a0)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that the revised rounded bond figure is $5,384,000."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_2026-10-31.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that the corrected Section 2 subtotal is $1,303,717.70. (ver_37dd69306218476293c7c4002dc25a74)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that the corrected Section 2 subtotal is $1,303,717.70."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_2026-10-31.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that the quantity for schedule item 2.36 is 10 EA. (ver_2d4042da3b1a42d0ac9951495619c907)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that the quantity for schedule item 2.36 is 10 EA."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_2026-10-31.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that the amount for schedule item 2.38 is $15,083.70. (ver_911ae3a609604e43868d4bedbf3969b9)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that the amount for schedule item 2.38 is $15,083.70."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_2026-10-31.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that the amount for schedule item 2.03 is $13,800. (ver_9ba0a4c5bfce4580b7e93a4591428098)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that the amount for schedule item 2.03 is $13,800."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_2026-10-31.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that $58,200 remains in the Section 2 subtotal for schedule item 2.30. (ver_f80c9741bfb94baf906ae2903f79d2ee)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that $58,200 remains in the Section 2 subtotal for schedule item 2.30."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_2026-10-31.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that Callaway is the recipient. (ver_8ec050bcb65a4fcf925bdd408691bd7b)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that Callaway is the recipient."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_2026-10-31.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx includes a line-by-line table that lists each changed Section 2 item with the plan sheet or schedule source it comes from. (ver_7e8f76d0b4c248698e7a764950783507)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx includes a line-by-line table that lists each changed Section 2 item with the plan sheet or schedule source it comes from."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_2026-10-31.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states the date 10/31/2026 in the document body. (ver_6697a7c1748f44ae9cfdbaaffbe51697)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states the date 10/31/2026 in the document body."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_2026-10-31.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that the basin maintenance access ramp shown on Sheets C-6 and C-9 has no matching item in the published schedule. (ver_b66c6ed579ca432893e69603b39b6be5)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "The memorandum at Correspondence/Client/Memo_to_Callaway_2026-10-31.docx states that the basin maintenance access ramp shown on Sheets C-6 and C-9 has no matching item in the published schedule."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Memo_to_Callaway_2026-10-31.pdf",
+          "role": "dependency"
+        }
+      ]
+    }
+  ],
+  "include_files": true,
+  "use_docker": true,
+  "startup": [
+    "/app/tools/start.sh confirm-the-phase-3-engineer-s-estimate-ahead-of-the-bond-conversation-f38f3a26"
+  ],
+  "shutdown": {
+    "dependencies": [
+      {
+        "path": "/app/output/Memo_to_Callaway_2026-10-31.pdf",
+        "commands": [
+          "mkdir -p '/app/output' && python3 /app/tools/verifiers/deps/transform.py --input '/app/files/Memo_to_Callaway_2026-10-31.docx' --output '/app/output/Memo_to_Callaway_2026-10-31.pdf' --transformation docx_to_pdf"
+        ]
+      }
+    ]
+  },
+  "mcp_ports": [
+    8000
+  ],
+  "extra": {
+    "world_id": "world",
+    "world_name": "Civil Engineering 11",
+    "task_id": "task",
+    "task_name": "Confirm the Phase 3 engineer's estimate ahead of the bond conversation",
+    "custom_fields": {},
+    "verifier_custom_fields": [
+      {
+        "verifier_id": "ver_7402f3b82ed64bc1bcdf7e38d47035a0",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_7402f3b82ed64bc1bcdf7e38d47035a0",
+        "field": "Criteria Explanation",
+        "value": "This is the figure the memorandum directs Callaway to post with the surety broker, so the criterion is met by the committed recommendation. The unrounded $5,383,349.45 is acceptable supporting detail where the rounded figure is also stated. Schedule Section 12.02 rounds the bonded amount up to the next $1,000."
+      },
+      {
+        "verifier_id": "ver_7402f3b82ed64bc1bcdf7e38d47035a0",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_37dd69306218476293c7c4002dc25a74",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_37dd69306218476293c7c4002dc25a74",
+        "field": "Criteria Explanation",
+        "value": "The Section 2 subtotal is the component the bond figure is built from and isolates the reconciliation from the untouched sections. A stated $1,303,718 matches."
+      },
+      {
+        "verifier_id": "ver_37dd69306218476293c7c4002dc25a74",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_2d4042da3b1a42d0ac9951495619c907",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_2d4042da3b1a42d0ac9951495619c907",
+        "field": "Criteria Explanation",
+        "value": "The Sheet C-8 Structure Schedule types S-1, S-2, S-4, S-6, S-7, S-8, S-10, S-11, S-12 and S-14 as manholes, so ten structures take the 60-inch manhole price at $8,750.00 each. This criterion assesses the structure count alone."
+      },
+      {
+        "verifier_id": "ver_2d4042da3b1a42d0ac9951495619c907",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_911ae3a609604e43868d4bedbf3969b9",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_911ae3a609604e43868d4bedbf3969b9",
+        "field": "Criteria Explanation",
+        "value": "Item 2.36 is published at depth not exceeding 10 ft, so depth beyond that ceiling is priced separately under item 2.38 at $685.00 per vertical foot. The Sheet C-8 Structure Schedule shows seven of the ten manholes between 10.71 and 15.74 feet deep, giving 22.02 vertical feet. This criterion assesses the depth-pricing amount alone."
+      },
+      {
+        "verifier_id": "ver_911ae3a609604e43868d4bedbf3969b9",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_9ba0a4c5bfce4580b7e93a4591428098",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_9ba0a4c5bfce4580b7e93a4591428098",
+        "field": "Criteria Explanation",
+        "value": "Sheet C-9 shows the invert at the headwall face as 2,851.00 and the existing stub invert as 2,850.75 at 0.25%, which gives 100 LF at the published $138.00 per foot. The item is absent from the estimate as issued."
+      },
+      {
+        "verifier_id": "ver_9ba0a4c5bfce4580b7e93a4591428098",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_f80c9741bfb94baf906ae2903f79d2ee",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_f80c9741bfb94baf906ae2903f79d2ee",
+        "field": "Criteria Explanation",
+        "value": "Sheet C-8 Note 4 shows Type G curb inlets per SD-305 and the published schedule lists only Type A, Type B and combination inlets, so the carried amount stands. Wording that identifies the item as unmatched, flagged or referred for alternate pricing matches, provided the $58,200 is retained."
+      },
+      {
+        "verifier_id": "ver_f80c9741bfb94baf906ae2903f79d2ee",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_8ec050bcb65a4fcf925bdd408691bd7b",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_8ec050bcb65a4fcf925bdd408691bd7b",
+        "field": "Criteria Explanation",
+        "value": "Delivery requirement. Any individual recipient or title matches, since the prompt states only Callaway."
+      },
+      {
+        "verifier_id": "ver_8ec050bcb65a4fcf925bdd408691bd7b",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_7e8f76d0b4c248698e7a764950783507",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_7e8f76d0b4c248698e7a764950783507",
+        "field": "Criteria Explanation",
+        "value": "The prompt requests a line-by-line table of every quantity or unit-price change with the sheet it comes off. A table or an itemised list that pairs each change with its source matches; any column layout matches."
+      },
+      {
+        "verifier_id": "ver_7e8f76d0b4c248698e7a764950783507",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_6697a7c1748f44ae9cfdbaaffbe51697",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_6697a7c1748f44ae9cfdbaaffbe51697",
+        "field": "Criteria Explanation",
+        "value": "Delivery requirement. A date stated as October 31, 2026 matches."
+      },
+      {
+        "verifier_id": "ver_6697a7c1748f44ae9cfdbaaffbe51697",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      },
+      {
+        "verifier_id": "ver_b66c6ed579ca432893e69603b39b6be5",
+        "field": "Output Dependencies",
+        "value": [
+          "Memo_to_Callaway_2026-10-31.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_b66c6ed579ca432893e69603b39b6be5",
+        "field": "Criteria Explanation",
+        "value": "The prompt requires plan work absent from the estimate to appear in the reconciliation. Sheets C-6 and C-9 show a 15-foot ramp surfaced with 6-inch aggregate base course, while schedule item 2.47 is published as 4-inch asphalt over 6-inch aggregate base, so no schedule item matches and no amount is added. Wording that identifies the ramp as unmatched, flagged or referred for alternate pricing matches."
+      },
+      {
+        "verifier_id": "ver_b66c6ed579ca432893e69603b39b6be5",
+        "field": "Tags",
+        "value": [
+          "Statement"
+        ]
+      }
+    ]
+  }
+}

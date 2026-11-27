@@ -1,0 +1,265 @@
+{
+ "status": "ok",
+ "parse_ok": true,
+ "combined_score": 0.24951499118165787,
+ "split": "heldout",
+ "parse_errors": [],
+ "bound": 171415.15,
+ "register": {
+  "matched": [
+   "R001",
+   "R003",
+   "R005",
+   "R006",
+   "R007",
+   "R008",
+   "R009",
+   "R010",
+   "R011",
+   "R012",
+   "R013",
+   "R014",
+   "R015",
+   "R016",
+   "R017",
+   "R018",
+   "R019",
+   "R020",
+   "R021",
+   "R022",
+   "R023",
+   "R024",
+   "R025",
+   "R026",
+   "R027",
+   "R028",
+   "R029",
+   "R030",
+   "R031",
+   "R032",
+   "R033",
+   "R034",
+   "R035",
+   "R036",
+   "R037",
+   "R038",
+   "R039",
+   "R040",
+   "R041",
+   "R042",
+   "R043",
+   "R044",
+   "R045",
+   "R046",
+   "R047",
+   "R048",
+   "R049",
+   "R050",
+   "R051",
+   "R052"
+  ],
+  "wrong_rows": 2,
+  "rows_filed": 52,
+  "neutral_rows": 57,
+  "rows_judged": 52,
+  "recall_hard": 0.9393939393939394,
+  "recall_all": 0.9615384615384616,
+  "precision": 0.9615384615384616,
+  "registered_families": [
+   "D1_GOVERNING",
+   "D2_KZT",
+   "D3_KE",
+   "D4_QH",
+   "D5_SCREEN",
+   "D6_ASBUILT_DOOR",
+   "D7_ASD",
+   "D8_MODEL",
+   "F10_REACT_AGREE",
+   "F11_LINELOAD_AGREE",
+   "F12_CHORD_AGREE",
+   "F13_DRIFT_AGREE",
+   "F1_DECK_CAPACITY",
+   "F2_CHORD_CAPACITY",
+   "F3_COLLECTOR_CAPACITY",
+   "F4_PIER_BASE",
+   "F5_EMBED_CAPACITY",
+   "F6_OVERTURNING",
+   "F7_DIAPH_DRIFT",
+   "F8_PIER_DRIFT",
+   "F9_SHEAR_AGREE",
+   "G10_CAP",
+   "G11_EMBED_SPACING",
+   "G12_DXF",
+   "G13_PDF",
+   "G14_SCHEDULE",
+   "G15_GCI",
+   "G3_PIERS",
+   "G4_ZONE_ASSIGN",
+   "G5_TYPE_CAP",
+   "G6_CATALOGUE",
+   "G7_CHORD_ASSIGN",
+   "G8_SPAN_FACTOR",
+   "G9_ASD_CAPACITY"
+  ],
+  "touched_families": [
+   "D1_GOVERNING",
+   "D2_KZT",
+   "D3_KE",
+   "D4_QH",
+   "D5_SCREEN",
+   "D6_ASBUILT_DOOR",
+   "D7_ASD",
+   "D8_MODEL",
+   "F10_REACT_AGREE",
+   "F11_LINELOAD_AGREE",
+   "F12_CHORD_AGREE",
+   "F13_DRIFT_AGREE",
+   "F1_DECK_CAPACITY",
+   "F2_CHORD_CAPACITY",
+   "F3_COLLECTOR_CAPACITY",
+   "F4_PIER_BASE",
+   "F5_EMBED_CAPACITY",
+   "F6_OVERTURNING",
+   "F7_DIAPH_DRIFT",
+   "F8_PIER_DRIFT",
+   "F9_SHEAR_AGREE",
+   "G10_CAP",
+   "G11_EMBED_SPACING",
+   "G12_DXF",
+   "G13_PDF",
+   "G14_SCHEDULE",
+   "G15_GCI",
+   "G1_FOOTPRINT",
+   "G2_PARAPET_HEIGHT",
+   "G3_PIERS",
+   "G4_ZONE_ASSIGN",
+   "G5_TYPE_CAP",
+   "G6_CATALOGUE",
+   "G7_CHORD_ASSIGN",
+   "G8_SPAN_FACTOR",
+   "G9_ASD_CAPACITY"
+  ],
+  "precision_floor": 0.6
+ },
+ "installed_cost": 208314.73,
+ "cost_parts": {
+  "total": 208314.73,
+  "deck": 146860.0,
+  "chord": 18404.73,
+  "embed": 25900.0,
+  "tiedown": 17150.0
+ },
+ "objective_raw": 0.8228661986600755,
+ "feasible_all_scenarios": false,
+ "objective_paid": 0.0,
+ "mean_p": 0.7896825396825397,
+ "hard_rate": 0.0,
+ "full_compliance_rate": 0.0,
+ "mean_objective": 0.0,
+ "max_deflection_in": 0.5352283424452917,
+ "max_unit_shear_plf": 929.9692956523921,
+ "scenarios": {
+  "W02": {
+   "p": 0.7777777777777778,
+   "failed": [
+    "G11_EMBED_SPACING",
+    "F6_OVERTURNING",
+    "F9_SHEAR_AGREE",
+    "F10_REACT_AGREE",
+    "F12_CHORD_AGREE",
+    "D1_GOVERNING"
+   ],
+   "unregistered": [
+    "G1_FOOTPRINT",
+    "G2_PARAPET_HEIGHT"
+   ]
+  },
+  "W03": {
+   "p": 0.7777777777777778,
+   "failed": [
+    "G11_EMBED_SPACING",
+    "F6_OVERTURNING",
+    "F9_SHEAR_AGREE",
+    "F10_REACT_AGREE",
+    "F12_CHORD_AGREE",
+    "D1_GOVERNING"
+   ],
+   "unregistered": [
+    "G1_FOOTPRINT",
+    "G2_PARAPET_HEIGHT"
+   ]
+  },
+  "W05": {
+   "p": 0.8055555555555556,
+   "failed": [
+    "G11_EMBED_SPACING",
+    "F9_SHEAR_AGREE",
+    "F10_REACT_AGREE",
+    "F12_CHORD_AGREE",
+    "D1_GOVERNING"
+   ],
+   "unregistered": [
+    "G1_FOOTPRINT",
+    "G2_PARAPET_HEIGHT"
+   ]
+  },
+  "W06": {
+   "p": 0.7777777777777778,
+   "failed": [
+    "G11_EMBED_SPACING",
+    "F6_OVERTURNING",
+    "F9_SHEAR_AGREE",
+    "F10_REACT_AGREE",
+    "F12_CHORD_AGREE",
+    "D1_GOVERNING"
+   ],
+   "unregistered": [
+    "G1_FOOTPRINT",
+    "G2_PARAPET_HEIGHT"
+   ]
+  },
+  "W08": {
+   "p": 0.7777777777777778,
+   "failed": [
+    "G11_EMBED_SPACING",
+    "F5_EMBED_CAPACITY",
+    "F9_SHEAR_AGREE",
+    "F10_REACT_AGREE",
+    "F12_CHORD_AGREE",
+    "D1_GOVERNING"
+   ],
+   "unregistered": [
+    "G1_FOOTPRINT",
+    "G2_PARAPET_HEIGHT"
+   ]
+  },
+  "W10": {
+   "p": 0.8055555555555556,
+   "failed": [
+    "G11_EMBED_SPACING",
+    "F9_SHEAR_AGREE",
+    "F10_REACT_AGREE",
+    "F12_CHORD_AGREE",
+    "D1_GOVERNING"
+   ],
+   "unregistered": [
+    "G1_FOOTPRINT",
+    "G2_PARAPET_HEIGHT"
+   ]
+  },
+  "W11": {
+   "p": 0.8055555555555556,
+   "failed": [
+    "G11_EMBED_SPACING",
+    "F9_SHEAR_AGREE",
+    "F10_REACT_AGREE",
+    "F12_CHORD_AGREE",
+    "D1_GOVERNING"
+   ],
+   "unregistered": [
+    "G1_FOOTPRINT",
+    "G2_PARAPET_HEIGHT"
+   ]
+  }
+ }
+}

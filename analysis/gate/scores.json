@@ -1,0 +1,163 @@
+{
+ "overall": {
+  "matcher": [
+   26,
+   42,
+   0.619
+  ],
+  "hand": [
+   24,
+   42,
+   0.571
+  ],
+  "hand_strictest": [
+   18,
+   42,
+   0.429
+  ],
+  "hand_lenient": [
+   26,
+   42,
+   0.619
+  ]
+ },
+ "G_blocking_only": {
+  "matcher": [
+   25,
+   40,
+   0.625
+  ],
+  "hand": [
+   23,
+   40,
+   0.575
+  ],
+  "hand_strictest": [
+   17,
+   40,
+   0.425
+  ],
+  "hand_lenient": [
+   25,
+   40,
+   0.625
+  ]
+ },
+ "per_task": {
+  "cooling-water-flush-plan": {
+   "matcher": [
+    0,
+    1
+   ],
+   "hand": [
+    0,
+    1
+   ]
+  },
+  "data-hall-device-takeoff": {
+   "matcher": [
+    0,
+    1
+   ],
+   "hand": [
+    0,
+    1
+   ]
+  },
+  "division-26-specifications": {
+   "matcher": [
+    3,
+    11
+   ],
+   "hand": [
+    3,
+    11
+   ]
+  },
+  "heat-rejection-life-cycle-cost": {
+   "matcher": [
+    1,
+    1
+   ],
+   "hand": [
+    0,
+    1
+   ]
+  },
+  "mv-conveyance-study": {
+   "matcher": [
+    6,
+    8
+   ],
+   "hand": [
+    6,
+    8
+   ]
+  },
+  "roof-deck-design": {
+   "matcher": [
+    4,
+    6
+   ],
+   "hand": [
+    4,
+    6
+   ]
+  },
+  "seismic-diaphragm-shear": {
+   "matcher": [
+    5,
+    7
+   ],
+   "hand": [
+    5,
+    7
+   ]
+  },
+  "wind-diaphragm-shear": {
+   "matcher": [
+    7,
+    7
+   ],
+   "hand": [
+    6,
+    7
+   ]
+  }
+ },
+ "macro_hand": 0.408,
+ "items_fully_covered": {
+  "cooling-water-flush-plan": [
+   0,
+   5
+  ],
+  "data-hall-device-takeoff": [
+   0,
+   1
+  ],
+  "division-26-specifications": [
+   1,
+   4
+  ],
+  "heat-rejection-life-cycle-cost": [
+   0,
+   1
+  ],
+  "mv-conveyance-study": [
+   3,
+   5
+  ],
+  "roof-deck-design": [
+   0,
+   6
+  ],
+  "seismic-diaphragm-shear": [
+   0,
+   7
+  ],
+  "wind-diaphragm-shear": [
+   0,
+   7
+  ]
+ }
+}

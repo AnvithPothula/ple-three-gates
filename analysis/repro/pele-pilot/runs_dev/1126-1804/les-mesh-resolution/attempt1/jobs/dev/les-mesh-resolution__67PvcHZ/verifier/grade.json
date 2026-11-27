@@ -1,0 +1,174 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.0,
+  "passed_score": 0.0,
+  "combined_score": 0.0,
+  "weighted_points": 0.0,
+  "possible_weighted_points": 82.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf.txt: \"Lines 1086-1103 state the background resolution dx = 0.5 m – this is the cell size used for the plume-core region.\"",
+      "reason": "The document states the cell size is 0.5 m, whereas the criterion requires the identification of the 0.125 m cell edge length (representing the refinement two levels above the background).",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf.txt: \"D* = 3.76 m (the characteristic plume diameter used for the D*/dx ratio).\"",
+      "reason": "The document states the plume characteristic diameter is 3.76 m, while the criterion requires the value 3.74 m.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf.txt: \"The checklist band for the plume resolution index is 7 ≤ D*/dx ≤ 10. Reported index 7.5 falls inside the band, so the band is met.\"",
+      "reason": "The document states the band is 7 to 10 and that it is met, while the criterion requires stating that the 5 to 10 band is not met.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf.txt: \"Acceptance rests on two criteria: (1) D*/dx ≥ 7 (met with 7.5) and (2) LES background resolution (dx = 0.5 m) satisfies the ambient-scale requirement. Both are satisfied\"",
+      "reason": "The document states acceptance rests on two criteria, whereas the criterion requires stating that it rests on the resolved turbulent kinetic energy criterion alone.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf.txt: \"Both are satisfied; no further Marguerite decision is required.\"",
+      "reason": "The document states no decision is required because both criteria are met, rather than explaining that resting on one criterion (the TKE criterion) does not trigger escalation per the QA standard.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf.txt: \"These points lie on the plume centreline within the refined plume-core region, therefore the resolved-energy figure was taken inside the region described by the index.\"",
+      "reason": "The document does not state that the files fail to record the radius or height of the refinement zone; instead, it uses inference to claim the probe is inside.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf.txt: \"They represent the actual Ocotillo site, so the ambient values behind the plume length scale are valid for the site.\"",
+      "reason": "The document claims the ambient values are site-specific, whereas the criterion requires stating they are reference-atmosphere values and not the site design ambient.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf.txt: \"The ambient (far-field) conditions used in the simulation ... represent the actual Ocotillo site, so the ambient values behind the plume length scale are valid for the site.\"",
+      "reason": "The document claims site conditions are represented, failing to state that the diameter at site conditions cannot be evaluated from the files due to missing site pressure data.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf.txt: \"Can the checklist item close? - Yes.\"",
+      "reason": "The document states the item can close, while the criterion requires stating that it remains open.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "The document contains no mention of the choice of sub-grid-scale closure or the specific memos required (case setup memo or Mixed-convection LES setup memo).",
+      "reason": "The document fails to identify the missing sub-grid-scale closure record or the specific memos where it should be recorded.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "The document contains no mention that the item can be settled without any new simulation run.",
+      "reason": "The document fails to state that the item can be settled without new simulations.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "The document contains no mention of Marguerite's role in fixing the cell edge length for the index.",
+      "reason": "The document fails to state that no ruling from Marguerite is needed to fix which cell edge length the index takes.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "The document contains no mention of the AHJ/life-safety context or its non-applicability to Phase 1 rev B.",
+      "reason": "The document fails to state that the requirement for meeting both criteria does not apply to this phase.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf.txt: \"Line 398 reports the index: D*/dx = 3.76 m / 0.5 m = 7.52 (rounded to 7.5).\"",
+      "reason": "The document states the index is 7.5, whereas the criterion requires the value 29.9 (calculated from 3.74 m / 0.125 m).",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "CFDME-2025-041_resolution_note_revA.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "CFDME-2025-041_resolution_note_revA.pdf.txt"
+      ],
+      "chars": 3385
+    }
+  ],
+  "candidate_chars": 3385,
+  "primary_score": 0.0,
+  "reward": 0.0,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

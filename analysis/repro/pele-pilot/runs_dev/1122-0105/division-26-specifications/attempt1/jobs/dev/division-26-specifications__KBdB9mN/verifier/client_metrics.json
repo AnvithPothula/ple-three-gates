@@ -1,0 +1,378 @@
+{
+ "combined_score": 0.0,
+ "split": "heldout",
+ "parse_ok": false,
+ "mean_p": 0.0,
+ "hard_pass_rate": 0.0,
+ "full_compliance_rate": 0.0,
+ "objective_raw": 0.0,
+ "register_recall_hard": 0.0,
+ "register_missing_hard": [
+  "R-260573-02",
+  "R-260573-03",
+  "R-260573-05",
+  "R-262000-01",
+  "R-262000-04",
+  "R-262413-01",
+  "R-262413-02",
+  "R-263215-09",
+  "R-263215-10",
+  "R-263623-05",
+  "R-VD-FDR",
+  "R-VD-EMERG",
+  "R-FILL-40",
+  "R-ROUTE-MODEL",
+  "R-ILLUM",
+  "R-LPD",
+  "R-DIP"
+ ],
+ "register_found": 0,
+ "families_satisfied": {},
+ "family_pass_fraction": {},
+ "per_item": {
+  "26 05 73": {
+   "present": false,
+   "fidelity_coverage": 0.0,
+   "length_ratio": 0.0,
+   "P": 0,
+   "p": 0.0,
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0,
+   "not_scored_reason": "missing"
+  },
+  "26 20 00": {
+   "present": false,
+   "fidelity_coverage": 0.0,
+   "length_ratio": 0.0,
+   "P": 0,
+   "p": 0.0,
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0,
+   "not_scored_reason": "missing"
+  },
+  "26 32 15": {
+   "present": false,
+   "fidelity_coverage": 0.0,
+   "length_ratio": 0.0,
+   "P": 0,
+   "p": 0.0,
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0,
+   "not_scored_reason": "missing"
+  },
+  "26 51 00": {
+   "present": false,
+   "fidelity_coverage": 0.0,
+   "length_ratio": 0.0,
+   "P": 0,
+   "p": 0.0,
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0,
+   "not_scored_reason": "missing"
+  }
+ },
+ "extra_sections": [],
+ "unparseable": [
+  "26_20_00.docx: not in specs/",
+  "26_24_13.docx: not in specs/",
+  "26_32_15.docx: not in specs/",
+  "26_51_00.docx: not in specs/"
+ ],
+ "package_errors": [],
+ "sim_families": {
+  "FEEDER_ROUTE": false,
+  "FEEDER_SIZING": false,
+  "FEEDER_RACEWAY": false,
+  "FEEDER_REPORTED": false,
+  "PHOTO_DESIGN": false,
+  "PHOTO_REPORTED": false,
+  "PHOTO_TYPE": false,
+  "LPD_BUDGET": false,
+  "STEP_SEQUENCE": false,
+  "STEP_REPORTED": false,
+  "SCCR_STUDY": false,
+  "SCCR_SHEET": false
+ },
+ "sim_objectives": {
+  "conductor": 0.0,
+  "lighting": 0.0,
+  "steps": 0.0
+ },
+ "sim_detail": {
+  "feeders": {
+   "MSB": {
+    "error": "no row"
+   },
+   "HM1": {
+    "error": "no row"
+   },
+   "H1A": {
+    "error": "no row"
+   },
+   "H2A": {
+    "error": "no row"
+   },
+   "ATS-E": {
+    "error": "no row"
+   },
+   "HE1": {
+    "error": "no row"
+   },
+   "ATS-L": {
+    "error": "no row"
+   },
+   "T-1A": {
+    "error": "no row"
+   },
+   "LP1A": {
+    "error": "no row"
+   },
+   "T-2A": {
+    "error": "no row"
+   },
+   "LP2A": {
+    "error": "no row"
+   },
+   "T-C1": {
+    "error": "no row"
+   },
+   "LC1": {
+    "error": "no row"
+   },
+   "T-E1": {
+    "error": "no row"
+   },
+   "LE1": {
+    "error": "no row"
+   },
+   "GEN-ATSL": {
+    "error": "no row"
+   },
+   "GEN-ATSE": {
+    "error": "no row"
+   }
+  },
+  "photometric": {
+   "spaces": {
+    "101": {
+     "error": "no row"
+    },
+    "102": {
+     "error": "no row"
+    },
+    "140": {
+     "error": "no row"
+    },
+    "160": {
+     "error": "no row"
+    },
+    "198": {
+     "error": "no row"
+    },
+    "120": {
+     "error": "no row"
+    },
+    "103": {
+     "error": "no row"
+    },
+    "104": {
+     "error": "no row"
+    },
+    "105": {
+     "error": "no row"
+    },
+    "116": {
+     "error": "no row"
+    },
+    "118": {
+     "error": "no row"
+    },
+    "150": {
+     "error": "no row"
+    },
+    "151": {
+     "error": "no row"
+    },
+    "190": {
+     "error": "no row"
+    },
+    "180": {
+     "error": "no row"
+    },
+    "130": {
+     "error": "no row"
+    },
+    "195": {
+     "error": "no row"
+    },
+    "110": {
+     "error": "no row"
+    },
+    "201": {
+     "error": "no row"
+    },
+    "240": {
+     "error": "no row"
+    },
+    "260": {
+     "error": "no row"
+    },
+    "280": {
+     "error": "no row"
+    },
+    "220": {
+     "error": "no row"
+    },
+    "230": {
+     "error": "no row"
+    },
+    "202": {
+     "error": "no row"
+    },
+    "203": {
+     "error": "no row"
+    },
+    "204": {
+     "error": "no row"
+    },
+    "205": {
+     "error": "no row"
+    },
+    "214": {
+     "error": "no row"
+    },
+    "250": {
+     "error": "no row"
+    },
+    "251": {
+     "error": "no row"
+    },
+    "290": {
+     "error": "no row"
+    },
+    "270": {
+     "error": "no row"
+    },
+    "295": {
+     "error": "no row"
+    },
+    "296": {
+     "error": "no row"
+    },
+    "210": {
+     "error": "no row"
+    }
+   },
+   "lpd": null
+  },
+  "steps": {
+   "steps": [],
+   "errors": [
+    "no rows"
+   ],
+   "feasible": false,
+   "max_dip_pct": 0.0,
+   "total_kw": 0.0
+  },
+  "shortcircuit": {
+   "MSB": {
+    "available_ka": 17.517,
+    "min_rating_ka": 18,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "HM1": {
+    "available_ka": 11.458,
+    "min_rating_ka": 14,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "H1A": {
+    "available_ka": 15.568,
+    "min_rating_ka": 18,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "H2A": {
+    "available_ka": 10.541,
+    "min_rating_ka": 14,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "ATS-E": {
+    "available_ka": 15.538,
+    "min_rating_ka": 18,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "HE1": {
+    "available_ka": 14.56,
+    "min_rating_ka": 18,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "ATS-L": {
+    "available_ka": 11.033,
+    "min_rating_ka": 14,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "LP1A": {
+    "available_ka": 5.863,
+    "min_rating_ka": 10,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "LP2A": {
+    "available_ka": 4.064,
+    "min_rating_ka": 10,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "LC1": {
+    "available_ka": 2.792,
+    "min_rating_ka": 10,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "LE1": {
+    "available_ka": 2.862,
+    "min_rating_ka": 10,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   }
+  }
+ },
+ "valid": 0,
+ "exec_status": "ok"
+}

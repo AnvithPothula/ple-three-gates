@@ -1,0 +1,20 @@
+    return weigh(criteria, ask_rubric(criteria, task_prompt, body_text, call))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tests/grader/grade.py", line 489, in ask_rubric
+    raw = call(instructions, payload)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tests/grader/grade.py", line 674, in <lambda>
+    call = lambda system, prompt: call_model(a.backend, a.model, system, prompt)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tests/grader/grade.py", line 467, in call_model
+    return chat_completion(base, model, messages, JUDGE_MAX_TOKENS, timeout=CALL_TIMEOUT_SEC)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tests/grader/grade.py", line 433, in chat_completion
+    raise APIStatusError(exc.code, said) from None
+APIStatusError: HTTP 405: Method Not Allowed
+
+GRADER FAILED: judge failed: , JUDGE_MAX_TOKENS, timeout=CALL_TIMEOUT_SEC)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tests/grader/grade.py", line 433, in chat_completion
+    raise APIStatusError(exc.code, said) from None
+APIStatusError: HTTP 405: Method Not Allowed

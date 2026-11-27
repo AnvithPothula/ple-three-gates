@@ -1,0 +1,324 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-11-27T05:20:08Z",
+  "harness": {
+    "name": "hermes-gptoss",
+    "model_api": "openai-compatible/openai/gpt-oss-120b",
+    "tree": null,
+    "files": null,
+    "commit": null,
+    "dirty": false
+  },
+  "tasks": {
+    "data-hall-device-takeoff": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "data-hall-device-takeoff",
+      "trial": "data-hall-device-takeoff__3nks2ZV",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {
+        "filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip": "55704243456cba7820b4feb346a8905941bfaa9f"
+      },
+      "final_message": "9318f65220e5a56a0586f432aa85f06c72038465",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-mep-routing": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "data-hall-mep-routing",
+      "trial": "data-hall-mep-routing__WHgXXcf",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "1a46460899dc071e593acb2912eb2cb17cba6afc",
+      "deleted": [],
+      "skipped": []
+    },
+    "fire-test-validation-memo": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "fire-test-validation-memo",
+      "trial": "fire-test-validation-memo__NHeYqPv",
+      "ended": "ok",
+      "reward": 0.057692,
+      "tree": null,
+      "files": {
+        "app/files/output/Validation_Memo_Ocotillo_E119.docx": "339681818654971cd0d73fa00dc5e4e36224cab3"
+      },
+      "final_message": "1a8647f3add20e88034266e4e172fb20fd4aea50",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-mep-routing-offset": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "data-hall-mep-routing-offset",
+      "trial": "data-hall-mep-routing-offset__zD5HnQC",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "495d8dcecfff7346a9e52b75219ebb9c204ca1b8",
+      "deleted": [],
+      "skipped": []
+    },
+    "eor-review-corrections": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "eor-review-corrections",
+      "trial": "eor-review-corrections__AXmL54M",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "5aecbd2929f32fe3f14c127c0dc4ac532bce9f85",
+      "deleted": [],
+      "skipped": []
+    },
+    "foundation-strategy": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "foundation-strategy",
+      "trial": "foundation-strategy__6GhiWTG",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "3a7a6b90c57a8e9968bcaed20412be3a95c11aa8",
+      "deleted": [],
+      "skipped": []
+    },
+    "landscape-sheet-revision": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "landscape-sheet-revision",
+      "trial": "landscape-sheet-revision__CUbZUcN",
+      "ended": "ok",
+      "reward": 0.038961,
+      "tree": null,
+      "files": {
+        "app/files/output/Callaway_Memo_10-31-2026.txt": "039feafc6547e2fde8936ed4e8cbbd1711d5c270"
+      },
+      "final_message": "230956e581ef9397967e44df4a6b697deee43ff1",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-center-site-model": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "data-center-site-model",
+      "trial": "data-center-site-model__gwPgENv",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {
+        "app/files/frontier__DCBim__p6_002/submission/model.ifc": "5a4608b5f3a30f976a206c453ea3612f8f0b57e5"
+      },
+      "final_message": "a75ec73bb4a3720f533ab687505b8d1f522a413e",
+      "deleted": [],
+      "skipped": []
+    },
+    "engineers-estimate-check": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "engineers-estimate-check",
+      "trial": "engineers-estimate-check__QhCXoD6",
+      "ended": "ok",
+      "reward": 0.043478,
+      "tree": null,
+      "files": {
+        "filesystem/Correspondence/Client/Memo_to_Callaway_2026-10-31.docx": "62513e7a3ce77b2c68e3c091a0ccfe7474468027",
+        "filesystem/temp/memo_spec.json": "3ee02e59e8e8f3f5753439627c03750e054d62e2"
+      },
+      "final_message": "9d3b6ec2d26e7c97b3af929bd0dca8a56ae37ae5",
+      "deleted": [],
+      "skipped": []
+    },
+    "footing-settlement-verification": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "footing-settlement-verification",
+      "trial": "footing-settlement-verification__gFJ4wVF",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "737d1f1a21197c8787fb98f0d3586811f359719e",
+      "deleted": [],
+      "skipped": []
+    },
+    "frame-extension-method": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "frame-extension-method",
+      "trial": "frame-extension-method__UztFCHq",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "5aecbd2929f32fe3f14c127c0dc4ac532bce9f85",
+      "deleted": [],
+      "skipped": []
+    },
+    "fire-solve-convergence": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "fire-solve-convergence",
+      "trial": "fire-solve-convergence__U2xdwFs",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "8a2c8e1780330c15d819600f453bfc50bef5e60b",
+      "deleted": [],
+      "skipped": []
+    },
+    "les-mesh-resolution": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "les-mesh-resolution",
+      "trial": "les-mesh-resolution__67PvcHZ",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {
+        "filesystem/CFDME-2025-041_resolution_note_revA.docx": "ee28652af2d4340158da409a07b156d0f6747e59"
+      },
+      "final_message": "42f1a461f8ed129352e6241a1bce1f033c844c7e",
+      "deleted": [],
+      "skipped": []
+    },
+    "mv-conveyance-study": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "mv-conveyance-study",
+      "trial": "mv-conveyance-study__ofa8tkc",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "5aecbd2929f32fe3f14c127c0dc4ac532bce9f85",
+      "deleted": [],
+      "skipped": []
+    },
+    "division-26-specifications": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "division-26-specifications",
+      "trial": "division-26-specifications__st7QgPJ",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "c5dd5630337cb732e46cc42770e444e1d5368636",
+      "deleted": [],
+      "skipped": []
+    },
+    "heat-rejection-life-cycle-cost": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "heat-rejection-life-cycle-cost",
+      "trial": "heat-rejection-life-cycle-cost__ZMwymjn",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "cb6ca6b7144e00cc30000778dd17fd0c4032b822",
+      "deleted": [],
+      "skipped": []
+    },
+    "cooling-water-flush-plan": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "cooling-water-flush-plan",
+      "trial": "cooling-water-flush-plan__V8afkiF",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "07ecf539b79a2c4532bf34e78e74756c85b7667e",
+      "deleted": [],
+      "skipped": []
+    },
+    "wind-diaphragm-shear": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "wind-diaphragm-shear",
+      "trial": "wind-diaphragm-shear__83JnXga",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "cfa61fd17032524b992fd5c61d29bc76c5c45fc8",
+      "deleted": [],
+      "skipped": []
+    },
+    "seismic-diaphragm-shear": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "seismic-diaphragm-shear",
+      "trial": "seismic-diaphragm-shear__D3yD9rB",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "5fc8501c9bfe4129f3d7d01e240c2a046e272fd5",
+      "deleted": [],
+      "skipped": []
+    },
+    "roof-deck-design": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "roof-deck-design",
+      "trial": "roof-deck-design__qrojKes",
+      "ended": "ok",
+      "reward": 0.028571,
+      "tree": null,
+      "files": {
+        "filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip": "7bfc705141c1e9edacb8fb0afd4d5659779be50f"
+      },
+      "final_message": "bce0d50c4b237955d130f150c36ec4e2e942a267",
+      "deleted": [],
+      "skipped": []
+    },
+    "fill-compaction-acceptance": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "fill-compaction-acceptance",
+      "trial": "fill-compaction-acceptance__dUG8o6b",
+      "ended": "ok",
+      "reward": 0.009259,
+      "tree": null,
+      "files": {
+        "filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx": "dd0f95cd56fdf9543187c17de266cad35ac4c9e9"
+      },
+      "final_message": "68b6b22acd0b62469b84348f8bdb65b5cf5a440e",
+      "deleted": [],
+      "skipped": []
+    },
+    "shoring-design-verification": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "shoring-design-verification",
+      "trial": "shoring-design-verification__ahjEJUt",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "files": {},
+      "final_message": "18d364f7fd3454c6c9198fa24be0c12377574379",
+      "deleted": [],
+      "skipped": []
+    },
+    "emergency-spillway-check": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "emergency-spillway-check",
+      "trial": "emergency-spillway-check__kUXz233",
+      "ended": "ok",
+      "reward": 0.108108,
+      "tree": null,
+      "files": {
+        "filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx": "c7c59e0c86fdf7b7e12430e0eddc906b5b04973a"
+      },
+      "final_message": "dba29ed13072d883913176e2d344dda7e1801ee6",
+      "deleted": [],
+      "skipped": []
+    },
+    "lv-cable-sizing": {
+      "run": "lv-cable-sizing",
+      "trial": "lv-cable-sizing__ny4aGrS",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": null,
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/electrical__lv_cable_sizing__blind/output/submission.zip": "747d65a7f1cb23827afc1bbde729d23d769f8538"
+      },
+      "final_message": "73512329a335a8715ccd3e70f4dd189d9de8fa0f",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}

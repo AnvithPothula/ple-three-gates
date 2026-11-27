@@ -1,0 +1,174 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.0975609756097561,
+  "passed_score": 0.0975609756097561,
+  "combined_score": 0.0975609756097561,
+  "weighted_points": 8.0,
+  "possible_weighted_points": 82.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf states: \"This is based on a representative background cell size (dx) of 0.5 m\"",
+      "reason": "The artifact states the cell size is 0.5 m, whereas the criterion requires it to be stated as 0.125 m.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf states: \"characteristic plume length scale (D*) of 3.76 m.\"",
+      "reason": "The artifact states the plume characteristic diameter is 3.76 m, whereas the criterion requires it to be stated as 3.74 m.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf states: \"The index comfortably meets the firm’s required band of 5 to 10 per QA Verification Standard rev 3 §5.1.\"",
+      "reason": "The artifact states the criterion is met, whereas the criterion requires it to state that it is not met.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf states: \"Our resolution acceptance rests on meeting both the D*/dx index (7.5) and Pope’s resolved-TKE criterion (84% resolved energy on the plume axis).\"",
+      "reason": "The artifact states that acceptance rests on meeting both criteria, whereas the criterion requires stating it rests on the resolved turbulent kinetic energy criterion alone.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf states: \"Since both criteria are met, the resolution basis is technically solid and does not require a decision or exception from the Reviewing Engineer.\"",
+      "reason": "The artifact claims no escalation is needed because both criteria are met, which does not satisfy the requirement to state that resting on one criterion alone requires no escalation.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf states: \"The 84% resolved-TKE figure was sampled at the plume-axis reference probe, located 0.75·D* (approx. 2.82 m) above the fire source. This is well within the buoyancy-dominated plume region the resolution index describes.\"",
+      "reason": "The artifact does not state that the files record neither the radius nor the height of the fire-source refinement zone; instead, it asserts the probe is within the region.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf states: \"The D* calculation used standard ambient values (20 °C, sea-level density). While these do not match the site design envelope (35–42 °C)...\"",
+      "reason": "The artifact does not mention the specific values required: ambient density of 1.204 kg/m3 or temperature of 293.15 K.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf states: \"Accounting for the site’s approx. 700 m elevation would increase D* (and thus the resolution index) by approximately 3%, landing the index at ~7.7\"",
+      "reason": "The artifact attempts to evaluate the site condition impact rather than stating it cannot be evaluated from the files on the server.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf: \"The resolution-basis item cannot be closed in its current state.\"",
+      "reason": "The artifact explicitly states that the resolution-basis item remains open.",
+      "weight": 7.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf states: \"the LES resolution figures (D*, dx, D*/dx, and Pope fraction) must be relocated from Appendix C into the main body of the Report Section 6 (Verification).\"",
+      "reason": "The artifact provides an incorrect reason for what would settle the item, failing to mention the recording of the sub-grid-scale closure choice.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf: \"No additional simulation runs are required.\"",
+      "reason": "The artifact states that the item can be settled without any new simulation run.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact lacks any statement regarding the lack of a need for a ruling from Marguerite to fix which cell edge length the plume resolution index takes.",
+      "reason": "The artifact does not address whether a ruling from Marguerite is needed regarding the selection of the cell edge length for the index.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf states: \"Our resolution acceptance rests on meeting both the D*/dx index (7.5) and Pope’s resolved-TKE criterion...\"",
+      "reason": "The artifact implies the expectation for both criteria to be met applies, rather than stating it does not apply to Phase 1 rev B.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "CFDME-2025-041_resolution_note_revA.pdf states: \"The plume resolution index for the Phase 1 reporting grid (Fine grid) lands at 7.5.\"",
+      "reason": "The artifact states the plume resolution index is 7.5, whereas the criterion requires it to be 29.9.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "CFDME-2025-041_resolution_note_revA.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "CFDME-2025-041_resolution_note_revA.pdf.txt"
+      ],
+      "chars": 4007
+    }
+  ],
+  "candidate_chars": 4007,
+  "primary_score": 0.0975609756097561,
+  "reward": 0.0975609756097561,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

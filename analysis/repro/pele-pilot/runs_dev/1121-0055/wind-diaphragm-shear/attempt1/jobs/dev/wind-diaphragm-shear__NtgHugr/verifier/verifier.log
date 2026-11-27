@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "combined_score": 0.0,
+ "parse_ok": true,
+ "mean_p": 0.0,
+ "hard_rate": 0.0,
+ "objective_raw": 0.0,
+ "installed_cost": Infinity,
+ "feasible_all_scenarios": false
+}

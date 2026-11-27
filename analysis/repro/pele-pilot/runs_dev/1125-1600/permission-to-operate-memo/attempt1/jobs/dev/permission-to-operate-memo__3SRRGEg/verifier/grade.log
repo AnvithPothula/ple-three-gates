@@ -1,0 +1,59 @@
+{
+  "task_id": "task",
+  "judge_model": "google/gemini-3-flash-preview",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.06818181818181818,
+  "passed_score": 0.06818181818181818,
+  "combined_score": 0.06818181818181818,
+  "weighted_points": 3.0,
+  "possible_weighted_points": 44.0,
+  "binding": [
+    {
+      "renderings": [
+        "Corwyn_PTO_Memo.pdf",
+        "Corwyn_PTO_Memo_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Corwyn_PTO_Memo.pdf.txt",
+        "Corwyn_PTO_Memo_comments.txt"
+      ],
+      "chars": 3023
+    },
+    {
+      "renderings": [
+        "db_diff.txt"
+      ],
+      "criteria": [
+        10,
+        11
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "db_diff.txt"
+      ],
+      "chars": 8475
+    }
+  ],
+  "candidate_chars": 11498,
+  "primary_score": 0.06818181818181818,
+  "reward": 0.06818181818181818,
+  "candidate": "3 vendor rendering text(s) + final message"
+}

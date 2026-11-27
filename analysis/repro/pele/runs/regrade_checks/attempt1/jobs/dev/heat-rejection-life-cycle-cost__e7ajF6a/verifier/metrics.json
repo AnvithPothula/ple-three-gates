@@ -1,0 +1,10 @@
+{
+  "combined_score": 0.289477,
+  "valid": 1.0,
+  "exec_status": "ok",
+  "split": "heldout",
+  "hard_pass_rate": 0.5,
+  "mean_O": 0.0,
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.289477
+}
