@@ -1,0 +1,1406 @@
+[
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "landscape-sheet-revision",
+  "calls": 59
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "foundation-strategy",
+  "calls": 72
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "data-hall-mep-routing-offset",
+  "calls": 159
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "fill-compaction-acceptance",
+  "calls": 57
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "data-center-site-model",
+  "calls": 38
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "footing-settlement-verification",
+  "calls": 65
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "emergency-spillway-check",
+  "calls": 67
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "data-hall-device-takeoff",
+  "calls": 150
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "backfeed-energization-reply",
+  "calls": 68
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "lv-cable-sizing",
+  "calls": 75
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "fire-solve-convergence",
+  "calls": 64
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "engineers-estimate-check",
+  "calls": 38
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "wind-diaphragm-shear",
+  "calls": 110
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "solar-supplemental-review",
+  "calls": 53
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "fire-test-validation-memo",
+  "calls": 64
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "heat-rejection-life-cycle-cost",
+  "calls": 114
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "permission-to-operate-memo",
+  "calls": 89
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "roof-deck-design",
+  "calls": 96
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "seismic-diaphragm-shear",
+  "calls": 93
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "frame-extension-method",
+  "calls": 80
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "eor-review-corrections",
+  "calls": 124
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "cooling-water-flush-plan",
+  "calls": 110
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "division-26-specifications",
+  "calls": 136
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "data-hall-mep-routing",
+  "calls": 123
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "solar-witness-test-package",
+  "calls": 21
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "mv-conveyance-study",
+  "calls": 89
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "shoring-design-verification",
+  "calls": 68
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "pre-application-capacity-response",
+  "calls": 90
+ },
+ {
+  "model": "opus-5.5",
+  "harness": "template",
+  "task": "les-mesh-resolution",
+  "calls": 40
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1121-0047",
+  "task": "data-hall-device-takeoff",
+  "trial": "runs_dev/1121-0047/data-hall-device-takeoff/attempt1/jobs/dev/data-hall-device-takeoff__3SBpqDq",
+  "calls": 60,
+  "tokens": 2421592,
+  "seconds": 311
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1121-0055",
+  "task": "wind-diaphragm-shear",
+  "trial": "runs_dev/1121-0055/wind-diaphragm-shear/attempt1/jobs/dev/wind-diaphragm-shear__NtgHugr",
+  "calls": 64,
+  "tokens": 3276782,
+  "seconds": 353
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1121-0102",
+  "task": "roof-deck-design",
+  "trial": "runs_dev/1121-0102/roof-deck-design/attempt1/jobs/dev/roof-deck-design__SYnb8fq",
+  "calls": 67,
+  "tokens": 4148310,
+  "seconds": 239
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1121-0102",
+  "task": "seismic-diaphragm-shear",
+  "trial": "runs_dev/1121-0102/seismic-diaphragm-shear/attempt1/jobs/dev/seismic-diaphragm-shear__wWYdU7E",
+  "calls": 82,
+  "tokens": 2758465,
+  "seconds": 224
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1121-0905",
+  "task": "heat-rejection-life-cycle-cost",
+  "trial": "runs_dev/1121-0905/heat-rejection-life-cycle-cost/attempt1/jobs/dev/heat-rejection-life-cycle-cost__EoziLbi",
+  "calls": 111,
+  "tokens": 5969540,
+  "seconds": 387
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1121-0905",
+  "task": "frame-extension-method",
+  "trial": "runs_dev/1121-0905/frame-extension-method/attempt1/jobs/dev/frame-extension-method__AJjLruF",
+  "calls": 30,
+  "tokens": 1746629,
+  "seconds": 193
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1121-0905",
+  "task": "cooling-water-flush-plan",
+  "trial": "runs_dev/1121-0905/cooling-water-flush-plan/attempt1/jobs/dev/cooling-water-flush-plan__ATfe3td",
+  "calls": 105,
+  "tokens": 5450571,
+  "seconds": 355
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1121-0905",
+  "task": "mv-conveyance-study",
+  "trial": "runs_dev/1121-0905/mv-conveyance-study/attempt1/jobs/dev/mv-conveyance-study__eYuqxFD",
+  "calls": 93,
+  "tokens": 5810133,
+  "seconds": 346
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0105",
+  "task": "data-hall-mep-routing-offset",
+  "trial": "runs_dev/1122-0105/data-hall-mep-routing-offset/attempt2/jobs/dev/data-hall-mep-routing-offset__GyQx6cp",
+  "calls": 67,
+  "tokens": 1538099,
+  "seconds": 139
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0105",
+  "task": "data-hall-mep-routing-offset",
+  "trial": "runs_dev/1122-0105/data-hall-mep-routing-offset/attempt3/jobs/dev/data-hall-mep-routing-offset__FQrB633",
+  "calls": 25,
+  "tokens": 205893,
+  "seconds": 139
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0105",
+  "task": "data-hall-mep-routing-offset",
+  "trial": "runs_dev/1122-0105/data-hall-mep-routing-offset/attempt1/jobs/dev/data-hall-mep-routing-offset__ZWJu9H8",
+  "calls": 39,
+  "tokens": 903515,
+  "seconds": 139
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0105",
+  "task": "data-center-site-model",
+  "trial": "runs_dev/1122-0105/data-center-site-model/attempt2/jobs/dev/data-center-site-model__TBu5nAF",
+  "calls": 1,
+  "tokens": 24463,
+  "seconds": 72
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0105",
+  "task": "data-center-site-model",
+  "trial": "runs_dev/1122-0105/data-center-site-model/attempt3/jobs/dev/data-center-site-model__iNQokdm",
+  "calls": 2,
+  "tokens": 26631,
+  "seconds": 72
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0105",
+  "task": "data-center-site-model",
+  "trial": "runs_dev/1122-0105/data-center-site-model/attempt1/jobs/dev/data-center-site-model__LqwuAk2",
+  "calls": 2,
+  "tokens": 26653,
+  "seconds": 72
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0105",
+  "task": "division-26-specifications",
+  "trial": "runs_dev/1122-0105/division-26-specifications/attempt1/jobs/dev/division-26-specifications__KBdB9mN",
+  "calls": 82,
+  "tokens": 3128904,
+  "seconds": 2835
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0105",
+  "task": "data-hall-mep-routing",
+  "trial": "runs_dev/1122-0105/data-hall-mep-routing/attempt2/jobs/dev/data-hall-mep-routing__qJP6LGu",
+  "calls": 38,
+  "tokens": 737175,
+  "seconds": 235
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0105",
+  "task": "data-hall-mep-routing",
+  "trial": "runs_dev/1122-0105/data-hall-mep-routing/attempt3/jobs/dev/data-hall-mep-routing__6NfLY7d",
+  "calls": 54,
+  "tokens": 738361,
+  "seconds": 235
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0105",
+  "task": "data-hall-mep-routing",
+  "trial": "runs_dev/1122-0105/data-hall-mep-routing/attempt1/jobs/dev/data-hall-mep-routing__YVhCi84",
+  "calls": 31,
+  "tokens": 188545,
+  "seconds": 235
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0228",
+  "task": "data-hall-mep-routing-offset",
+  "trial": "runs_dev/1122-0228/data-hall-mep-routing-offset/attempt1/jobs/dev/data-hall-mep-routing-offset__Dn9x736",
+  "calls": 31,
+  "tokens": 176646,
+  "seconds": 609
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0228",
+  "task": "data-center-site-model",
+  "trial": "runs_dev/1122-0228/data-center-site-model/attempt1/jobs/dev/data-center-site-model__mDLujau",
+  "calls": 1,
+  "tokens": 24641,
+  "seconds": 78
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0228",
+  "task": "data-hall-mep-routing",
+  "trial": "runs_dev/1122-0228/data-hall-mep-routing/attempt1/jobs/dev/data-hall-mep-routing__sTxQzbK",
+  "calls": 64,
+  "tokens": 912849,
+  "seconds": 198
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "landscape-sheet-revision",
+  "trial": "runs_dev/1122-0246/landscape-sheet-revision/attempt1-regrade1/jobs/dev/landscape-sheet-revision__gTiHdoo",
+  "calls": null,
+  "tokens": null,
+  "seconds": 145
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "landscape-sheet-revision",
+  "trial": "runs_dev/1122-0246/landscape-sheet-revision/attempt1/jobs/dev/landscape-sheet-revision__Uc3e5z5",
+  "calls": 50,
+  "tokens": 1009671,
+  "seconds": 145
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "landscape-sheet-revision",
+  "trial": "runs_dev/1122-0246/landscape-sheet-revision/attempt1-regrade3/jobs/dev/landscape-sheet-revision__hAXhREV",
+  "calls": null,
+  "tokens": null,
+  "seconds": 145
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "landscape-sheet-revision",
+  "trial": "runs_dev/1122-0246/landscape-sheet-revision/attempt1-regrade2/jobs/dev/landscape-sheet-revision__FEDvZth",
+  "calls": null,
+  "tokens": null,
+  "seconds": 145
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "foundation-strategy",
+  "trial": "runs_dev/1122-0246/foundation-strategy/attempt1/jobs/dev/foundation-strategy__bhzTAzu",
+  "calls": 102,
+  "tokens": 4837416,
+  "seconds": 910
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "fire-test-validation-memo",
+  "trial": "runs_dev/1122-0246/fire-test-validation-memo/attempt1-regrade1/jobs/dev/fire-test-validation-memo__69U2QDB",
+  "calls": null,
+  "tokens": null,
+  "seconds": 121
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "fire-test-validation-memo",
+  "trial": "runs_dev/1122-0246/fire-test-validation-memo/attempt1/jobs/dev/fire-test-validation-memo__yafomsW",
+  "calls": 30,
+  "tokens": 672440,
+  "seconds": 121
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "fire-test-validation-memo",
+  "trial": "runs_dev/1122-0246/fire-test-validation-memo/attempt1-regrade3/jobs/dev/fire-test-validation-memo__fZw9txt",
+  "calls": null,
+  "tokens": null,
+  "seconds": 121
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "fire-test-validation-memo",
+  "trial": "runs_dev/1122-0246/fire-test-validation-memo/attempt1-regrade2/jobs/dev/fire-test-validation-memo__ckfofWP",
+  "calls": null,
+  "tokens": null,
+  "seconds": 121
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "eor-review-corrections",
+  "trial": "runs_dev/1122-0246/eor-review-corrections/attempt1-regrade1/jobs/dev/eor-review-corrections__yuVtiw3",
+  "calls": null,
+  "tokens": null,
+  "seconds": 429
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "eor-review-corrections",
+  "trial": "runs_dev/1122-0246/eor-review-corrections/attempt1/jobs/dev/eor-review-corrections__AXV35DY",
+  "calls": 127,
+  "tokens": 6118545,
+  "seconds": 429
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "eor-review-corrections",
+  "trial": "runs_dev/1122-0246/eor-review-corrections/attempt1-regrade3/jobs/dev/eor-review-corrections__qmwF77n",
+  "calls": null,
+  "tokens": null,
+  "seconds": 429
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0246",
+  "task": "eor-review-corrections",
+  "trial": "runs_dev/1122-0246/eor-review-corrections/attempt1-regrade2/jobs/dev/eor-review-corrections__2dcRQVF",
+  "calls": null,
+  "tokens": null,
+  "seconds": 429
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0604",
+  "task": "landscape-sheet-revision",
+  "trial": "runs_dev/1122-0604/landscape-sheet-revision/attempt1/jobs/dev/landscape-sheet-revision__grtRQ25",
+  "calls": 42,
+  "tokens": 1470467,
+  "seconds": 120
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0607",
+  "task": "fire-test-validation-memo",
+  "trial": "runs_dev/1122-0607/fire-test-validation-memo/attempt1/jobs/dev/fire-test-validation-memo__4dX5woj",
+  "calls": 77,
+  "tokens": 4441160,
+  "seconds": 247
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1122-0607",
+  "task": "eor-review-corrections",
+  "trial": "runs_dev/1122-0607/eor-review-corrections/attempt1/jobs/dev/eor-review-corrections__RLHkZZA",
+  "calls": 157,
+  "tokens": 8242104,
+  "seconds": 544
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1123-2138",
+  "task": "fire-solve-convergence",
+  "trial": "runs_dev/1123-2138/fire-solve-convergence/attempt1/jobs/dev/fire-solve-convergence__vxUVtFD",
+  "calls": 50,
+  "tokens": 2354270,
+  "seconds": 135
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1123-2138",
+  "task": "engineers-estimate-check",
+  "trial": "runs_dev/1123-2138/engineers-estimate-check/attempt1/jobs/dev/engineers-estimate-check__bizwf2z",
+  "calls": 40,
+  "tokens": 2324402,
+  "seconds": 260
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1123-2138",
+  "task": "les-mesh-resolution",
+  "trial": "runs_dev/1123-2138/les-mesh-resolution/attempt1/jobs/dev/les-mesh-resolution__GsK5hqb",
+  "calls": 20,
+  "tokens": 830460,
+  "seconds": 85
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-0238",
+  "task": "fill-compaction-acceptance",
+  "trial": "runs_dev/1124-0238/fill-compaction-acceptance/attempt1/jobs/dev/fill-compaction-acceptance__tg8nNst",
+  "calls": 28,
+  "tokens": 492211,
+  "seconds": 133
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-0238",
+  "task": "footing-settlement-verification",
+  "trial": "runs_dev/1124-0238/footing-settlement-verification/attempt1/jobs/dev/footing-settlement-verification__b4vcWyf",
+  "calls": 1,
+  "tokens": null,
+  "seconds": 9
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-0238",
+  "task": "emergency-spillway-check",
+  "trial": "runs_dev/1124-0238/emergency-spillway-check/attempt1/jobs/dev/emergency-spillway-check__usqaGpe",
+  "calls": 43,
+  "tokens": 852339,
+  "seconds": 122
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-0238",
+  "task": "lv-cable-sizing",
+  "trial": "runs_dev/1124-0238/lv-cable-sizing/attempt1/jobs/dev/lv-cable-sizing__YTEnJfc",
+  "calls": 64,
+  "tokens": 2930094,
+  "seconds": 308
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-0238",
+  "task": "shoring-design-verification",
+  "trial": "runs_dev/1124-0238/shoring-design-verification/attempt1/jobs/dev/shoring-design-verification__gvzVGS2",
+  "calls": 31,
+  "tokens": 2148179,
+  "seconds": 154
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1005",
+  "task": "footing-settlement-verification",
+  "trial": "runs_dev/1124-1005/footing-settlement-verification/attempt2/jobs/dev/footing-settlement-verification__uZSQqju",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1005",
+  "task": "footing-settlement-verification",
+  "trial": "runs_dev/1124-1005/footing-settlement-verification/attempt3/jobs/dev/footing-settlement-verification__xPD3vvJ",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1005",
+  "task": "footing-settlement-verification",
+  "trial": "runs_dev/1124-1005/footing-settlement-verification/attempt1/jobs/dev/footing-settlement-verification__o53oBUM",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1005",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1124-1005/pre-application-capacity-response/attempt2/jobs/dev/pre-application-capacity-respons__CwJ2LZF",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1005",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1124-1005/pre-application-capacity-response/attempt3/jobs/dev/pre-application-capacity-respons__FJNnuNk",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1005",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1124-1005/pre-application-capacity-response/attempt1/jobs/dev/pre-application-capacity-respons__o3Vj45J",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1204",
+  "task": "footing-settlement-verification",
+  "trial": "runs_dev/1124-1204/footing-settlement-verification/attempt1/jobs/dev/footing-settlement-verification__rGY4hnA",
+  "calls": 35,
+  "tokens": 553012,
+  "seconds": 112
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1204",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1124-1204/pre-application-capacity-response/attempt2/jobs/dev/pre-application-capacity-respons__w6ESL9t",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1204",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1124-1204/pre-application-capacity-response/attempt3/jobs/dev/pre-application-capacity-respons__NFznTTa",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1204",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1124-1204/pre-application-capacity-response/attempt1/jobs/dev/pre-application-capacity-respons__NM4Si65",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1521",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1124-1521/pre-application-capacity-response/attempt2/jobs/dev/pre-application-capacity-respons__gjhnBr5",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1521",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1124-1521/pre-application-capacity-response/attempt3/jobs/dev/pre-application-capacity-respons__2RcMNgt",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1521",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1124-1521/pre-application-capacity-response/attempt1/jobs/dev/pre-application-capacity-respons__wh8V9YW",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1646",
+  "task": "backfeed-energization-reply",
+  "trial": "runs_dev/1124-1646/backfeed-energization-reply/attempt1/jobs/dev/backfeed-energization-reply__2qqPNWN",
+  "calls": 31,
+  "tokens": 1044997,
+  "seconds": 222
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1646",
+  "task": "solar-supplemental-review",
+  "trial": "runs_dev/1124-1646/solar-supplemental-review/attempt1/jobs/dev/solar-supplemental-review__4mZAn8f",
+  "calls": 106,
+  "tokens": 4739112,
+  "seconds": 325
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1646",
+  "task": "permission-to-operate-memo",
+  "trial": "runs_dev/1124-1646/permission-to-operate-memo/attempt1-regrade1/jobs/dev/permission-to-operate-memo__U7xTqRp",
+  "calls": null,
+  "tokens": null,
+  "seconds": 621
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1646",
+  "task": "permission-to-operate-memo",
+  "trial": "runs_dev/1124-1646/permission-to-operate-memo/attempt1/jobs/dev/permission-to-operate-memo__7X3p2og",
+  "calls": 42,
+  "tokens": 2184292,
+  "seconds": 621
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1646",
+  "task": "permission-to-operate-memo",
+  "trial": "runs_dev/1124-1646/permission-to-operate-memo/attempt1-regrade3/jobs/dev/permission-to-operate-memo__cJWTtRY",
+  "calls": null,
+  "tokens": null,
+  "seconds": 621
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1646",
+  "task": "permission-to-operate-memo",
+  "trial": "runs_dev/1124-1646/permission-to-operate-memo/attempt1-regrade2/jobs/dev/permission-to-operate-memo__M48yu3d",
+  "calls": null,
+  "tokens": null,
+  "seconds": 621
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "1124-1646",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1124-1646/pre-application-capacity-response/attempt1/jobs/dev/pre-application-capacity-respons__Nsriuan",
+  "calls": 370,
+  "tokens": 7314495,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "run": "1125-1600",
+  "task": "permission-to-operate-memo",
+  "trial": "runs_dev/1125-1600/permission-to-operate-memo/attempt1/jobs/dev/permission-to-operate-memo__3SRRGEg",
+  "calls": 80,
+  "tokens": 1564946,
+  "seconds": 160
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "run": "1125-1600",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1125-1600/pre-application-capacity-response/attempt2/jobs/dev/pre-application-capacity-respons__QdA38T4",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "run": "1125-1600",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1125-1600/pre-application-capacity-response/attempt3/jobs/dev/pre-application-capacity-respons__HbEdRFk",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "run": "1125-1600",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1125-1600/pre-application-capacity-response/attempt1/jobs/dev/pre-application-capacity-respons__PFMuVkq",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "run": "1125-1750",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1125-1750/pre-application-capacity-response/attempt1/jobs/dev/pre-application-capacity-respons__Vez8s75",
+  "calls": 223,
+  "tokens": 9189408,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "run": "1125-1912",
+  "task": "data-hall-device-takeoff",
+  "trial": "runs_dev/1125-1912/data-hall-device-takeoff/attempt1/jobs/dev/data-hall-device-takeoff__2yGYwEa",
+  "calls": 148,
+  "tokens": 2722792,
+  "seconds": 556
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "run": "1125-1912",
+  "task": "wind-diaphragm-shear",
+  "trial": "runs_dev/1125-1912/wind-diaphragm-shear/attempt1/jobs/dev/wind-diaphragm-shear__3W9rxq6",
+  "calls": 239,
+  "tokens": 12343567,
+  "seconds": 716
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "hermes",
+  "run": "1125-1912",
+  "task": "cooling-water-flush-plan",
+  "trial": "runs_dev/1125-1912/cooling-water-flush-plan/attempt1/jobs/dev/cooling-water-flush-plan__ooPuvKz",
+  "calls": 296,
+  "tokens": 19254641,
+  "seconds": 735
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1800",
+  "task": "data-hall-device-takeoff",
+  "trial": "runs_dev/1126-1800/data-hall-device-takeoff/attempt1/jobs/dev/data-hall-device-takeoff__3nks2ZV",
+  "calls": 39,
+  "tokens": 207298,
+  "seconds": 45
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "landscape-sheet-revision",
+  "trial": "runs_dev/1126-1804/landscape-sheet-revision/attempt1/jobs/dev/landscape-sheet-revision__CUbZUcN",
+  "calls": 50,
+  "tokens": 249078,
+  "seconds": 82
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "foundation-strategy",
+  "trial": "runs_dev/1126-1804/foundation-strategy/attempt1/jobs/dev/foundation-strategy__6GhiWTG",
+  "calls": 34,
+  "tokens": 347518,
+  "seconds": 101
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "data-hall-mep-routing-offset",
+  "trial": "runs_dev/1126-1804/data-hall-mep-routing-offset/attempt1/jobs/dev/data-hall-mep-routing-offset__zD5HnQC",
+  "calls": 2,
+  "tokens": 8234,
+  "seconds": 9
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "fill-compaction-acceptance",
+  "trial": "runs_dev/1126-1804/fill-compaction-acceptance/attempt1/jobs/dev/fill-compaction-acceptance__dUG8o6b",
+  "calls": 39,
+  "tokens": 493333,
+  "seconds": 131
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "data-center-site-model",
+  "trial": "runs_dev/1126-1804/data-center-site-model/attempt1/jobs/dev/data-center-site-model__gwPgENv",
+  "calls": 11,
+  "tokens": 84595,
+  "seconds": 43
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "footing-settlement-verification",
+  "trial": "runs_dev/1126-1804/footing-settlement-verification/attempt1/jobs/dev/footing-settlement-verification__gFJ4wVF",
+  "calls": 24,
+  "tokens": 84646,
+  "seconds": 27
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "emergency-spillway-check",
+  "trial": "runs_dev/1126-1804/emergency-spillway-check/attempt1/jobs/dev/emergency-spillway-check__kUXz233",
+  "calls": 58,
+  "tokens": 827014,
+  "seconds": 151
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "backfeed-energization-reply",
+  "trial": "runs_dev/1126-1804/backfeed-energization-reply/attempt2/jobs/dev/backfeed-energization-reply__3YxnzVi",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "backfeed-energization-reply",
+  "trial": "runs_dev/1126-1804/backfeed-energization-reply/attempt1/jobs/dev/backfeed-energization-reply__4d5PwTu",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "fire-solve-convergence",
+  "trial": "runs_dev/1126-1804/fire-solve-convergence/attempt1/jobs/dev/fire-solve-convergence__U2xdwFs",
+  "calls": 12,
+  "tokens": 32362,
+  "seconds": 16
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "engineers-estimate-check",
+  "trial": "runs_dev/1126-1804/engineers-estimate-check/attempt1/jobs/dev/engineers-estimate-check__QhCXoD6",
+  "calls": 48,
+  "tokens": 1172018,
+  "seconds": 111
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "wind-diaphragm-shear",
+  "trial": "runs_dev/1126-1804/wind-diaphragm-shear/attempt1/jobs/dev/wind-diaphragm-shear__83JnXga",
+  "calls": 22,
+  "tokens": 143836,
+  "seconds": 38
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "solar-supplemental-review",
+  "trial": "runs_dev/1126-1804/solar-supplemental-review/attempt2/jobs/dev/solar-supplemental-review__aAvqwdZ",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "solar-supplemental-review",
+  "trial": "runs_dev/1126-1804/solar-supplemental-review/attempt3/jobs/dev/solar-supplemental-review__4qyfmrT",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "solar-supplemental-review",
+  "trial": "runs_dev/1126-1804/solar-supplemental-review/attempt1/jobs/dev/solar-supplemental-review__Dier3zW",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "fire-test-validation-memo",
+  "trial": "runs_dev/1126-1804/fire-test-validation-memo/attempt1/jobs/dev/fire-test-validation-memo__NHeYqPv",
+  "calls": 62,
+  "tokens": 906476,
+  "seconds": 120
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "heat-rejection-life-cycle-cost",
+  "trial": "runs_dev/1126-1804/heat-rejection-life-cycle-cost/attempt1/jobs/dev/heat-rejection-life-cycle-cost__ZMwymjn",
+  "calls": 56,
+  "tokens": 454005,
+  "seconds": 135
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "permission-to-operate-memo",
+  "trial": "runs_dev/1126-1804/permission-to-operate-memo/attempt2/jobs/dev/permission-to-operate-memo__rMW9knb",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "permission-to-operate-memo",
+  "trial": "runs_dev/1126-1804/permission-to-operate-memo/attempt1/jobs/dev/permission-to-operate-memo__rgoShQf",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "roof-deck-design",
+  "trial": "runs_dev/1126-1804/roof-deck-design/attempt1/jobs/dev/roof-deck-design__qrojKes",
+  "calls": 49,
+  "tokens": 527067,
+  "seconds": 95
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "seismic-diaphragm-shear",
+  "trial": "runs_dev/1126-1804/seismic-diaphragm-shear/attempt2/jobs/dev/seismic-diaphragm-shear__D3yD9rB",
+  "calls": 27,
+  "tokens": 357845,
+  "seconds": 80
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "seismic-diaphragm-shear",
+  "trial": "runs_dev/1126-1804/seismic-diaphragm-shear/attempt1/jobs/dev/seismic-diaphragm-shear__5BuorBC",
+  "calls": null,
+  "tokens": null,
+  "seconds": 80
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "frame-extension-method",
+  "trial": "runs_dev/1126-1804/frame-extension-method/attempt1/jobs/dev/frame-extension-method__UztFCHq",
+  "calls": 24,
+  "tokens": 301281,
+  "seconds": 96
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "eor-review-corrections",
+  "trial": "runs_dev/1126-1804/eor-review-corrections/attempt1/jobs/dev/eor-review-corrections__AXmL54M",
+  "calls": 17,
+  "tokens": 262252,
+  "seconds": 80
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "cooling-water-flush-plan",
+  "trial": "runs_dev/1126-1804/cooling-water-flush-plan/attempt1/jobs/dev/cooling-water-flush-plan__V8afkiF",
+  "calls": 20,
+  "tokens": 98089,
+  "seconds": 40
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "division-26-specifications",
+  "trial": "runs_dev/1126-1804/division-26-specifications/attempt1/jobs/dev/division-26-specifications__st7QgPJ",
+  "calls": 13,
+  "tokens": 161363,
+  "seconds": 79
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "data-hall-mep-routing",
+  "trial": "runs_dev/1126-1804/data-hall-mep-routing/attempt1/jobs/dev/data-hall-mep-routing__WHgXXcf",
+  "calls": 2,
+  "tokens": 8116,
+  "seconds": 10
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "mv-conveyance-study",
+  "trial": "runs_dev/1126-1804/mv-conveyance-study/attempt1/jobs/dev/mv-conveyance-study__ofa8tkc",
+  "calls": 14,
+  "tokens": 137321,
+  "seconds": 105
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "shoring-design-verification",
+  "trial": "runs_dev/1126-1804/shoring-design-verification/attempt1/jobs/dev/shoring-design-verification__ahjEJUt",
+  "calls": 61,
+  "tokens": 541203,
+  "seconds": 133
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1126-1804/pre-application-capacity-response/attempt1/jobs/dev/pre-application-capacity-respons__zesSjDC",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1126-1804",
+  "task": "les-mesh-resolution",
+  "trial": "runs_dev/1126-1804/les-mesh-resolution/attempt1/jobs/dev/les-mesh-resolution__67PvcHZ",
+  "calls": 46,
+  "tokens": 659351,
+  "seconds": 136
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "backfeed-energization-reply",
+  "trial": "runs_dev/1127-0515/backfeed-energization-reply/attempt2/jobs/dev/backfeed-energization-reply__5HeYyQg",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "backfeed-energization-reply",
+  "trial": "runs_dev/1127-0515/backfeed-energization-reply/attempt3/jobs/dev/backfeed-energization-reply__y4VmMVg",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "backfeed-energization-reply",
+  "trial": "runs_dev/1127-0515/backfeed-energization-reply/attempt1/jobs/dev/backfeed-energization-reply__ehSm3hm",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "lv-cable-sizing",
+  "trial": "runs_dev/1127-0515/lv-cable-sizing/attempt1/jobs/dev/lv-cable-sizing__ny4aGrS",
+  "calls": 26,
+  "tokens": 312190,
+  "seconds": 102
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "solar-supplemental-review",
+  "trial": "runs_dev/1127-0515/solar-supplemental-review/attempt2/jobs/dev/solar-supplemental-review__HTspUt8",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "solar-supplemental-review",
+  "trial": "runs_dev/1127-0515/solar-supplemental-review/attempt3/jobs/dev/solar-supplemental-review__qeHn8bF",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "solar-supplemental-review",
+  "trial": "runs_dev/1127-0515/solar-supplemental-review/attempt1/jobs/dev/solar-supplemental-review__CUpqgrG",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "permission-to-operate-memo",
+  "trial": "runs_dev/1127-0515/permission-to-operate-memo/attempt2/jobs/dev/permission-to-operate-memo__FXZQQod",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "permission-to-operate-memo",
+  "trial": "runs_dev/1127-0515/permission-to-operate-memo/attempt3/jobs/dev/permission-to-operate-memo__zz5KoRU",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "permission-to-operate-memo",
+  "trial": "runs_dev/1127-0515/permission-to-operate-memo/attempt1/jobs/dev/permission-to-operate-memo__wmzBEtq",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1127-0515/pre-application-capacity-response/attempt2/jobs/dev/pre-application-capacity-respons__T2jceoa",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1127-0515/pre-application-capacity-response/attempt3/jobs/dev/pre-application-capacity-respons__EiwkCNs",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gpt-oss-120b",
+  "harness": "hermes",
+  "run": "1127-0515",
+  "task": "pre-application-capacity-respons",
+  "trial": "runs_dev/1127-0515/pre-application-capacity-response/attempt1/jobs/dev/pre-application-capacity-respons__Nad8bGq",
+  "calls": null,
+  "tokens": null,
+  "seconds": null
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "runs_robust",
+  "task": "wind-diaphragm-shear",
+  "trial": "runs_robust/wind-diaphragm-shear__robust/attempt1/jobs/dev/wind-diaphragm-shear__HtezA7q",
+  "calls": 100,
+  "tokens": 6187121,
+  "seconds": 923
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-control",
+  "run": "runs_robust",
+  "task": "heat-rejection-life-cycle-cost",
+  "trial": "runs_robust/heat-rejection-life-cycle-cost__control/attempt1/jobs/dev/heat-rejection-life-cycle-cost__3ayXN96",
+  "calls": 342,
+  "tokens": 23985942,
+  "seconds": 1251
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-robust",
+  "run": "runs_robust",
+  "task": "data-hall-device-takeoff",
+  "trial": "runs_robust/data-hall-device-takeoff__robust/attempt1/jobs/dev/data-hall-device-takeoff__rtvYoK2",
+  "calls": 87,
+  "tokens": 4313435,
+  "seconds": 350
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-control",
+  "run": "runs_robust",
+  "task": "data-hall-device-takeoff",
+  "trial": "runs_robust/data-hall-device-takeoff__control/attempt1/jobs/dev/data-hall-device-takeoff__bhgateU",
+  "calls": 94,
+  "tokens": 4668583,
+  "seconds": 387
+ },
+ {
+  "model": "gemini-3-flash",
+  "harness": "pi-control",
+  "run": "runs_robust",
+  "task": "wind-diaphragm-shear",
+  "trial": "runs_robust/wind-diaphragm-shear__control/attempt1/jobs/dev/wind-diaphragm-shear__MGmUZQp",
+  "calls": 65,
+  "tokens": 3886257,
+  "seconds": 839
+ }
+]
