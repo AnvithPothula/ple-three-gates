@@ -16,6 +16,6 @@ ax.set_xlim(0, 1.32); ax.set_xticks([0, 0.25, 0.5, 0.75, 1]); ax.set_xlabel('tas
 from matplotlib.patches import Patch
 ax.legend(handles=[Patch(color=ORANGE, label='scored'), Patch(fc='white', ec=ORANGE, hatch='///', label='lost at the hard-rule gate')],
           loc='upper center', bbox_to_anchor=(0.5, -0.22), ncol=2)
-title(fig, 'One broken hard rule cost Opus more than it scored: 1.30 → 3.24 on four tasks',
+title(fig, 'Breaking hard rules cost Opus more than it scored: 1.30 → 3.24 on four tasks',
       "Check items score 0.4·p + 0.6·[every hard rule kept]·O'. Same analysis, same checks passed; only the switch differs.")
 fig.savefig('fig/fig4_ceiling.png'); print('ok')

@@ -21,7 +21,7 @@ for k, name, col, m, xy in CFG:
                 arrowprops=dict(arrowstyle='-', color=MUTED, lw=0.9, shrinkA=2, shrinkB=9))
     print(name, len(p), mc, round(ms, 3))
 ax.axhline(1.0, color=MUTED, lw=1, ls=':'); ax.text(11, 0.97, 'max score 1.0', color=MUTED, fontsize=12, va='top')
-ax.text(0.99, 0.70, f'Opus, fewer calls than its median: {lo:.3f}\nOpus, more calls than its median: {hi:.3f}\nmore calls ≠ more score',
+ax.text(0.99, 0.70, f'Opus, fewer calls than its median: {lo:.3f}\nOpus, at or above its median: {hi:.3f}\nmore calls ≠ more score',
         transform=ax.transAxes, ha='right', fontsize=12, color='#9a6b00')
 ax.set_xscale('log'); ax.set_xlim(10, 800); ax.set_ylim(-0.03, 1.05)
 ax.set_xlabel('model calls per task (log scale)'); ax.set_ylabel('task score, 29 PLE dev tasks'); ax.grid(axis='y', color=GRID, lw=0.8)
