@@ -11,7 +11,9 @@ into place. If hermes crashes, the crash is caught, the guard still runs, and th
 **`artifacts/`** comes from a dev-set run of this harness on `gpt-oss-120b`, a listed model, as the forum asked for committed
 artifacts. They score near zero (filed on 13 of 24 graded tasks, mean 0.012); they show the harness runs end to end. `kit artifacts`
 warns that `manifest.json` records no harness, because I ran the dev set from a folder that was not yet a git repository. The
-harness that made them differs from this one only in `submission.yaml` (its `name` and `model_api`); `serve.py` is identical. Five dev tasks have no folder
+harness that made them differs from this one only in `submission.yaml` (its `name`, its `model_api`, and no `REASONING_EFFORT`);
+`serve.py` is identical. That run and its Gemini 3 Flash judging used Kaggle's Model Proxy quota in November, before the
+organisers' December FAQ said the quota isn't meant for dev runs or judging. I've stopped using it. Five dev tasks have no folder
 because the grader itself crashed or the run hit the time limit; they score 0.
 
 **`analysis/`** holds the writeup's numbers and figures. The harness never reads it. `analysis/reproduce.sh` rebuilds the funnel
@@ -21,8 +23,8 @@ A full regrade needs Docker and the kit: `eval/run.py --artifacts <entry> --task
 ## License
 
 Apache 2.0 (`LICENSE`). The harness files are the kit's Apache-2.0 `hermes-opus` sample (Copyright 2026 Google LLC). I changed
-`serve.py` (the deliverable guard, crash handling, and a `medium` reasoning effort for gpt-oss) and `submission.yaml` (name and
-`model_api`).
+`serve.py` (the deliverable guard, crash handling, and a `medium` reasoning effort for gpt-oss) and `submission.yaml` (name,
+`model_api`, and `REASONING_EFFORT: "xhigh"`, Gemini 4 Neon's highest level).
 
 ## Harness internals (from the kit's hermes-opus sample)
 
@@ -62,8 +64,8 @@ otherwise treats as a third-party endpoint:
 `serve.py` also sets a 1-hour request timeout and a 30-minute stream-idle
 timeout in `config.yaml` and the `HERMES_*_TIMEOUT` environment variables so
 long max-effort reasoning pauses are not cut short. It requests each model's
-highest reasoning effort (`max` for Claude and GLM 5.2, and `high` for other
-models; the model proxy strips `reasoning_effort` for models that do not
+highest reasoning effort (`max` for Claude and GLM 5.2, `high` for other
+models, and `xhigh` for Gemini 4 Neon through `REASONING_EFFORT` in `submission.yaml`; the model proxy strips `reasoning_effort` for models that do not
 support it).
 
 | File | Purpose |
