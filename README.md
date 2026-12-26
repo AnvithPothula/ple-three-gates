@@ -11,13 +11,19 @@ into place. If hermes crashes, the crash is caught, the guard still runs, and th
 **`artifacts/`** comes from a dev-set run of this harness on `gpt-oss-120b`, a listed model, as the forum asked for committed
 artifacts. They score near zero (filed on 13 of 24 graded tasks, mean 0.012); they show the harness runs end to end. `kit artifacts`
 warns that `manifest.json` records no harness, because I ran the dev set from a folder that was not yet a git repository. The
-harness that made them differs from this one only in `submission.yaml` (its `name`, its `model_api`, and no `REASONING_EFFORT`);
-`serve.py` is identical. That run and its Gemini 3 Flash judging used Kaggle's Model Proxy quota in November, before the
-organisers' December FAQ said the quota isn't meant for dev runs or judging. I've stopped using it. Five dev tasks have no folder
-because the grader itself crashed or the run hit the time limit; they score 0.
+harness that made them differs from this one only in `submission.yaml` (its `name`, its `model_api` and endpoint, and no `REASONING_EFFORT`);
+`serve.py` is identical, and it runs gpt-oss at `medium` effort. No commit is recorded for that run.
+
+The run was on November 26-27 (UTC), and Gemini 3 Flash judged the rubric tasks. Both used Kaggle's Model Proxy quota. On
+December 21 Kaggle staff said that quota isn't meant for competition dev runs or judging. I've stopped using it.
+
+The harness and graders ran in Docker on an Apple M4 Mac with 24 GB of memory, in a Linux VM with 4 CPUs, 12 GB of memory and a
+90 GB disk. Five dev tasks have no folder because their container images ran out of disk while building, so the agent never
+started: `backfeed-energization-reply`, `permission-to-operate-memo`, `pre-application-capacity-response`,
+`solar-supplemental-review` and `solar-witness-test-package`. The kit scores them 0; the 0.012 mean covers the 24 graded tasks.
 
 **`analysis/`** holds the writeup's numbers and figures. The harness never reads it. `analysis/reproduce.sh` rebuilds the funnel
-table (`fig/funnel.json`) and the three figures in about a second from the grader outputs in `analysis/repro/`, with no Docker.
+table (`fig/funnel.json`) and all seven figures in a few seconds from the grader outputs in `analysis/repro/`, with no Docker.
 A full regrade needs Docker and the kit: `eval/run.py --artifacts <entry> --tasks-dir <tasks>`.
 
 ## License
