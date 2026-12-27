@@ -12,32 +12,19 @@ assert min(r['usd'] for r in rows if r['score'] > 0.4) > 4
 front, top = [], -1
 for r in sorted(rows, key=lambda r: (r['usd'], -r['score'])):
     if r['score'] > top: front.append(r); top = r['score']
-fig, ax = plt.subplots(figsize=(12, 6))
+plateau = [f for f in front if f['usd'] >= 7]; dear = max(r['usd'] for r in rows); assert plateau[0]['score'] == 0.468 and 50 < dear < 60
+fig, ax = figure(4.9); opus = max((r for r in rows if r['model'] == 'Claude Opus 5.5'), key=lambda r: r['score']); assert round(opus['score'], 3) == .486
 o = [r for r in rows if r['harness'] != 'hermes']; h = [r for r in rows if r['harness'] == 'hermes']
-ax.scatter([r['usd'] for r in o], [r['score'] for r in o], s=28, color='#c8c8c8', label='other harnesses', zorder=2)
-ax.scatter([r['usd'] for r in h], [r['score'] for r in h], s=55, color=BLUE, edgecolor='white', linewidth=1.5, label='hermes (my harness)', zorder=3)
-xs = [f['usd'] for f in front] + [600]; ys = [f['score'] for f in front] + [front[-1]['score']]
-ax.step(xs, ys, where='post', color=INK, lw=1.6, zorder=4, label='best score at or below that cost')
-plateau = [f for f in front if f['usd'] >= 7]
-dear = max(r['usd'] for r in rows); assert plateau[0]['score'] == 0.468 and 50 < dear < 60
-ax.fill_between([7, 600], 0.468, best['score'], color=GREEN, alpha=0.12, lw=0, zorder=1)
-ax.text(75, 0.395, f'plateau:\n\\$7 → \\${dear:.0f} a task\nbuys 0.468 → 0.525', fontsize=12, color=GREEN, va='center', weight='bold')
-ax.axvspan(0.003, 0.65, color=ORANGE, alpha=0.10, zorder=1)
-ax.text(0.0045, 0.36, 'under \\$0.65 a task,\nno pair reaches 0.065', fontsize=12, color='#9a6b00')
-lab = {('Gemini 4 Neon', 'hermes'): ('my entry: Gemini 4 Neon, hermes\n0.525 at \\$18.13', (-235, 12)),
-       ('Claude Opus 5.5', 'openhands'): ('best Opus 5.5 pair: 0.486', (14, -22)),
-       ('Gemini 3.8 Flash', 'hermes'): ('Gemini 3.8 Flash, hermes: 0.174', (14, -4)),
-       ('gpt-oss 120B', 'hermes'): ('gpt-oss-120b, hermes: 0.037', (-150, 42))}
-for r in rows:
-    k = (r['model'], r['harness'])
-    if k in lab:
-        ax.annotate(lab[k][0], (r['usd'], r['score']), xytext=lab[k][1], textcoords='offset points', fontsize=12, color=INK,
-                    arrowprops=dict(arrowstyle='-', color=MUTED, lw=0.8, shrinkA=0, shrinkB=7))
-        ax.scatter([r['usd']], [r['score']], s=110, facecolor='none', edgecolor=ORANGE, linewidth=2.2, zorder=5)
-ax.set_xscale('log'); ax.set_xlim(0.003, 600); ax.set_ylim(-0.01, 0.6)
-ax.set_xlabel('cost per task (US$, log scale)'); ax.set_ylabel('mean score, 56 hidden tasks')
-ax.grid(axis='y', color=GRID, lw=0.8); ax.legend(loc='upper left', fontsize=12)
-title(fig, 'Score climbs with spend up to about \\$7 a task, then flattens near 0.5',
-      '146 model x harness pairs on the PLE board, 3 runs each (pulled 2026-11-27). Headroom: the best pair scores 0.525 of 1.')
-fig.savefig(P / 'fig/fig2_score_cost.png')
+ax.scatter([r['usd'] for r in o], [r['score'] for r in o], s=22, color=FAINT, label='other harnesses', zorder=2)
+ax.scatter([r['usd'] for r in h], [r['score'] for r in h], s=42, color=BLUE, edgecolor='white', linewidth=1, label='hermes, the harness I use', zorder=4)
+ax.scatter([opus['usd']], [opus['score']], s=64, marker='D', color=ORANGE, edgecolor='white', linewidth=1, label='best Opus 5.5 pair: 0.486', zorder=5)
+ax.step([f['usd'] for f in front] + [dear], [f['score'] for f in front] + [front[-1]['score']], where='post', color=INK, lw=1.4, zorder=3, label='best score for that money')
+me, fl, gp = (next(r for r in h if r['model'] == m) for m in ('Gemini 4 Neon', 'Gemini 3.8 Flash', 'gpt-oss 120B'))
+ax.annotate(f"My entry, Gemini 4 Neon: {me['score']:.3f}", (me['usd'], me['score']), (0, 11), textcoords='offset points', ha='center', weight='bold')
+ax.annotate(f"Gemini 3.8 Flash: {fl['score']:.3f}", (fl['usd'], fl['score']), (-11, 0), textcoords='offset points', ha='right', va='center')
+ax.annotate(f"gpt-oss-120b: {gp['score']:.3f}", (gp['usd'], gp['score']), (.16, .1), textcoords='data', ha='center', arrowprops=dict(arrowstyle='-', color=MUTED, lw=.9, shrinkA=1, shrinkB=5))
+ax.set_xscale('log'); ax.set_xlim(.003, 110); ax.set_ylim(-.015, .62); ax.set_xticks([.01, .1, 1, 10, 100], ['\\$0.01', '\\$0.10', '\\$1', '\\$10', '\\$100']); ax.minorticks_off(); ax.set_yticks([0, .1, .2, .3, .4, .5])
+ax.set_xlabel('cost per task, log scale'); ax.set_ylabel('mean score on the 56 hidden tasks'); ax.grid(axis='y'); ax.legend(loc='upper left', bbox_to_anchor=(0, .98))
+head(fig, 'Money buys score up to about \\$7 a task, then almost nothing', '146 model and harness pairs on the public PLE board, three runs each, pulled 27 November 2026.\nFrom \\$7 to \\$54 a task, the best score only moves from 0.468 to 0.525. Perfect is 1.0.')
+save(fig, P / 'fig/fig2_score_cost.png')
 print('frontier', [(f['model'], f['harness'], f['usd'], f['score']) for f in plateau])

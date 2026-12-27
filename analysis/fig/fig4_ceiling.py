@@ -5,17 +5,10 @@ from style import *
 T = [('data-hall-device-takeoff', 0.383, 0.94), ('wind-diaphragm-shear', 0.316, 0.81),
      ('seismic-diaphragm-shear', 0.316, 0.77), ('roof-deck-design', 0.286, 0.72)]
 assert round(sum(a for _, a, _ in T), 2) == 1.30 and round(sum(c for *_, c in T), 2) == 3.24
-fig, ax = plt.subplots(figsize=(11, 3.9))
+fig, ax = figure(3.3)
 for i, (n, a, c) in enumerate(T[::-1]):
-    ax.barh(i, a, color=ORANGE, height=0.62)
-    ax.barh(i, c - a, left=a, color='white', edgecolor=ORANGE, hatch='///', height=0.62, lw=1.2)
-    ax.text(a / 2, i, f'{a:.2f}', ha='center', va='center', color=INK, weight='bold')
-    ax.text(c + 0.015, i, f'{c:.2f} with every hard rule kept', va='center', color=MUTED, fontsize=12)
-ax.set_yticks(range(len(T))); ax.set_yticklabels([n for n, *_ in T[::-1]], color=INK)
-ax.set_xlim(0, 1.32); ax.set_xticks([0, 0.25, 0.5, 0.75, 1]); ax.set_xlabel('task score (Claude Opus 5.5, template harness)')
-from matplotlib.patches import Patch
-ax.legend(handles=[Patch(color=ORANGE, label='scored'), Patch(fc='white', ec=ORANGE, hatch='///', label='lost at the hard-rule gate')],
-          loc='upper center', bbox_to_anchor=(0.5, -0.22), ncol=2)
-title(fig, 'Breaking hard rules cost Opus more than it scored: 1.30 → 3.24 on four tasks',
-      "Check items score 0.4·p + 0.6·[every hard rule kept]·O'. Same analysis, same checks passed; only the switch differs.")
-fig.savefig('fig/fig4_ceiling.png'); print('ok')
+    ax.barh(i, a, color=BLUE, height=.6, label='scored' if i == 0 else None); ax.barh(i, c - a, left=a, color='white', edgecolor=ORANGE, hatch='////', height=.6, lw=1.2, label='lost because one or more hard rules were broken' if i == 0 else None)
+    ax.text(a - .012, i, f'{a:.2f}', ha='right', va='center', color='white', weight='bold'); ax.text(c + .012, i, f'{c:.2f}', va='center', weight='bold')
+names(ax, [TASK[n] for n, *_ in T[::-1]]); ax.set_xlim(0, 1.03); ax.set_ylim(-.5, 4.25); ax.set_xticks([0, .25, .5, .75, 1]); ax.set_xlabel('task score'); ax.legend(loc='upper left', ncol=2, borderaxespad=0, handlelength=1.6)
+head(fig, 'Four designs scored 1.30 in total. With every hard rule kept: about 3.24', 'Claude Opus 5.5. An estimate: same quality and same checks passed,\nonly the all-or-nothing switch flipped.')
+save(fig, 'fig/fig4_ceiling.png')

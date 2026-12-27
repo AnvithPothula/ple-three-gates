@@ -5,22 +5,15 @@ from style import *
 s = json.load(open('gate/scores.json'))['per_task']
 rows = sorted(s.items(), key=lambda kv: kv[1]['hand'][1])
 names = [k for k, _ in rows]; known = [v['hand'][0] for _, v in rows]; miss = [v['hand'][1] - v['hand'][0] for _, v in rows]
-causes = [('Exclusion: a project\nfact rules the text out', 8), ('Value from another\ndocument', 3), ('Value from a table row', 3),
-          ('Allowed by the instruction,\nforbidden by code', 2), ('Threshold only the\ngrader states', 1), ('Value from the\nmodel file', 1)]
+causes = [('Exclusion: a project fact rules the text out', 8), ('Value from another document', 3), ('Value from a table row', 3),
+          ('Allowed by the instruction, forbidden by code', 2), ('Threshold only the grader states', 1), ('Value from the model file', 1)]
 assert sum(known) == 24 and sum(miss) == 18 and sum(c for _, c in causes) == 18
-fig, (a, b) = plt.subplots(1, 2, figsize=(14, 5.6), gridspec_kw={'width_ratios': [1.25, 1], 'wspace': 0.55})
-y = range(len(names))
-a.barh(y, known, color=BLUE, height=0.62, edgecolor='white', linewidth=2)
-a.barh(y, miss, left=known, color=ORANGE, height=0.62, edgecolor='white', linewidth=2)
-a.set_yticks(list(y)); a.set_yticklabels(names, color=INK)
-for i, (k, m) in enumerate(zip(known, miss)): a.text(k + m + 0.2, i, f'{k + m}', va='center', color=INK)
-a.set_xlabel('hard-rule failures, Claude Opus 5.5'); a.set_title('By task', fontsize=14)
-a.text(4.6, 1.0, 'on the checklist,\nbroken anyway (24)', color=BLUE, fontsize=12.5, weight='bold')
-a.text(4.6, -0.2, 'not on the checklist (18)', color=ORANGE, fontsize=12.5, weight='bold')
-b.barh(range(len(causes)), [c for _, c in causes][::-1], color=ORANGE, height=0.62)
-b.set_yticks(range(len(causes))); b.set_yticklabels([n for n, _ in causes][::-1], color=INK)
-for i, (_, c) in enumerate(causes[::-1]): b.text(c + 0.12, i, str(c), va='center', color=INK)
-b.set_title('What the checklist missed (the 18)', fontsize=14); b.set_xlabel('failures')
-title(fig, '42 hard-rule failures: 24 broke a rule a checklist had already written down',
-      'Opus 5.5 on the 8 graded check tasks. A Flash checklist named 57% of the rules Opus went on to break.')
-fig.savefig('fig/fig3_failures.png'); print('ok')
+fig, (a, b) = figure(6.3, 2, 1, gridspec_kw={'height_ratios': [8, 6]}); y = range(len(names_ := names)); from style import names as label
+a.barh(y, known, color=BLUE, height=.62, edgecolor='white', linewidth=1.5, label='on the checklist, broken anyway (24)'); a.barh(y, miss, left=known, color=ORANGE, height=.62, edgecolor='white', linewidth=1.5, label='not on the checklist (18)')
+label(a, [TASK[n] for n in names_]); [a.text(k + m + .15, i, f'{k + m}', va='center') for i, (k, m) in enumerate(zip(known, miss))]
+a.set_title('All 42, by task'); a.legend(loc='lower right')
+b.barh(range(len(causes)), [c for _, c in causes][::-1], color=ORANGE, height=.62); label(b, [n for n, _ in causes][::-1]); [b.text(c + .15, i, str(c), va='center') for i, (_, c) in enumerate(causes[::-1])]
+b.set_title('Why the checklist missed 18 of them')
+for x in (a, b): x.set_xlim(0, 12); x.set_xticks([]); x.spines['bottom'].set_visible(False)
+head(fig, 'Opus broke 24 rules that a cheap checklist had already written down', "Claude Opus 5.5's 42 hard-rule failures on the 8 graded checks tasks. The checklist was written by Gemini Flash.")
+save(fig, 'fig/fig3_failures.png')

@@ -7,24 +7,17 @@ pts = {}
 for r in json.load(open('fig/funnel.json')):
     c = calls.get((r['model'], r['harness'], r.get('run'), r['task']))
     if c and r['reward'] is not None: pts.setdefault((r['model'], r['harness']), []).append((c, r['reward']))
-CFG = [(('opus-5.5', 'template'), 'Opus 5.5, template', ORANGE, 'o', (95, 0.56)), (('gemini-3-flash', 'hermes'), 'Gemini 3 Flash, hermes', BLUE, 's', (240, 0.24)),
-       (('gemini-3-flash', 'pi-robust'), 'Gemini 3 Flash, pi + robust wrapper', SKY, '^', (11, 0.60)), (('gpt-oss-120b', 'hermes'), 'gpt-oss-120b, hermes', GREEN, 'D', (11, 0.33))]
+CFG = [(('opus-5.5', 'template'), 'Claude Opus 5.5, template pi'), (('gemini-3-flash', 'hermes'), 'Gemini 3 Flash, hermes'),
+       (('gemini-3-flash', 'pi-robust'), 'Gemini 3 Flash, pi + wrapper'), (('gpt-oss-120b', 'hermes'), 'gpt-oss-120b, hermes')]
 op = sorted(pts[CFG[0][0]]); half = len(op) // 2
 lo, hi = st.mean(s for _, s in op[:half]), st.mean(s for _, s in op[half:])
 assert len(op) == 29 and lo > hi
-fig, ax = plt.subplots(figsize=(12, 6))
-for k, name, col, m, xy in CFG:
-    p = pts[k]; mc, ms = st.median(c for c, _ in p), st.mean(s for _, s in p)
-    ax.scatter([c for c, _ in p], [s for _, s in p], s=34, color=col, marker=m, alpha=0.55, edgecolor='none', zorder=2)
-    ax.scatter([mc], [ms], s=260, color=col, marker=m, edgecolor=INK, linewidth=1.5, zorder=4)
-    ax.annotate(f'{name}\nmedian {mc:.0f} calls, mean {ms:.3f} (n={len(p)})', (mc, ms), xytext=xy, textcoords='data', fontsize=12, color=INK, zorder=5,
-                arrowprops=dict(arrowstyle='-', color=MUTED, lw=0.9, shrinkA=2, shrinkB=9))
-    print(name, len(p), mc, round(ms, 3))
-ax.axhline(1.0, color=MUTED, lw=1, ls=':'); ax.text(11, 0.97, 'max score 1.0', color=MUTED, fontsize=12, va='top')
-ax.text(0.99, 0.70, f'Opus, fewer calls than its median: {lo:.3f}\nOpus, at or above its median: {hi:.3f}\nmore calls ≠ more score',
-        transform=ax.transAxes, ha='right', fontsize=12, color='#9a6b00')
-ax.set_xscale('log'); ax.set_xlim(10, 800); ax.set_ylim(-0.03, 1.05)
-ax.set_xlabel('model calls per task (log scale)'); ax.set_ylabel('task score, 29 PLE dev tasks'); ax.grid(axis='y', color=GRID, lw=0.8)
-title(fig, 'The model sets the level; inside Opus, more calls went with lower scores',
-      'Small dots = one task run; big markers = median calls and mean score per configuration. Headroom: Opus is 0.51 short of 1.0.')
-fig.savefig('fig/fig7_compute.png')
+fig, axs = figure(5.4, 2, 2, sharex=True, sharey=True); every = [q for k, _ in CFG for q in pts[k]]
+for ax, (k, name) in zip(axs.flat, CFG):
+    p = pts[k]; mc, ms = st.median(c for c, _ in p), st.mean(s for _, s in p); ax.scatter(*zip(*every), s=12, color=GRID, zorder=1); ax.scatter(*zip(*p), s=34, color=BLUE, edgecolor='white', linewidth=.8, zorder=3)
+    ax.set_title(name, pad=19); ax.text(0, 1.025, f'{len(p)} tasks, median {mc:.0f} calls, mean score {ms:.3f}', transform=ax.transAxes, color=MUTED); ax.grid(axis='y'); print(name, len(p), mc, round(ms, 3))
+o = axs[0, 0]; mid = st.median(c for c, _ in op)
+for x, v in (([20, mid], lo), ([mid, 160], hi)): o.plot(x, [v, v], color=ORANGE, lw=3, zorder=2, solid_capstyle='butt')
+o.set_xscale('log'); o.set_xlim(10, 800); o.set_ylim(-.05, 1.05); o.set_xticks([10, 30, 100, 300], ['10', '30', '100', '300']); o.minorticks_off(); fig.supxlabel('model calls per task, log scale', size=10, color=MUTED); fig.supylabel('task score', size=10, color=MUTED)
+head(fig, 'The model sets the level; more calls did not come with more score', f'One dot per dev task; pale dots are the other three setups. Orange: Opus averaged\n{lo:.3f} on its 14 tasks with the fewest calls and {hi:.3f} on the other 15.')
+save(fig, 'fig/fig7_compute.png')
